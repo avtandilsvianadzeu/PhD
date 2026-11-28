@@ -1,5 +1,5 @@
 {
- "read": "2026-11-28T15:49Z",
+ "read": "2026-11-28T23:59Z",
  "source": "EU Funding and Tenders portal",
  "items": [
   {
@@ -231,32 +231,6 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-01-02"
   },
   {
-   "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
-   "t": "Cybersecure tools, technologies and services relying on AI",
-   "prog": "Digital Europe",
-   "kind": "EU call",
-   "st": "Open",
-   "opens": "2026-09-01",
-   "dl": "2027-01-14",
-   "tags": [
-    "AI"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-cyberai"
-  },
-  {
-   "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE",
-   "t": "Dual-use technologies",
-   "prog": "Digital Europe",
-   "kind": "EU call",
-   "st": "Open",
-   "opens": "2026-09-01",
-   "dl": "2027-01-14",
-   "tags": [
-    "AI"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-dualuse"
-  },
-  {
    "id": "HORIZON-NATURE-2027-02-04",
    "t": "Innovative solutions to fight wildlife trafficking and to reduce invasion of invasive alien species",
    "prog": "Horizon Europe",
@@ -281,19 +255,6 @@
     "AI"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-innovbusmod"
-  },
-  {
-   "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
-   "t": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions",
-   "prog": "Digital Europe",
-   "kind": "EU call",
-   "st": "Open",
-   "opens": "2026-09-01",
-   "dl": "2027-01-14",
-   "tags": [
-    "AI"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-ai4sme"
   },
   {
    "id": "DIGITAL-EUROHPC-JU-2023-SME-01-01",
@@ -1147,6 +1108,19 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-space-03-33"
   },
   {
+   "id": "HORIZON-CL4-2027-SPACE-03-12",
+   "t": "Digital solutions for autonomy for space transportation systems, design and simulation tools: Digital enablers and building blocks (Space Partnership)",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-03-09",
+   "dl": "2027-09-02",
+   "tags": [
+    "Construction"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-space-03-12"
+  },
+  {
    "id": "HORIZON-CL3-2027-02-CS-ECCC-01",
    "t": "Artificial Intelligence for Cybersecurity applications",
    "prog": "Horizon Europe",
@@ -1310,6 +1284,32 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-02"
   },
   {
+   "id": "HORIZON-CL6-2027-01-ZEROPOLLUTION-03",
+   "t": "Improve the capacity to monitor and reduce air pollution from agriculture",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-04-20",
+   "dl": "2027-09-22",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-zeropollution-03"
+  },
+  {
+   "id": "HORIZON-CL6-2027-01-BIODIV-04",
+   "t": "Living Labs for the eradication and/or management of invasive alien species",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-04-20",
+   "dl": "2027-09-22",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-biodiv-04"
+  },
+  {
    "id": "HORIZON-MISS-2027-07-CLIMA-CIT-NEB-01",
    "t": "Urban nature: supporting restoration of urban ecosystems, along urban transport networks and in the built environment",
    "prog": "Horizon Europe",
@@ -1322,6 +1322,32 @@
     "Construction"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-07-clima-cit-neb-01"
+  },
+  {
+   "id": "HORIZON-CL6-2027-02-FARM2FORK-08",
+   "t": "AI-powered foodome characterization",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-04-20",
+   "dl": "2027-09-23",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-08"
+  },
+  {
+   "id": "HORIZON-CL2-2027-01-HERITAGE-02",
+   "t": "AI4Creatives Support Platform: embracing a fair AI revolution",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-05-13",
+   "dl": "2027-09-23",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-02"
   },
   {
    "id": "HORIZON-CL2-2027-01-DEMOCRACY-04",
@@ -1350,6 +1376,19 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-06"
   },
   {
+   "id": "HORIZON-CL6-2027-02-FARM2FORK-01",
+   "t": "Increasing the resilience of agriculture in water and nutrient-scarce environments through digital innovations",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-04-20",
+   "dl": "2027-09-23",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-01"
+  },
+  {
    "id": "HORIZON-CL2-2027-01-TRANSFO-05",
    "t": "The effective use of artificial intelligence in learning environments in pre-primary and primary education",
    "prog": "Horizon Europe",
@@ -1361,6 +1400,19 @@
     "AI"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-transfo-05"
+  },
+  {
+   "id": "HORIZON-CL6-2027-02-FARM2FORK-06",
+   "t": "Unleashing the potential of sustainable small-scale aquatic food production and recreational fisheries for prosperous local communities",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-04-20",
+   "dl": "2027-09-23",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-06"
   },
   {
    "id": "HORIZON-MISS-2027-04-CIT-03",
@@ -1402,6 +1454,20 @@
     "Construction"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2027-01-regen-04"
+  },
+  {
+   "id": "HORIZON-NEB-2027-01-BUSINESS-01",
+   "t": "Mass customisation of offsite manufactured modular construction components to transform the existing built environment",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-05-05",
+   "dl": "2027-12-01",
+   "tags": [
+    "Infrastructure",
+    "Construction"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2027-01-business-01"
   },
   {
    "id": "HORIZON-NEB-2027-01-REGEN-02",
