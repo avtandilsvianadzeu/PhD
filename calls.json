@@ -1,5 +1,5 @@
 {
- "read": "2026-11-29T07:56Z",
+ "read": "2026-11-29T20:53Z",
  "source": "EU Funding and Tenders portal",
  "items": [
   {
@@ -762,6 +762,19 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-07"
   },
   {
+   "id": "ERASMUS-SPORT-2027-CB",
+   "t": "ERASMUS-SPORT-2027-CB: Capacity Building in the Field of Sport",
+   "prog": "Erasmus+",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2026-12-17",
+   "dl": "2027-03-09",
+   "tags": [
+    "Construction"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-cb"
+  },
+  {
    "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
    "t": "Cross-border Cyber Hubs",
    "prog": "Digital Europe",
@@ -926,6 +939,19 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-16"
   },
   {
+   "id": "HORIZON-CL5-2027-03-D5-06",
+   "t": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2026-12-15",
+   "dl": "2027-04-14",
+   "tags": [
+    "Fire safety"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-06"
+  },
+  {
    "id": "CREA-CROSS-2027-INNOVLAB",
    "t": "Creative Innovation Lab",
    "prog": "EU programme",
@@ -1069,6 +1095,19 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46014314"
   },
   {
+   "id": "HORIZON-CL4-2027-SPACE-03-33",
+   "t": "Digital enablers and building blocks for collaborative Earth Observation and Satellite telecommunications for Space solutions (Space Partnership)",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-03-09",
+   "dl": "2027-09-02",
+   "tags": [
+    "Construction"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-space-03-33"
+  },
+  {
    "id": "HORIZON-CL4-2027-SPACE-03-12",
    "t": "Digital solutions for autonomy for space transportation systems, design and simulation tools: Digital enablers and building blocks (Space Partnership)",
    "prog": "Horizon Europe",
@@ -1106,6 +1145,21 @@
     "Construction"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-07"
+  },
+  {
+   "id": "HORIZON-CL5-2027-05-D4-05",
+   "t": "On-site robotic and automated techniques for building renovation and new construction",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-05-05",
+   "dl": "2027-09-15",
+   "tags": [
+    "Robotics",
+    "Infrastructure",
+    "Construction"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-05"
   },
   {
    "id": "HORIZON-CL3-2027-02-CS-ECCC-02",
@@ -1296,6 +1350,19 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-02"
   },
   {
+   "id": "HORIZON-CL2-2027-01-DEMOCRACY-04",
+   "t": "Addressing the impact of artificial intelligence, cyberviolence, and deepfakes on equality, democracy and inclusive societies",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-05-13",
+   "dl": "2027-09-23",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-democracy-04"
+  },
+  {
    "id": "HORIZON-CL2-2027-01-HERITAGE-06",
    "t": "Future-proofing sustainable cultural tourism",
    "prog": "Horizon Europe",
@@ -1320,6 +1387,19 @@
     "AI"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-01"
+  },
+  {
+   "id": "HORIZON-CL2-2027-01-TRANSFO-05",
+   "t": "The effective use of artificial intelligence in learning environments in pre-primary and primary education",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-05-13",
+   "dl": "2027-09-23",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-transfo-05"
   },
   {
    "id": "HORIZON-CL6-2027-02-FARM2FORK-06",
@@ -1362,6 +1442,20 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2027-01-regen-01"
   },
   {
+   "id": "HORIZON-NEB-2027-01-REGEN-04",
+   "t": "Enabling environments for a sustainable and circular construction sector",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-05-05",
+   "dl": "2027-12-01",
+   "tags": [
+    "Infrastructure",
+    "Construction"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2027-01-regen-04"
+  },
+  {
    "id": "HORIZON-NEB-2027-01-BUSINESS-01",
    "t": "Mass customisation of offsite manufactured modular construction components to transform the existing built environment",
    "prog": "Horizon Europe",
@@ -1374,6 +1468,19 @@
     "Construction"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2027-01-business-01"
+  },
+  {
+   "id": "HORIZON-NEB-2027-01-REGEN-02",
+   "t": "Sustainable, beautiful and healthy construction and renovation sites",
+   "prog": "Horizon Europe",
+   "kind": "EU call",
+   "st": "Forthcoming",
+   "opens": "2027-05-05",
+   "dl": "2027-12-01",
+   "tags": [
+    "Construction"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2027-01-regen-02"
   },
   {
    "id": "f34767af-9787-4707-b689-a676c221a837-CN",
