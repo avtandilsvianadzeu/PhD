@@ -1,5 +1,5 @@
 {
- "read": "2026-11-29T20:53Z",
+ "read": "2026-11-30T08:58Z",
  "source": "EU Funding and Tenders portal",
  "items": [
   {
@@ -218,6 +218,19 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48400841"
   },
   {
+   "id": "HORIZON-CL4-2024-HUMAN-03-04",
+   "t": "Facilitate the engagement in global ICT standardisation development (CSA)",
+   "prog": "Horizon Europe",
+   "kind": "Project call",
+   "st": "Open",
+   "opens": "2026-11-09",
+   "dl": "2027-01-08",
+   "tags": [
+    "Metrology"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46950864"
+  },
+  {
    "id": "HORIZON-NATURE-2027-01-02",
    "t": "Better understanding, anticipating and addressing the biodiversity benefits and impacts of the clean and digital industries",
    "prog": "Horizon Europe",
@@ -229,6 +242,32 @@
     "AI"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-01-02"
+  },
+  {
+   "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-CYBERAI",
+   "t": "Cybersecure tools, technologies and services relying on AI",
+   "prog": "Digital Europe",
+   "kind": "EU call",
+   "st": "Open",
+   "opens": "2026-09-01",
+   "dl": "2027-01-14",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-cyberai"
+  },
+  {
+   "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-DUALUSE",
+   "t": "Dual-use technologies",
+   "prog": "Digital Europe",
+   "kind": "EU call",
+   "st": "Open",
+   "opens": "2026-09-01",
+   "dl": "2027-01-14",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-dualuse"
   },
   {
    "id": "HORIZON-NATURE-2027-02-04",
@@ -255,6 +294,19 @@
     "AI"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/crea-media-2027-innovbusmod"
+  },
+  {
+   "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
+   "t": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions",
+   "prog": "Digital Europe",
+   "kind": "EU call",
+   "st": "Open",
+   "opens": "2026-09-01",
+   "dl": "2027-01-14",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-ai4sme"
   },
   {
    "id": "DIGITAL-EUROHPC-JU-2023-SME-01-01",
@@ -353,6 +405,20 @@
     "Computing"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-qml-07-01"
+  },
+  {
+   "id": "HORIZON-MISS-2024-OCEAN-IBA",
+   "t": "EU Public Infrastructure for the European Digital Twin Ocean, phase 2",
+   "prog": "Horizon Europe",
+   "kind": "Project call",
+   "st": "Open",
+   "opens": "2026-11-09",
+   "dl": "2027-01-29",
+   "tags": [
+    "Data",
+    "Monitoring"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47374969"
   },
   {
    "id": "HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-two-stage",
@@ -524,6 +590,21 @@
     "Construction"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-1"
+  },
+  {
+   "id": "HORIZON-CL4-2025-03-DIGITAL-EMERGING-07",
+   "t": "Robust and trustworthy GenerativeAI for Robotics and industrial automation (RIA) (AI/Data/Robotics & Made in Europe Partnerships)",
+   "prog": "Horizon Europe",
+   "kind": "Project call",
+   "st": "Open",
+   "opens": "2026-11-09",
+   "dl": "2027-02-10",
+   "tags": [
+    "AI",
+    "Data",
+    "Robotics"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401116"
   },
   {
    "id": "HORIZON-NATURE-2027-04-01",
