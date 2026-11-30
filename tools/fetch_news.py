@@ -35,6 +35,39 @@ COMPRX = re.compile(r"(?<![\w.])(" + "|".join(map(re.escape, sorted(COMP, key=le
 # what kind of item it is, shown as a small label on the page: calls, tenders and events must not be lost among news
 KINDS = [(k, re.compile(rx, re.I)) for k, rx in CFG.get("kinds", {}).items()]
 WORKERS = CFG.get("workers", 12)
+# English titles for headlines in other languages: the free Google Translate endpoint first, MyMemory as a fallback. Each title
+# is translated once and kept ("te"), and a run stops asking a service after 5 errors, so a busy service never stops the news.
+EN = re.compile(r"\b(the|and|of|for|with|to|on|in|is|are|new|from|how|why|will|its|at|by)\b", re.I)
+def looks_en(t):
+    return len(EN.findall(t)) >= 2 and not re.search(r"[\u0370-\u03ff\u0400-\u04ff\u0590-\u06ff]|[čšžćđřěůőűąęłńśźżăâîșțõäöüßàèéìòùçñ]", t, re.I)
+TERR = {"g": 0, "m": 0}
+LANG = {"AT": "de", "BE": "nl", "BG": "bg", "HR": "hr", "CY": "el", "CZ": "cs", "DK": "da", "EE": "et", "FI": "fi", "FR": "fr", "DE": "de", "EL": "el",
+        "GR": "el", "HU": "hu", "IE": "en", "IT": "it", "LV": "lv", "LT": "lt", "LU": "fr", "MT": "en", "NL": "nl", "PL": "pl", "PT": "pt", "RO": "ro",
+        "SK": "sk", "SI": "sl", "ES": "es", "SE": "sv"}
+def to_en(t, cc=""):
+    if TERR["g"] < 5:
+        try:
+            q = urllib.parse.quote(t[:450])
+            with urllib.request.urlopen(urllib.request.Request("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&dt=t&q=" + q, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+                j = json.loads(r.read().decode("utf-8"))
+            out = "".join(seg[0] for seg in j[0] if seg and seg[0]).strip()
+            if out and (j[2] if len(j) > 2 else "") != "en":
+                return out
+            if out: return ""
+        except Exception:
+            TERR["g"] += 1
+    sl = LANG.get(cc, "")
+    if TERR["m"] < 5 and sl and sl != "en":
+        try:
+            q = urllib.parse.quote(t[:480])
+            with urllib.request.urlopen(f"https://api.mymemory.translated.net/get?q={q}&langpair={sl}|en", timeout=20) as r:
+                j = json.loads(r.read().decode("utf-8"))
+            out = clean(html.unescape(str((j.get("responseData") or {}).get("translatedText") or "")))
+            if out and j.get("responseStatus") == 200 and out.lower() != t.lower():
+                return out
+        except Exception:
+            TERR["m"] += 1
+    return ""
 
 def get(url, tries=3):
     """Read one feed; a slow or briefly failing publisher gets two more tries before it is skipped."""
@@ -296,6 +329,24 @@ def main():
     if ok == 0:
         print("every fetch failed; keeping the previous news.json", file=sys.stderr)
         return 1
+    # English titles: kept from earlier runs, new ones translated (at most 200 a run, the rest come next run)
+    old = {}
+    try:
+        old = {x["u"]: x["te"] for x in json.loads(OUT.read_text(encoding="utf-8")).get("items", []) if x.get("te")}
+    except Exception:
+        pass
+    done = 0
+    for r in items:
+        if r.get("te") or looks_en(r["t"]):
+            continue
+        if r["u"] in old:
+            r["te"] = old[r["u"]]
+        elif done < 200:
+            done += 1
+            te = to_en(r["t"], r["c"])
+            if te and te.lower() != r["t"].lower():
+                r["te"] = clean(te)
+    print(f"titles translated now: {done}, Google errors {TERR['g']}, MyMemory errors {TERR['m']}")
     for r in items:
         for k in ("_t", "_w", "_n", "_d", "_story"):
             r.pop(k, None)
