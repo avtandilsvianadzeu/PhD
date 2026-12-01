@@ -1,5 +1,5 @@
 {
- "read": "2026-11-30T08:58Z",
+ "read": "2026-12-01T03:09Z",
  "source": "EU Funding and Tenders portal",
  "items": [
   {
@@ -607,19 +607,6 @@
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401116"
   },
   {
-   "id": "HORIZON-NATURE-2027-04-01",
-   "t": "A stronger Global Ocean Observing System to enhance Europe's strategic autonomy, climate resilience and biodiversity conservation",
-   "prog": "Horizon Europe",
-   "kind": "EU call",
-   "st": "Open",
-   "opens": "2026-10-06",
-   "dl": "2027-02-16",
-   "tags": [
-    "Hazards"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-04-01"
-  },
-  {
    "id": "HORIZON-BRIDGING-2027-01-10",
    "t": "Autonomous Drive Ambition Cities (IA): Apply AI",
    "prog": "Horizon Europe",
@@ -992,6 +979,19 @@
     "Data"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-03"
+  },
+  {
+   "id": "HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+   "t": "Design Ecosystem and Enabling Quantum Design Tools Innovation",
+   "prog": "Chips Joint Undertaking",
+   "kind": "EU call",
+   "st": "Open",
+   "opens": "2026-12-01",
+   "dl": "2027-03-31",
+   "tags": [
+    "Chips"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-1-ria"
   },
   {
    "id": "HORIZON-CL5-2027-02-D3-24",
