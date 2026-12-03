@@ -1,7 +1,7 @@
 {
- "read": "2026-11-25T09:56Z",
+ "read": "2026-12-03T02:09Z",
  "source": "European Union, CORDIS, https://cordis.europa.eu, CC BY 4.0",
- "matched": 1281,
+ "matched": 1291,
  "items": [
   {
    "id": "101302708",
@@ -44,6 +44,7 @@
    "org": "IMPERIAL COLLEGE OF SCIENCE TECHNOLOGY AND MEDICINE",
    "cc": "UK",
    "tp": [
+    "materials",
     "building"
    ],
    "ai": true,
@@ -339,6 +340,21 @@
    "u": "https://cordis.europa.eu/project/id/101278977"
   },
   {
+   "id": "101326320",
+   "a": "CLIMABUILD",
+   "t": "Climate-responsive, low-carbon pathways for a resilient European building stock",
+   "s": "2027-02-01",
+   "e": "2031-01-31",
+   "eu": 4999289,
+   "org": "UNIVERSITY COLLEGE LONDON",
+   "cc": "UK",
+   "tp": [
+    "building"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101326320"
+  },
+  {
    "id": "101340105",
    "a": "EVOLVE",
    "t": "Evolving, Validation, Valorisation and Uptake in European Reference Materials",
@@ -352,6 +368,21 @@
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101340105"
+  },
+  {
+   "id": "101340306",
+   "a": "XAI-LAND",
+   "t": "Strengthening Research Excellence in Explainable AI-powered Landslide Forecasting through Twinning",
+   "s": "2027-02-01",
+   "e": "2030-01-31",
+   "eu": 1461787,
+   "org": "UNIVERSITY OF NIS- FACULTY OF ELECTRONIC ENGINEERING",
+   "cc": "RS",
+   "tp": [
+    "geo"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101340306"
   },
   {
    "id": "101334450",
@@ -416,6 +447,21 @@
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101283258"
+  },
+  {
+   "id": "101311557",
+   "a": "GLASS-CARE",
+   "t": "Green Light for Advanced Solutions in Stained Glass Conservation and Application of Research and Education",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 4525873,
+   "org": "VRIJE UNIVERSITEIT BRUSSEL",
+   "cc": "BE",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101311557"
   },
   {
    "id": "101264671",
@@ -554,6 +600,36 @@
    "u": "https://cordis.europa.eu/project/id/101265576"
   },
   {
+   "id": "101326101",
+   "a": "VESAA",
+   "t": "Versatile Energy Systems for Adaptable Architecture",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 3998580,
+   "org": "KEMIJSKI INSTITUT",
+   "cc": "SI",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101326101"
+  },
+  {
+   "id": "101338494",
+   "a": "TWINSLIDE",
+   "t": "Explainable scale transitions to understand landslides and hazard chains under climate change",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 1499960,
+   "org": "UNIVERZITA KARLOVA",
+   "cc": "CZ",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101338494"
+  },
+  {
    "id": "101340255",
    "a": "TwinMetro",
    "t": "TWINNING FOR BOOSTING A HUB OF ULTRAFAST METROLOGY FOR SAFE AND SUSTAINABLE INNOVATION FOR CZECHIA AND EUROPE COMPETITIVENESS",
@@ -567,6 +643,21 @@
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101340255"
+  },
+  {
+   "id": "101232311",
+   "a": "FORECAST",
+   "t": "Unified framework for modelling progressive to catastrophic failure in fractured media",
+   "s": "2026-12-01",
+   "e": "2031-11-30",
+   "eu": 2000000,
+   "org": "UPPSALA UNIVERSITET",
+   "cc": "SE",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101232311"
   },
   {
    "id": "101278643",
@@ -597,6 +688,21 @@
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101278009"
+  },
+  {
+   "id": "101306614",
+   "a": "SCALAR",
+   "t": "Multi-Scalar Robotic Construction for Autonomous On-Site Assembly of Modular Timber Structures",
+   "s": "2026-11-01",
+   "e": "2029-10-31",
+   "eu": 3997296,
+   "org": "UNIVERSITY OF STUTTGART",
+   "cc": "DE",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101306614"
   },
   {
    "id": "101318796",
@@ -690,6 +796,21 @@
    "u": "https://cordis.europa.eu/project/id/101284869"
   },
   {
+   "id": "101274804",
+   "a": "ERMHIRA",
+   "t": "Enhancing Resilience through Multi-Hazard Impact and Recovery Analysis of Road Networks in a Changing Climate",
+   "s": "2026-10-01",
+   "e": "2028-09-30",
+   "eu": 260347,
+   "org": "UNIVERSITY COLLEGE LONDON",
+   "cc": "UK",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101274804"
+  },
+  {
    "id": "101279243",
    "a": "OTMRAM",
    "t": "Energy-efficient magnetic memory driven by orbital current",
@@ -718,6 +839,36 @@
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101334417"
+  },
+  {
+   "id": "101307035",
+   "a": "SITEBOT",
+   "t": "Swarm robotic Intelligence for TimbEr Building On-site Technologies",
+   "s": "2026-10-01",
+   "e": "2030-09-30",
+   "eu": 3999444,
+   "org": "FUNDACION TECNALIA RESEARCH and INNOVATION",
+   "cc": "ES",
+   "tp": [
+    "materials"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101307035"
+  },
+  {
+   "id": "101306368",
+   "a": "SWIFT-BUILD",
+   "t": "Swarm-based Inverted Fabrication for Timber Buildings",
+   "s": "2026-10-01",
+   "e": "2029-09-30",
+   "eu": 3995595,
+   "org": "UNIVERSITY OF BRISTOL",
+   "cc": "UK",
+   "tp": [
+    "materials"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101306368"
   },
   {
    "id": "101265449",
@@ -837,7 +988,8 @@
    "org": "ALMA MATER STUDIORUM: UNIVERSITA DI BOLOGNA",
    "cc": "IT",
    "tp": [
-    "shm"
+    "shm",
+    "materials"
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101209892"
@@ -856,6 +1008,21 @@
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101274797"
+  },
+  {
+   "id": "101272890",
+   "a": "SAFE-WIND",
+   "t": "Seismically-induced submarine landslide Assessment and probabilistic Framework for risk-informed siting and damage Evaluation of Offshore Wind turbines",
+   "s": "2026-09-01",
+   "e": "2028-08-31",
+   "eu": 260347,
+   "org": "THE UNIVERSITY OF LIVERPOOL",
+   "cc": "UK",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101272890"
   },
   {
    "id": "101282795",
@@ -948,6 +1115,21 @@
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101274602"
+  },
+  {
+   "id": "101277313",
+   "a": "HYGERS",
+   "t": "exploration of HYdrogel-veGEtation Reinforcement strategy for granite Saprolites",
+   "s": "2026-09-01",
+   "e": "2028-08-31",
+   "eu": 230184,
+   "org": "UNIVERSITAET FUER BODENKULTUR WIEN",
+   "cc": "AT",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101277313"
   },
   {
    "id": "101283536",
@@ -1070,6 +1252,21 @@
    ],
    "ai": true,
    "u": "https://cordis.europa.eu/project/id/101309331"
+  },
+  {
+   "id": "101309642",
+   "a": "ReCLAiMiT",
+   "t": "FOSSIL-FREE LAMINATED TIMBER FOR DISTRIBUTED MANUFACTURING",
+   "s": "2026-09-01",
+   "e": "2030-02-28",
+   "eu": 4197793,
+   "org": "SINTEF AS",
+   "cc": "NO",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101309642"
   },
   {
    "id": "101309038",
@@ -1202,7 +1399,8 @@
    "cc": "IT",
    "tp": [
     "shm",
-    "struct"
+    "struct",
+    "materials"
    ],
    "ai": true,
    "u": "https://cordis.europa.eu/project/id/101281012"
@@ -1281,6 +1479,21 @@
    ],
    "ai": true,
    "u": "https://cordis.europa.eu/project/id/101308785"
+  },
+  {
+   "id": "101313043",
+   "a": "ECODCLT",
+   "t": "EcoDigital CLT Housing: GreenTec Modular System",
+   "s": "2026-07-01",
+   "e": "2028-06-30",
+   "eu": 474500,
+   "org": "LIMITED LIABILITY COMPANY GREENTEC ODESSA",
+   "cc": "UA",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101313043"
   },
   {
    "id": "101207625",
@@ -1490,6 +1703,7 @@
    "org": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
    "cc": "CH",
    "tp": [
+    "materials",
     "metrology"
    ],
    "ai": false,
@@ -1615,6 +1829,2227 @@
    ],
    "ai": false,
    "u": "https://cordis.europa.eu/project/id/101210630"
+  },
+  {
+   "id": "101200030",
+   "a": "RIDGES",
+   "t": "Long-runout landslides with longitudinal ridges: are these catastrophic events related to climate change phenomena?",
+   "s": "2026-02-01",
+   "e": "2028-01-31",
+   "eu": 226420,
+   "org": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+   "cc": "FR",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101200030"
+  },
+  {
+   "id": "101227175",
+   "a": "Met2Adapt",
+   "t": "A European Doctoral network on Advanced Meta-materials and Meta-Structures for Adaptable, Resilient and Sustainable renewable energy power plants",
+   "s": "2026-02-01",
+   "e": "2030-01-31",
+   "eu": 4154903,
+   "org": "ETHNICON METSOVION POLYTECHNION",
+   "cc": "EL",
+   "tp": [
+    "shm"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101227175"
+  },
+  {
+   "id": "101248619",
+   "a": "Low Cost Isolation",
+   "t": "Low-Cost Seismic Isolation for the Developing World",
+   "s": "2026-02-01",
+   "e": "2027-07-31",
+   "eu": 150000,
+   "org": "ETHNICON METSOVION POLYTECHNION",
+   "cc": "EL",
+   "tp": [
+    "struct",
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101248619"
+  },
+  {
+   "id": "101224129",
+   "a": "FireSpace",
+   "t": "Fire safety in space exploration",
+   "s": "2026-02-01",
+   "e": "2032-01-31",
+   "eu": 13774718,
+   "org": "CENTRALE LILLE INSTITUT",
+   "cc": "FR",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101224129"
+  },
+  {
+   "id": "101193895",
+   "a": "SUPERIOR",
+   "t": "Low-Carbon Concrete Structures Prestressed with Geogrids, Flexural Behaviour at Ambient and Elevated Temperatures",
+   "s": "2026-01-15",
+   "e": "2028-01-14",
+   "eu": 260347,
+   "org": "THE UNIVERSITY OF SHEFFIELD",
+   "cc": "UK",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101193895"
+  },
+  {
+   "id": "101209590",
+   "a": "BIOMENTS",
+   "t": "The synergy of Cement and Biomass-derived Carbon composite for Sustainable Energy Storage Solution",
+   "s": "2026-01-06",
+   "e": "2028-01-05",
+   "eu": 179006,
+   "org": "INSTYTUT PODSTAWOWYCH PROBLEMOW TECHNIKI POLSKIEJ AKADEMII NAUK",
+   "cc": "PL",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101209590"
+  },
+  {
+   "id": "101210513",
+   "a": "EARTHCEM",
+   "t": "A CEMent harnessing EARTH for a sustainable built environment",
+   "s": "2026-01-01",
+   "e": "2027-12-31",
+   "eu": 276187,
+   "org": "CARDIFF UNIVERSITY",
+   "cc": "UK",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101210513"
+  },
+  {
+   "id": "101202731",
+   "a": "Syn4WCO2-Cem",
+   "t": "Maximising value of construction Waste and CO2 capture for low-carbon CEMent: In situ hydration imaging with SYNchrotron X-ray",
+   "s": "2026-01-01",
+   "e": "2027-12-31",
+   "eu": 194074,
+   "org": "UNIVERSIDAD DE MALAGA",
+   "cc": "ES",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101202731"
+  },
+  {
+   "id": "101210529",
+   "a": "RE-EnForce",
+   "t": "Resilience Enhancement through Multi-Hazard Recovery Analysis of Earthquake and Flood-Affected Infrastructure",
+   "s": "2026-01-01",
+   "e": "2027-12-31",
+   "eu": 260347,
+   "org": "UNIVERSITY COLLEGE LONDON",
+   "cc": "UK",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101210529"
+  },
+  {
+   "id": "101227338",
+   "a": "DIAMOND",
+   "t": "Decentralized critical Infrastructure Asset Monitoring and coNDition assessment (DIAMOND)",
+   "s": "2026-01-01",
+   "e": "2029-12-31",
+   "eu": 4034254,
+   "org": "UNIVERSITY COLLEGE DUBLIN, NATIONAL UNIVERSITY OF IRELAND, DUBLIN",
+   "cc": "IE",
+   "tp": [
+    "shm"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101227338"
+  },
+  {
+   "id": "101236710",
+   "a": "eRISIKO",
+   "t": "AI-Driven Dynamic Fire Risk Assessment for Electric Vehicles in Buildings",
+   "s": "2026-01-01",
+   "e": "2029-12-31",
+   "eu": 450900,
+   "org": "UNIVERSIDAD DE NAVARRA",
+   "cc": "ES",
+   "tp": [
+    "building"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101236710"
+  },
+  {
+   "id": "101236387",
+   "a": "INSTANT",
+   "t": "Intelligent and Sustainable IoT networks for Accurate and Real-Time Large-Scale Landslide Monitoring and Prediction",
+   "s": "2026-01-01",
+   "e": "2029-12-31",
+   "eu": 1187370,
+   "org": "THE UNIVERSITY OF EXETER",
+   "cc": "UK",
+   "tp": [
+    "geo"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101236387"
+  },
+  {
+   "id": "101247226",
+   "a": "DefCrete",
+   "t": "Deformable concrete composites for durable infrastructure",
+   "s": "2026-01-01",
+   "e": "2027-06-30",
+   "eu": 150000,
+   "org": "TECHNISCHE UNIVERSITEIT DELFT",
+   "cc": "NL",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101247226"
+  },
+  {
+   "id": "101220130",
+   "a": "QuEST for APV",
+   "t": "Quantum Enhanced Sensing with Trapped ions for Atomic Parity Violation",
+   "s": "2026-01-01",
+   "e": "2030-12-31",
+   "eu": 1968875,
+   "org": "STICHTING VU",
+   "cc": "NL",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101220130"
+  },
+  {
+   "id": "101219672",
+   "a": "LIQUIDLAT",
+   "t": "Controlling frequency-comb fast-gain devices through photonic lattice engineering",
+   "s": "2026-01-01",
+   "e": "2030-12-31",
+   "eu": 1874830,
+   "org": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH",
+   "cc": "CH",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101219672"
+  },
+  {
+   "id": "101204577",
+   "a": "TraaSH",
+   "t": "Transforming Concrete Resilience: Investigating High-Temperature Effects on Self-Healing Properties",
+   "s": "2025-12-01",
+   "e": "2027-11-30",
+   "eu": 276187,
+   "org": "UNIVERSITY OF ULSTER",
+   "cc": "UK",
+   "tp": [
+    "materials",
+    "building",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101204577"
+  },
+  {
+   "id": "101203558",
+   "a": "SLIDE",
+   "t": "Satellite-based protection of cultural heritage from landslide risk",
+   "s": "2025-12-01",
+   "e": "2027-11-30",
+   "eu": 232916,
+   "org": "TECHNISCHE UNIVERSITEIT DELFT",
+   "cc": "NL",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101203558"
+  },
+  {
+   "id": "101197987",
+   "a": "TwinsTrack",
+   "t": "Digital twin-based approach to improve resilience of slab tracks in a warming climate",
+   "s": "2025-12-01",
+   "e": "2027-12-31",
+   "eu": 209483,
+   "org": "POLITECNICO DI MILANO",
+   "cc": "IT",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101197987"
+  },
+  {
+   "id": "101203931",
+   "a": "QUASAR",
+   "t": "Quantum Andreev Spectroscopy for Fractional Quasiparticle Imaging and Manipulation",
+   "s": "2025-12-01",
+   "e": "2028-11-30",
+   "eu": 450293,
+   "org": "UNIVERSITY COLLEGE CORK: NATIONAL UNIVERSITY OF IRELAND, CORK",
+   "cc": "IE",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101203931"
+  },
+  {
+   "id": "101227146",
+   "a": "X-CELERATE",
+   "t": "Training the next generation of research experts on dynamic X-ray imaging and smart emerging materials",
+   "s": "2025-12-01",
+   "e": "2029-11-30",
+   "eu": 2908930,
+   "org": "UNIVERSITEIT ANTWERPEN",
+   "cc": "BE",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101227146"
+  },
+  {
+   "id": "101207111",
+   "a": "UPWIND",
+   "t": "UPscaling WIND turbines using digital twins technologies. Repowering design, validation and monitoring.",
+   "s": "2025-11-01",
+   "e": "2027-10-31",
+   "eu": 181423,
+   "org": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+   "cc": "EL",
+   "tp": [
+    "struct"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101207111"
+  },
+  {
+   "id": "101202761",
+   "a": "PolyMat4Bat",
+   "t": "High-performance self-healing and flame-retardant polymer materials for all-solid-state lithium metal batteries",
+   "s": "2025-11-01",
+   "e": "2027-10-31",
+   "eu": 194074,
+   "org": "FUNDACION IMDEA MATERIALES",
+   "cc": "ES",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101202761"
+  },
+  {
+   "id": "101207965",
+   "a": "MaDeCyBeam",
+   "t": "Optimisation of the material safety factor and sensitivity analysis of the key parameters in the structural design of the reinforced recycled aggregate concrete beams",
+   "s": "2025-11-01",
+   "e": "2027-10-31",
+   "eu": 193643,
+   "org": "POLITECNICO DI MILANO",
+   "cc": "IT",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101207965"
+  },
+  {
+   "id": "101202263",
+   "a": "LR-SLIDE",
+   "t": "Physical analysis of Long-Runout landSLIDEs in tectonically-active regions",
+   "s": "2025-11-01",
+   "e": "2027-10-31",
+   "eu": 276187,
+   "org": "THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE",
+   "cc": "UK",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101202263"
+  },
+  {
+   "id": "101235856",
+   "a": "INTEGRATES",
+   "t": "INTELLIGENT DIGITAL TOOLS FOR GREEN RENOVATION, ASSESSMENT, TRANSFORMATION, EFFICIENCY AND SUSTAINABILITY",
+   "s": "2025-11-01",
+   "e": "2029-10-31",
+   "eu": 3999889,
+   "org": "ACCADEMIA EUROPEA DI BOLZANO",
+   "cc": "IT",
+   "tp": [
+    "building"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101235856"
+  },
+  {
+   "id": "101206130",
+   "a": "UltraLife",
+   "t": "Development of a physics-informed data-driven remaining useful life prediction framework for CFRP composite structures using ultrasonic guided waves",
+   "s": "2025-10-15",
+   "e": "2027-10-14",
+   "eu": 216240,
+   "org": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+   "cc": "BE",
+   "tp": [
+    "shm"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101206130"
+  },
+  {
+   "id": "101202935",
+   "a": "2D RE-TMDCs",
+   "t": "Realising two-dimensional heavy fermions in rare-earth intercalated transition metal dichalcogenides",
+   "s": "2025-10-06",
+   "e": "2027-10-05",
+   "eu": 260347,
+   "org": "THE UNIVERSITY COURT OF THE UNIVERSITY OF ST ANDREWS",
+   "cc": "UK",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101202935"
+  },
+  {
+   "id": "101170110",
+   "a": "Egressibility",
+   "t": "Egressibility: a paradigm shift in evacuation research",
+   "s": "2025-10-01",
+   "e": "2030-09-30",
+   "eu": 1999499,
+   "org": "LUNDS UNIVERSITET",
+   "cc": "SE",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101170110"
+  },
+  {
+   "id": "101203356",
+   "a": "SUPMAB",
+   "t": "SUstainable Preservation of Masonry Arch Bridges",
+   "s": "2025-10-01",
+   "e": "2028-03-31",
+   "eu": 325434,
+   "org": "UNIVERSITY OF STRATHCLYDE",
+   "cc": "UK",
+   "tp": [
+    "shm"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101203356"
+  },
+  {
+   "id": "101211625",
+   "a": "GRAPHMOF",
+   "t": "Covalently embedded 2D-2D heterostructures of graphene and metal-organic frameworks",
+   "s": "2025-10-01",
+   "e": "2027-09-30",
+   "eu": 216240,
+   "org": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+   "cc": "BE",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101211625"
+  },
+  {
+   "id": "101209228",
+   "a": "SUSTAIN",
+   "t": "bio-enhanced carbon Sequestrated constrUction and demolition waSTe-based self-heAling carbon-negatIve coNcrete",
+   "s": "2025-10-01",
+   "e": "2027-09-30",
+   "eu": 276187,
+   "org": "UNIVERSITY OF BRADFORD",
+   "cc": "UK",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101209228"
+  },
+  {
+   "id": "101206687",
+   "a": "MAGIC",
+   "t": "MICP Applications for Geotechnical Infrastucture Concrete (MAGIC)",
+   "s": "2025-10-01",
+   "e": "2027-09-30",
+   "eu": 276187,
+   "org": "LONDON SOUTH BANK UNIVERSITY LBG",
+   "cc": "UK",
+   "tp": [
+    "materials",
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101206687"
+  },
+  {
+   "id": "101194232",
+   "a": "ACT10",
+   "t": "Advanced CMOS Technology for 10 A node",
+   "s": "2025-10-01",
+   "e": "2028-09-30",
+   "eu": 26222572,
+   "org": "ASML NETHERLANDS B.V.",
+   "cc": "NL",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101194232"
+  },
+  {
+   "id": "101220926",
+   "a": "X-SeeO2",
+   "t": "Real-time X-ray diffraction and microstructure imaging: accelerating the transformation of cementitious materials into CO2 sinks",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 4043885,
+   "org": "UNIVERSIDAD DE MALAGA",
+   "cc": "ES",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101220926"
+  },
+  {
+   "id": "101221259",
+   "a": "ECO-SLAG-CEM",
+   "t": "ENVIRONMENTALLY COMPATIBLE OPTIMIZATION OF EAF SLAG FOR LOW-CARBON ADVANCED GREEN CEMENT",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 3991545,
+   "org": "ECOCEM MATERIALS LIMITED",
+   "cc": "IE",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101221259"
+  },
+  {
+   "id": "101223335",
+   "a": "CONCERTO",
+   "t": "CarbOn Negative CemEnt fRom ulTra-mafic rOcks",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 4521199,
+   "org": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+   "cc": "FR",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101223335"
+  },
+  {
+   "id": "101223262",
+   "a": "CILANTRO",
+   "t": "CARBON-NEGATIVE CEMENT: A TRIBOLOGICAL SOLUTION FOR LIMESTONE DECARBONATION, SILICATION AND CARBON UTILIZATION",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 3996657,
+   "org": "AGENCIA ESTATAL CONSEJO SUPERIOR DE INVESTIGACIONES CIENTIFICAS",
+   "cc": "ES",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101223262"
+  },
+  {
+   "id": "101227522",
+   "a": "QuRIOUS",
+   "t": "Quantum Research and Innovation in Optical clocks for Upcoming Scientists",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 4642371,
+   "org": "UNIVERSITEIT VAN AMSTERDAM",
+   "cc": "NL",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101227522"
+  },
+  {
+   "id": "101205201",
+   "a": "AIdaMArch",
+   "t": "AI-Driven Rapid Condition Assessment for Masonry Arch Bridges",
+   "s": "2025-10-01",
+   "e": "2027-09-30",
+   "eu": 260347,
+   "org": "IMPERIAL COLLEGE OF SCIENCE TECHNOLOGY AND MEDICINE",
+   "cc": "UK",
+   "tp": [
+    "shm"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101205201"
+  },
+  {
+   "id": "101235813",
+   "a": "CIRCLE",
+   "t": "Concrete Innovation for Recycled Content and Low Environmental impact",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 1503000,
+   "org": "INSTITUTO SUPERIOR TECNICO",
+   "cc": "PT",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101235813"
+  },
+  {
+   "id": "101235056",
+   "a": "CRedIBlE",
+   "t": "Circular REDesign for a Resource-efficient, Innovative, and Transformative Built Environment",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 3950037,
+   "org": "KAUNO TECHNOLOGIJOS UNIVERSITETAS",
+   "cc": "LT",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101235056"
+  },
+  {
+   "id": "101233874",
+   "a": "RenoVisor",
+   "t": "Engagement of Citizens Into Renovation Decision Processes Using Social Science, Building Simulation and Participatory Advisory Tools",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 4807895,
+   "org": "FORSCHUNGSZENTRUM JULICH GMBH",
+   "cc": "DE",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101233874"
+  },
+  {
+   "id": "101236150",
+   "a": "FRAIMwork",
+   "t": "preFabricated deep Renovation with a modulAr Intelligent fraMe driven by autOmated and stReamlined worKflows​",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 7920765,
+   "org": "TH.NK E",
+   "cc": "BE",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101236150"
+  },
+  {
+   "id": "101223135",
+   "a": "C-SINC",
+   "t": "Concrete products through sustainable and innovative carbon-storing binders",
+   "s": "2025-10-01",
+   "e": "2029-09-30",
+   "eu": 3997434,
+   "org": "PAEBBL AB",
+   "cc": "SE",
+   "tp": [
+    "materials"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101223135"
+  },
+  {
+   "id": "101198231",
+   "a": "SWCW-EGCBricks",
+   "t": "Development of Engineered Geopolymer Composites Bricks from Seawater and Construction Waste",
+   "s": "2025-09-16",
+   "e": "2027-09-15",
+   "eu": 216240,
+   "org": "UNIVERSITE CATHOLIQUE DE LOUVAIN",
+   "cc": "BE",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101198231"
+  },
+  {
+   "id": "101149329",
+   "a": "RESHAPE",
+   "t": "Revolutionizing Sustainable Architecture with High-Efficiency Geopolymer Thermoelectric Modules for Energy Harvesting",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 189687,
+   "org": "TECHNISCHE UNIVERSITAT DARMSTADT",
+   "cc": "DE",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101149329"
+  },
+  {
+   "id": "101147514",
+   "a": "BLASTEX",
+   "t": "Blast Resistant Self-Centering Textile Reinforced Concrete Strengthening",
+   "s": "2025-09-01",
+   "e": "2029-02-28",
+   "eu": 319273,
+   "org": "CESKE VYSOKE UCENI TECHNICKE V PRAZE",
+   "cc": "CZ",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101147514"
+  },
+  {
+   "id": "101206047",
+   "a": "EcoCemXplore",
+   "t": "Exploring Eco-efficient blended cements: Innovations in performance and sustainability",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 260347,
+   "org": "UNIVERSITY OF BATH",
+   "cc": "UK",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101206047"
+  },
+  {
+   "id": "101211970",
+   "a": "SHIMAERA",
+   "t": "Spectroscopy of molecular Hydrogen Ions for the Metrology of fundAmEntal constants and mass RAtios (SHIMAERA)",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 226420,
+   "org": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+   "cc": "FR",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101211970"
+  },
+  {
+   "id": "101203962",
+   "a": "FAMCON",
+   "t": "Fatigue failure mechanism of marine concrete structures using multi-scale numerical modelling (FAMCON)",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 276187,
+   "org": "UNIVERSITY OF PLYMOUTH",
+   "cc": "UK",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101203962"
+  },
+  {
+   "id": "101211686",
+   "a": "RUJOI",
+   "t": "Enhancing the seismic resilience of Reinforced concrete structures Using rubber JOInts",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 276187,
+   "org": "UNIVERSITY OF STRATHCLYDE",
+   "cc": "UK",
+   "tp": [
+    "struct",
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101211686"
+  },
+  {
+   "id": "101207802",
+   "a": "STRENGTH",
+   "t": "Low-Carbon Geopolymer Textile Reinforced Concrete for Seismic Strengthening",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 260347,
+   "org": "THE UNIVERSITY OF SHEFFIELD",
+   "cc": "UK",
+   "tp": [
+    "struct",
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101207802"
+  },
+  {
+   "id": "101206150",
+   "a": "GRASSP",
+   "t": "Geoarchaeological Relations between Architectural Space and Social Practices",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 232916,
+   "org": "RIJKSUNIVERSITEIT GRONINGEN",
+   "cc": "NL",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101206150"
+  },
+  {
+   "id": "101203248",
+   "a": "MORPHEUS",
+   "t": "Modular electroactive nanopore architectures with atomic precision",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 194074,
+   "org": "UNIVERSIDAD DE CANTABRIA",
+   "cc": "ES",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101203248"
+  },
+  {
+   "id": "101208808",
+   "a": "VSDT-HiDM",
+   "t": "Vehicle-Sensing Digital Twin for Highway Maintenance Decision-Making",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 260347,
+   "org": "THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE",
+   "cc": "UK",
+   "tp": [
+    "struct"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101208808"
+  },
+  {
+   "id": "101214084",
+   "a": "HIBISCUS",
+   "t": "HIgh-performance circular and BIo-baSed materials in the Construction and bUilding Sector",
+   "s": "2025-09-01",
+   "e": "2029-08-31",
+   "eu": 7497302,
+   "org": "SOPREMA",
+   "cc": "FR",
+   "tp": [
+    "materials",
+    "building",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101214084"
+  },
+  {
+   "id": "101181560",
+   "a": "INNATURE",
+   "t": "ENHANCING BIODIVERSITY AND SOCIAL INCLUSION BY TRANSFORMING EUROPE'S LIVING ENVIRONMENTS",
+   "s": "2025-09-01",
+   "e": "2029-08-31",
+   "eu": 4999758,
+   "org": "TAMPEREEN KORKEAKOULUSAATIO SR",
+   "cc": "FI",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101181560"
+  },
+  {
+   "id": "101206766",
+   "a": "SMARTACULAR",
+   "t": "From Smart to Smartacular Built Environments: A Holistic Approach",
+   "s": "2025-09-01",
+   "e": "2028-02-29",
+   "eu": 291145,
+   "org": "UNIVERSITEIT VAN AMSTERDAM",
+   "cc": "NL",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101206766"
+  },
+  {
+   "id": "101206235",
+   "a": "LiqproofHouses",
+   "t": "Liquefaction-proof design of houses: key insights and tools",
+   "s": "2025-09-01",
+   "e": "2027-08-31",
+   "eu": 193643,
+   "org": "UNIVERSITA DEGLI STUDI DI PAVIA",
+   "cc": "IT",
+   "tp": [
+    "struct",
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101206235"
+  },
+  {
+   "id": "101236003",
+   "a": "Le Colaz",
+   "t": "Le' Colaz: Building an Adaptable Future Brick by Brick through A Comprehensive Framework for Circular, Secure, and AI-Optimized Sustainable Construction",
+   "s": "2025-09-01",
+   "e": "2029-02-28",
+   "eu": 3996920,
+   "org": "ETHNICON METSOVION POLYTECHNION",
+   "cc": "EL",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101236003"
+  },
+  {
+   "id": "101235536",
+   "a": "RADIANCE",
+   "t": "Robotic, Automated and DIgital solutions for improving building renovAtion and New Construction Efficiency (RADIANCE)",
+   "s": "2025-09-01",
+   "e": "2029-08-31",
+   "eu": 3999189,
+   "org": "UNIVERSIDAD DE VIGO",
+   "cc": "ES",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101235536"
+  },
+  {
+   "id": "101154320",
+   "a": "TOGETHER",
+   "t": "Smart source leveraging advanced multimode fiber and machine learning towards metrology applications",
+   "s": "2025-08-18",
+   "e": "2027-08-17",
+   "eu": 215534,
+   "org": "TAMPEREEN KORKEAKOULUSAATIO SR",
+   "cc": "FI",
+   "tp": [
+    "metrology"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101154320"
+  },
+  {
+   "id": "101163161",
+   "a": "IRASTRO",
+   "t": "MOLECULAR QUANTUM DYNAMICS IN LOW TEMPERATURE CONDENSED PHASE ASTROCHEMISTRY",
+   "s": "2025-08-01",
+   "e": "2031-07-31",
+   "eu": 12085363,
+   "org": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
+   "cc": "DE",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101163161"
+  },
+  {
+   "id": "101203887",
+   "a": "AIESHM",
+   "t": "ARTIFICIAL INTELLIGENCE ENHANCED STRUCTURAL HEALTH MONITORING FOR EVALUATION OF TIME-DEPENDENT STRUCTURAL PERFORMANCE OF AGEING RAILWAY BRIDGES",
+   "s": "2025-08-01",
+   "e": "2027-07-31",
+   "eu": 276187,
+   "org": "UNIVERSITY OF SOUTHAMPTON",
+   "cc": "UK",
+   "tp": [
+    "shm",
+    "struct"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101203887"
+  },
+  {
+   "id": "101205009",
+   "a": "iCWaste",
+   "t": "Value-driven AI-enhanced Construction Waste Management",
+   "s": "2025-08-01",
+   "e": "2027-07-31",
+   "eu": 276187,
+   "org": "UNIVERSITY OF NORTHUMBRIA AT NEWCASTLE",
+   "cc": "UK",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101205009"
+  },
+  {
+   "id": "101199069",
+   "a": "LCMMCMs",
+   "t": "Low-Carbon Multi-component Marine Cementitious Materials for Sustainable and Resilient Infrastructure",
+   "s": "2025-08-01",
+   "e": "2027-07-31",
+   "eu": 260347,
+   "org": "BRUNEL UNIVERSITY LONDON",
+   "cc": "UK",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101199069"
+  },
+  {
+   "id": "101202959",
+   "a": "MITHOS",
+   "t": "INNOVATIVE DECISION-MAKING TOOL FOR THE FEDERATED MONITORING, RE-DESIGN AND CONSERVATION OF MULTIMODAL TRANSPORT INFRASTRUCTURES",
+   "s": "2025-08-01",
+   "e": "2029-07-31",
+   "eu": 5000201,
+   "org": "ASOCIACION CENTRO TECNOLOGICO CEIT",
+   "cc": "ES",
+   "tp": [
+    "struct"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101202959"
+  },
+  {
+   "id": "101160656",
+   "a": "UrbanSlide",
+   "t": "Getting Ahead of Landslides: Understanding Social and Environmental Interactions to Anticipate Future Urban Landslide Risk",
+   "s": "2025-07-01",
+   "e": "2030-06-30",
+   "eu": 1499153,
+   "org": "UNIVERSITAT WIEN",
+   "cc": "AT",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101160656"
+  },
+  {
+   "id": "101210692",
+   "a": "QUANTHOGRAPHY",
+   "t": "Quantum Ptychography: Single-Shot High-Resolution Imaging of 1-100 nm using Coherent EUV: X-ray Light with Quantum Properties",
+   "s": "2025-07-01",
+   "e": "2028-06-30",
+   "eu": 432467,
+   "org": "TECHNISCHE UNIVERSITEIT DELFT",
+   "cc": "NL",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101210692"
+  },
+  {
+   "id": "101210582",
+   "a": "IMRA4CE",
+   "t": "Inhomogeneity Modelling of Reclaimed Asphalt for Circular Economy in Transport Infrastructure",
+   "s": "2025-07-01",
+   "e": "2027-06-30",
+   "eu": 276187,
+   "org": "LIVERPOOL JOHN MOORES UNIVERSITY",
+   "cc": "UK",
+   "tp": [
+    "struct",
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101210582"
+  },
+  {
+   "id": "101203240",
+   "a": "SMARTIN",
+   "t": "Smart digital solutions for multimodal, accessible, resilient, user-centric urban infrastructure",
+   "s": "2025-07-01",
+   "e": "2028-06-30",
+   "eu": 4999725,
+   "org": "EUROPEAN ROAD TRANSPORT TELEMATICS IMPLEMENTATION COORDINATION ORGANISATION: INTELLIGENT TRANSPORT SYSTEMS and SERVICES ",
+   "cc": "BE",
+   "tp": [
+    "shm",
+    "struct"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101203240"
+  },
+  {
+   "id": "101206714",
+   "a": "LIBRA",
+   "t": "Lignin integration in bituminous road applications",
+   "s": "2025-07-01",
+   "e": "2027-08-31",
+   "eu": 260347,
+   "org": "THE UNIVERSITY OF NOTTINGHAM",
+   "cc": "UK",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101206714"
+  },
+  {
+   "id": "101202433",
+   "a": "RESiLiTE",
+   "t": "Robust, Economical, Silicon-rich, Lightweight and Thermally Efficient battery packs",
+   "s": "2025-07-01",
+   "e": "2028-06-30",
+   "eu": 6184114,
+   "org": "KAUTEX TEXTRON GMBH and CO KG",
+   "cc": "DE",
+   "tp": [
+    "building"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101202433"
+  },
+  {
+   "id": "101204757",
+   "a": "BIOSUSMAT",
+   "t": "Mycelium-based Biochar Supported Sustainable High-Performance Phase Change Materials: Systematical Development and Practical Applications",
+   "s": "2025-06-02",
+   "e": "2027-06-01",
+   "eu": 209914,
+   "org": "FUNDACION UNIVERSIDAD FRANCISCO DE VITORIA",
+   "cc": "ES",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101204757"
+  },
+  {
+   "id": "101167045",
+   "a": "FATRESCON",
+   "t": "Concrete matrices for high-cycle-fatigue resistant, eco-efficient infrastructure",
+   "s": "2025-06-01",
+   "e": "2031-05-31",
+   "eu": 9993698,
+   "org": "VYSOKE UCENI TECHNICKE V BRNE",
+   "cc": "CZ",
+   "tp": [
+    "struct"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101167045"
+  },
+  {
+   "id": "101209631",
+   "a": "ZeroNegCon",
+   "t": "Development of Zero-Clinker, Negative-CO2 Concrete from the Atomic Scale",
+   "s": "2025-06-01",
+   "e": "2027-05-31",
+   "eu": 260347,
+   "org": "BRUNEL UNIVERSITY LONDON",
+   "cc": "UK",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101209631"
+  },
+  {
+   "id": "101207559",
+   "a": "NextSAC",
+   "t": "Next Generation Self-Sensing Asphalt Concretes for Road Digitalization",
+   "s": "2025-06-01",
+   "e": "2027-05-31",
+   "eu": 276187,
+   "org": "LIVERPOOL JOHN MOORES UNIVERSITY",
+   "cc": "UK",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101207559"
+  },
+  {
+   "id": "101204687",
+   "a": "CECECDW",
+   "t": "Assessing Carbon Emission Impacts of Circular Economy Measures for Construction and Demolition Wastes in the European Union",
+   "s": "2025-06-01",
+   "e": "2027-05-31",
+   "eu": 276187,
+   "org": "HERIOT-WATT UNIVERSITY",
+   "cc": "UK",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101204687"
+  },
+  {
+   "id": "101212998",
+   "a": "QuantERA III",
+   "t": "QUANTERA III RIA: COFUND IN QUANTUM TECHNOLOGIES",
+   "s": "2025-06-01",
+   "e": "2030-05-31",
+   "eu": 15000000,
+   "org": "NARODOWE CENTRUM NAUKI",
+   "cc": "PL",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101212998"
+  },
+  {
+   "id": "101213143",
+   "a": "ECOFUNC",
+   "t": "Eco-Friendly Circular and Functional Building Materials for Sustainable Construction",
+   "s": "2025-06-01",
+   "e": "2029-05-31",
+   "eu": 7154694,
+   "org": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+   "cc": "FI",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101213143"
+  },
+  {
+   "id": "101181766",
+   "a": "CIRCULAR-C",
+   "t": "Novel biobased formulations for CIRCULAR Construction materials",
+   "s": "2025-06-01",
+   "e": "2029-05-31",
+   "eu": 3999998,
+   "org": "VLAAMSE INSTELLING VOOR TECHNOLOGISCH ONDERZOEK N.V.",
+   "cc": "BE",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101181766"
+  },
+  {
+   "id": "101217884",
+   "a": "C2CA",
+   "t": "Revolutionary solution to unlock concrete-to-concrete circularity",
+   "s": "2025-06-01",
+   "e": "2027-05-31",
+   "eu": 2499999,
+   "org": "C2CA TECHNOLOGY BV",
+   "cc": "NL",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101217884"
+  },
+  {
+   "id": "101178082",
+   "a": "SARAH",
+   "t": "uSer-centred civil infrAstructure Reliable Assessment and Healing",
+   "s": "2025-06-01",
+   "e": "2028-05-31",
+   "eu": 5971002,
+   "org": "COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES",
+   "cc": "FR",
+   "tp": [
+    "struct"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101178082"
+  },
+  {
+   "id": "101153525",
+   "a": "VIBRATIONCLEAR",
+   "t": "Inerter-based vibrating barrier for seismic protection of a cluster of building structures",
+   "s": "2025-05-01",
+   "e": "2027-04-30",
+   "eu": 188590,
+   "org": "POLITECNICO DI TORINO",
+   "cc": "IT",
+   "tp": [
+    "struct"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101153525"
+  },
+  {
+   "id": "101170022",
+   "a": "MightyMirrors",
+   "t": "Multifunctional Cavity Mirrors for Next-Generation Ultra-Stable Lasers",
+   "s": "2025-05-01",
+   "e": "2030-04-30",
+   "eu": 1972500,
+   "org": "TECHNISCHE UNIVERSITAET BRAUNSCHWEIG",
+   "cc": "DE",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101170022"
+  },
+  {
+   "id": "101212358",
+   "a": "COSMIC",
+   "t": "COmbined Spectroscopy and Molecular-scale Imaging of Conjugated polymers",
+   "s": "2025-05-01",
+   "e": "2027-04-30",
+   "eu": 260347,
+   "org": "THE UNIVERSITY OF BIRMINGHAM",
+   "cc": "UK",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101212358"
+  },
+  {
+   "id": "101205617",
+   "a": "GaToR",
+   "t": "Graphene Quantum Sensors",
+   "s": "2025-05-01",
+   "e": "2027-04-30",
+   "eu": 202125,
+   "org": "UNIVERSITY OF STUTTGART",
+   "cc": "DE",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101205617"
+  },
+  {
+   "id": "101170477",
+   "a": "ULTRATWISTROICS",
+   "t": "Engineering ultra-quantum materials with multiferroic super-moiré heterostructures",
+   "s": "2025-05-01",
+   "e": "2030-04-30",
+   "eu": 1999484,
+   "org": "AALTO KORKEAKOULUSAATIO SR",
+   "cc": "FI",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101170477"
+  },
+  {
+   "id": "101206553",
+   "a": "GoodVibes",
+   "t": "Leveraging Vibration for Earthquake Safety: Development of a Vibration-Assisted Friction Damper to Protect Buildings and Communities from Earthquakes",
+   "s": "2025-05-01",
+   "e": "2027-04-30",
+   "eu": 232916,
+   "org": "TECHNISCHE UNIVERSITEIT DELFT",
+   "cc": "NL",
+   "tp": [
+    "struct",
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101206553"
+  },
+  {
+   "id": "101211105",
+   "a": "VIBRATS",
+   "t": "Vertical Bridge Deck Acceleration Investigation Considering Ballasted Track Stability and Train Running Safety",
+   "s": "2025-05-01",
+   "e": "2027-04-30",
+   "eu": 236340,
+   "org": "KUNGLIGA TEKNISKA HOEGSKOLAN",
+   "cc": "SE",
+   "tp": [
+    "struct",
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101211105"
+  },
+  {
+   "id": "101203037",
+   "a": "SCUDO",
+   "t": "SAFE AND COMPREHENSIVE URBAN DEVELOPMENT AND TRANSPORT MANAGEMENT FOR DISRUPTION-RESILIENT OPERATIONS",
+   "s": "2025-05-01",
+   "e": "2028-04-30",
+   "eu": 3499456,
+   "org": "EUROPEAN ROAD TRANSPORT TELEMATICS IMPLEMENTATION COORDINATION ORGANISATION: INTELLIGENT TRANSPORT SYSTEMS and SERVICES ",
+   "cc": "BE",
+   "tp": [
+    "struct"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101203037"
+  },
+  {
+   "id": "101203049",
+   "a": "MOVEO",
+   "t": "Intelligent Framework for Inclusive and Seamless Transport Infrastructure and Mobility Services",
+   "s": "2025-05-01",
+   "e": "2028-10-31",
+   "eu": 4998495,
+   "org": "CENTRO DE ESTUDIOS DE MATERIALES Y CONTROL DE OBRA SA",
+   "cc": "ES",
+   "tp": [
+    "struct"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101203049"
+  },
+  {
+   "id": "101217521",
+   "a": "Elementic",
+   "t": "Rebuilding our world with new carbon elements that turn buildings into carbon storage structures",
+   "s": "2025-05-01",
+   "e": "2027-04-30",
+   "eu": 2497596,
+   "org": "Fifth Innovation Oy",
+   "cc": "FI",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101217521"
+  },
+  {
+   "id": "101212747",
+   "a": "CIRCBUILT",
+   "t": "CIRCular bio-based products for the BUILT environment",
+   "s": "2025-05-01",
+   "e": "2028-04-30",
+   "eu": 3999295,
+   "org": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+   "cc": "FI",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101212747"
+  },
+  {
+   "id": "101200637",
+   "a": "SUBLIME",
+   "t": "Submarine Landslides Impact on Coastal and Offshore Environments: Modelling and Forecasting",
+   "s": "2025-04-15",
+   "e": "2027-04-14",
+   "eu": 260347,
+   "org": "THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE",
+   "cc": "UK",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101200637"
+  },
+  {
+   "id": "101163251",
+   "a": "UNREST",
+   "t": "UNveiling dynamics of Rapid Erosion through advanced Seismic Techniques",
+   "s": "2025-04-01",
+   "e": "2030-03-31",
+   "eu": 1771915,
+   "org": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+   "cc": "FR",
+   "tp": [
+    "geo"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101163251"
+  },
+  {
+   "id": "101153013",
+   "a": "REVOLUTION_WIND",
+   "t": "REVOLUTIONising WIND blade life-cycle through circular design and Condition-Based Monitoring using multifunctional self-sensing 3D printed bonded structures and a multi-modal machine learning approach",
+   "s": "2025-03-01",
+   "e": "2027-02-28",
+   "eu": 172618,
+   "org": "INSTITUTO DE ENGENHARIA MECANICA",
+   "cc": "PT",
+   "tp": [
+    "shm"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101153013"
+  },
+  {
+   "id": "101182721",
+   "a": "MONUGEO",
+   "t": "Modern numerical methods for high-fidelity simulation of geohazards",
+   "s": "2025-03-01",
+   "e": "2029-02-28",
+   "eu": 1269600,
+   "org": "UNIVERSITAET FUER BODENKULTUR WIEN",
+   "cc": "AT",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101182721"
+  },
+  {
+   "id": "101165353",
+   "a": "FOrbQ",
+   "t": "A Fermionic Orbital Quantum Simulator with Local Digital Tunnelling Gates",
+   "s": "2025-03-01",
+   "e": "2030-02-28",
+   "eu": 2234475,
+   "org": "UNIVERSITY OF STRATHCLYDE",
+   "cc": "UK",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101165353"
+  },
+  {
+   "id": "101182840",
+   "a": "UPGRADE",
+   "t": "Upgrading geomaterials: from waste to resource",
+   "s": "2025-02-01",
+   "e": "2029-01-31",
+   "eu": 1117800,
+   "org": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+   "cc": "FR",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101182840"
+  },
+  {
+   "id": "101154353",
+   "a": "SIG-STM",
+   "t": "Investigating Quantum Phases at Extreme Charge Doping Limit by Scanning Tunneling Microscopy",
+   "s": "2025-01-01",
+   "e": "2026-12-31",
+   "eu": 199694,
+   "org": "AALTO KORKEAKOULUSAATIO SR",
+   "cc": "FI",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101154353"
+  },
+  {
+   "id": "101149851",
+   "a": "BioROAD2",
+   "t": "Biobased and Recycled paving materials with Optimised and Advanced Durability for ROAD infrastructures",
+   "s": "2025-01-01",
+   "e": "2026-12-31",
+   "eu": 191760,
+   "org": "UNIVERSITEIT ANTWERPEN",
+   "cc": "BE",
+   "tp": [
+    "materials",
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101149851"
+  },
+  {
+   "id": "101139298",
+   "a": "syn4cem",
+   "t": "In situ imaging of low-carbon CEMent hydration with SYNchrotron X-rays",
+   "s": "2025-01-01",
+   "e": "2029-12-31",
+   "eu": 2497880,
+   "org": "UNIVERSIDAD DE MALAGA",
+   "cc": "ES",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101139298"
+  },
+  {
+   "id": "101153975",
+   "a": "TADIM",
+   "t": "Tayloring Decoherence in Large Molecules",
+   "s": "2025-01-01",
+   "e": "2026-12-31",
+   "eu": 195914,
+   "org": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE CNRS",
+   "cc": "FR",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101153975"
+  },
+  {
+   "id": "101142364",
+   "a": "GETREAL",
+   "t": "Realizing designer quantum matter in van der Waals heterostructures",
+   "s": "2025-01-01",
+   "e": "2029-12-31",
+   "eu": 2498623,
+   "org": "AALTO KORKEAKOULUSAATIO SR",
+   "cc": "FI",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101142364"
+  },
+  {
+   "id": "101162852",
+   "a": "Q-EDGE",
+   "t": "Living on the Edge: Unraveling Electron Correlations and Topological Transport in Quantum Spin Hall Insulators",
+   "s": "2025-01-01",
+   "e": "2029-12-31",
+   "eu": 1500000,
+   "org": "UNIVERSITEIT TWENTE",
+   "cc": "NL",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101162852"
+  },
+  {
+   "id": "101162972",
+   "a": "LUMOCX",
+   "t": "sustainable LUnar Metal, Oxygen and Cement eXtraction methodology development",
+   "s": "2025-01-01",
+   "e": "2029-12-31",
+   "eu": 1499875,
+   "org": "UNIVERSITEIT GENT",
+   "cc": "BE",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101162972"
+  },
+  {
+   "id": "101182768",
+   "a": "ADAPT4CE",
+   "t": "Adaptive Digital Systems for Sustainable Construction and Material Management in the Circular Economy",
+   "s": "2025-01-01",
+   "e": "2028-12-31",
+   "eu": 1656000,
+   "org": "ETHNIKO KAI KAPODISTRIAKO PANEPISTIMIO ATHINON",
+   "cc": "EL",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101182768"
+  },
+  {
+   "id": "101184899",
+   "a": "Spectroscopy-at-IKU",
+   "t": "Spectroscopy@IKU: Manipulating and Characterizing Molecular Architectures: From Isolated Molecules to Molecular Crystals",
+   "s": "2025-01-01",
+   "e": "2029-12-31",
+   "eu": 2499973,
+   "org": "ISTANBUL KULTUR UNIVERSITY",
+   "cc": "TR",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101184899"
+  },
+  {
+   "id": "101165707",
+   "a": "FASTOMIC",
+   "t": "Ultrafast atomic-scale imaging and control of nonequilibrium phenomena in quantum materials",
+   "s": "2025-01-01",
+   "e": "2029-12-31",
+   "eu": 1572500,
+   "org": "RHEINISCHE FRIEDRICH-WILHELMS-UNIVERSITAT BONN",
+   "cc": "DE",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101165707"
+  },
+  {
+   "id": "101180525",
+   "a": "CIRCOFIN",
+   "t": "Circular Construction Finance",
+   "s": "2025-01-01",
+   "e": "2027-12-31",
+   "eu": 5999668,
+   "org": "LANDESHAUPTSTADT MUNCHEN",
+   "cc": "DE",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101180525"
+  },
+  {
+   "id": "101189678",
+   "a": "AMALTEA",
+   "t": "Advancing Green Deal Principles in sMart FacAde TechnoLogies for the construcTion sEctor based on AI, Data and Robotics",
+   "s": "2025-01-01",
+   "e": "2028-12-31",
+   "eu": 9999478,
+   "org": "FUNDACION TECNALIA RESEARCH and INNOVATION",
+   "cc": "ES",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101189678"
+  },
+  {
+   "id": "101135406",
+   "a": "SMILE CITY",
+   "t": "Sustainable Materials for Innovative, Low Emissions applications in the CIrcular ciTY",
+   "s": "2025-01-01",
+   "e": "2028-12-31",
+   "eu": 9356238,
+   "org": "ASSOCIATION EUROPEENNE RECYCLAGE PNEUS ETRA",
+   "cc": "FR",
+   "tp": [
+    "materials"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101135406"
+  },
+  {
+   "id": "101192047",
+   "a": "DigiFab",
+   "t": "Digital Process Chain for Energy Renovations Using Prefabrication",
+   "s": "2025-01-01",
+   "e": "2028-12-31",
+   "eu": 4999542,
+   "org": "UNIVERSITY COLLEGE CORK: NATIONAL UNIVERSITY OF IRELAND, CORK",
+   "cc": "IE",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101192047"
+  },
+  {
+   "id": "101169429",
+   "a": "FOURIER",
+   "t": "InnOvative ArtiFicial IntelligencE methodologIes for monitoRing and maintaining large scale complex infrastrUctures and obtaining greener, more Resilient and smart societies",
+   "s": "2024-12-01",
+   "e": "2028-11-30",
+   "eu": 3832812,
+   "org": "POLITECNICO DI TORINO",
+   "cc": "IT",
+   "tp": [
+    "shm"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101169429"
+  },
+  {
+   "id": "101178218",
+   "a": "BIOSAFIRE",
+   "t": "Development and manufacture of new, more sustainable and safer materials using biobased functionalised additives based on lingin and tannins to improve fire resistance.",
+   "s": "2024-12-01",
+   "e": "2028-05-31",
+   "eu": 9925163,
+   "org": "FUNDACION GAIKER",
+   "cc": "ES",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101178218"
+  },
+  {
+   "id": "101168031",
+   "a": "ASSESS",
+   "t": "Automated online monitoring of smart composite structures",
+   "s": "2024-11-01",
+   "e": "2028-10-31",
+   "eu": 2833005,
+   "org": "TECHNISCHE UNIVERSITEIT DELFT",
+   "cc": "NL",
+   "tp": [
+    "shm",
+    "materials"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101168031"
+  },
+  {
+   "id": "101178798",
+   "a": "United Circles",
+   "t": "UNITED CIRCLES: Networked industrial-urban symbiosis value chain demonstrators for biomaterials, CandDW, circular water loops and WWTPs, driven by Hubs 4 Circularity",
+   "s": "2024-11-01",
+   "e": "2028-10-31",
+   "eu": 19992863,
+   "org": "FUNDACION CARTIF",
+   "cc": "ES",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101178798"
+  },
+  {
+   "id": "101181021",
+   "a": "WoodStock",
+   "t": "Empowering climate-smart, circular, and zero-waste use of underutilized wood from the forest and building stock in the construction sector to support the New European Bauhaus",
+   "s": "2024-11-01",
+   "e": "2028-10-31",
+   "eu": 6861253,
+   "org": "UNIVERSITEIT GENT",
+   "cc": "BE",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101181021"
+  },
+  {
+   "id": "101182319",
+   "a": "TIMBERHAUS",
+   "t": "Climate-smart, circular, and sustainable solutions for use of wood in the construction sector",
+   "s": "2024-11-01",
+   "e": "2028-10-31",
+   "eu": 6972375,
+   "org": "TEKNOLOGISK INSTITUT",
+   "cc": "DK",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101182319"
+  },
+  {
+   "id": "101182689",
+   "a": "GRID",
+   "t": "Geotechnical Resilience through Intelligent Design",
+   "s": "2024-11-01",
+   "e": "2028-10-31",
+   "eu": 1242000,
+   "org": "UNIVERSITAET FUER BODENKULTUR WIEN",
+   "cc": "AT",
+   "tp": [
+    "geo"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101182689"
+  },
+  {
+   "id": "101162376",
+   "a": "FlexiForm",
+   "t": "FlexiForm: Structurally and materially informed design and fabrication strategies for knitted textile formworks for concrete structures",
+   "s": "2024-10-01",
+   "e": "2028-09-30",
+   "eu": 1322281,
+   "org": "TECHNISCHE UNIVERSITAET MUENCHEN",
+   "cc": "DE",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101162376"
+  },
+  {
+   "id": "101161103",
+   "a": "UniversalTimberSlab",
+   "t": "Computational design, fabrication and engineering methods for unconstrained, highly resource efficient, point-supported timber slabs in multi-storey buildings",
+   "s": "2024-10-01",
+   "e": "2027-09-30",
+   "eu": 3262112,
+   "org": "UNIVERSITY OF STUTTGART",
+   "cc": "DE",
+   "tp": [
+    "materials"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101161103"
+  },
+  {
+   "id": "101141410",
+   "a": "HIMMS",
+   "t": "Hidden metastable mesoscopic states in quantum materials",
+   "s": "2024-10-01",
+   "e": "2029-09-30",
+   "eu": 2422253,
+   "org": "INSTITUT JOZEF STEFAN",
+   "cc": "SI",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101141410"
+  },
+  {
+   "id": "101162318",
+   "a": "AM2PM",
+   "t": "ADDITIVE TO PREDICTIVE MANUFACTURING FOR MULTISTOREY CONSTRUCTION USING LEARNING BY PRINTING AND NETWORKED ROBOTICS",
+   "s": "2024-10-01",
+   "e": "2028-09-30",
+   "eu": 3605988,
+   "org": "TECHNION: ISRAEL INSTITUTE OF TECHNOLOGY",
+   "cc": "IL",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101162318"
+  },
+  {
+   "id": "101162423",
+   "a": "SCENE-B",
+   "t": "Sustainable Concrete Freeforming for the New European Bauhaus",
+   "s": "2024-10-01",
+   "e": "2027-09-30",
+   "eu": 3585750,
+   "org": "SINTEF AS",
+   "cc": "NO",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101162423"
+  },
+  {
+   "id": "101178403",
+   "a": "PRIM-ROCK",
+   "t": "PRocess Innovations for the Mineral industry focusing on ROasting and Calcination Kiln technologies and supported by novel pre- and post-processing",
+   "s": "2024-10-01",
+   "e": "2028-09-30",
+   "eu": 9991828,
+   "org": "ETHNICON METSOVION POLYTECHNION",
+   "cc": "EL",
+   "tp": [
+    "materials"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101178403"
+  },
+  {
+   "id": "101105772",
+   "a": "MICRO-INSERT",
+   "t": "Microbially Induced Mineralisation of Wood for Improved Fire Resistance",
+   "s": "2024-09-01",
+   "e": "2027-01-31",
+   "eu": 171399,
+   "org": "UNIVERZA NA PRIMORSKEM UNIVERSITA DEL LITORALE",
+   "cc": "SI",
+   "tp": [
+    "materials",
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101105772"
+  },
+  {
+   "id": "101124701",
+   "a": "URBAN-DELTA",
+   "t": "Metropolises in the Mud Innovation in Delta Building Technology in Europe and China in the pre-Industrial Age",
+   "s": "2024-09-01",
+   "e": "2029-08-31",
+   "eu": 1995000,
+   "org": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+   "cc": "BE",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101124701"
+  },
+  {
+   "id": "101125625",
+   "a": "HIGHRES",
+   "t": "High resolution dual comb spectroscopy and ranging",
+   "s": "2024-09-01",
+   "e": "2029-08-31",
+   "eu": 1987368,
+   "org": "UNIVERSITE LIBRE DE BRUXELLES",
+   "cc": "BE",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101125625"
+  },
+  {
+   "id": "101154676",
+   "a": "MolQuMag",
+   "t": "Molecular Quantum Magnets on graphene as novel spin qubit platforms",
+   "s": "2024-09-01",
+   "e": "2027-08-31",
+   "eu": 293445,
+   "org": "ASOCIACION CENTRO DE INVESTIGACION COOPERATIVA EN NANOCIENCIAS CIC NANOGUNE",
+   "cc": "ES",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101154676"
+  },
+  {
+   "id": "101146673",
+   "a": "MulHazardRes",
+   "t": "Resilience enhancement of fire-protected steel frames under multi-hazards",
+   "s": "2024-09-01",
+   "e": "2027-09-30",
+   "eu": 169326,
+   "org": "PANEPISTIMIO PATRON",
+   "cc": "EL",
+   "tp": [
+    "struct"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101146673"
+  },
+  {
+   "id": "101169048",
+   "a": "QuiVal",
+   "t": "Quantum Inspired Valuation of circular real estate",
+   "s": "2024-09-01",
+   "e": "2028-08-31",
+   "eu": 2748477,
+   "org": "TECHNISCHE UNIVERSITEIT DELFT",
+   "cc": "NL",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101169048"
+  },
+  {
+   "id": "101109303",
+   "a": "SrSiO3-basedCement",
+   "t": "SrSiO3-based Dental Pulp Capping Cement",
+   "s": "2024-08-15",
+   "e": "2027-02-14",
+   "eu": 283438,
+   "org": "NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET NTNU",
+   "cc": "NO",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101109303"
+  },
+  {
+   "id": "101087060",
+   "a": "GRAVITE",
+   "t": "Geotechnical Research for spAce enVironments using an Innovative Tower Experiment",
+   "s": "2024-07-01",
+   "e": "2029-06-30",
+   "eu": 2294664,
+   "org": "INSTITUT SUPERIEUR DE L'AERONAUTIQUE ET DE L'ESPACE",
+   "cc": "FR",
+   "tp": [
+    "geo"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101087060"
+  },
+  {
+   "id": "101147004",
+   "a": "iDriving",
+   "t": "iDriving, Intelligent and Digital Roadway Infrastructure for Vehicles Integrated with Next-Gen Technologies",
+   "s": "2024-07-01",
+   "e": "2027-06-30",
+   "eu": 4998733,
+   "org": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+   "cc": "EL",
+   "tp": [
+    "geo"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101147004"
+  },
+  {
+   "id": "101147781",
+   "a": "DeCO2",
+   "t": "Dynamic Decarbonization Pathways Framework: Integrating Technological, Social, and Policy Innovations for Sustainable Renovations in the Built Environment",
+   "s": "2024-06-01",
+   "e": "2028-05-31",
+   "eu": 5997764,
+   "org": "INSTITUTE FOR EUROPEAN ENERGY AND CLIMATE POLICY STICHTING",
+   "cc": "NL",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101147781"
+  },
+  {
+   "id": "101135868",
+   "a": "MiSS",
+   "t": "Microwave Squeezing with Superconducting (meta)materials",
+   "s": "2024-06-01",
+   "e": "2027-05-31",
+   "eu": 2582102,
+   "org": "FONDAZIONE BRUNO KESSLER",
+   "cc": "IT",
+   "tp": [
+    "metrology"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101135868"
+  },
+  {
+   "id": "101147722",
+   "a": "AccesS",
+   "t": "Enhancing Accessibility and Sustainability in Smart Cities and Smart Buildings: The Universal Accessibility Suite Initiative",
+   "s": "2024-06-01",
+   "e": "2027-05-31",
+   "eu": 4849550,
+   "org": "ETHNIKO KENTRO EREVNAS KAI TECHNOLOGIKIS ANAPTYXIS",
+   "cc": "EL",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101147722"
+  },
+  {
+   "id": "101135107",
+   "a": "BioPhenom",
+   "t": "MULTIFUNCTIONAL BIOPHENOLS FOR SAFE AND RECYCLABLE MATERIALS",
+   "s": "2024-06-01",
+   "e": "2028-05-31",
+   "eu": 3677680,
+   "org": "TEKNOLOGIAN TUTKIMUSKESKUS VTT OY",
+   "cc": "FI",
+   "tp": [
+    "building"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101135107"
+  },
+  {
+   "id": "101147412",
+   "a": "SIRCULAR",
+   "t": "Sustainable and Integrated people centRiC solUtions for buiLding decArbonisation and circularity",
+   "s": "2024-06-01",
+   "e": "2027-11-30",
+   "eu": 5999644,
+   "org": "RINA CONSULTING SPA",
+   "cc": "IT",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101147412"
+  },
+  {
+   "id": "101147385",
+   "a": "Minority Report",
+   "t": "MITIGATING ENVIRONMENTAL DISRUPTIVE EVENTS USING PEOPLE-CENTRIC PREDICTIVE DIGITAL TECHNOLOGIES TO IMPROVE DISASTER AND CLIMATE RESILIENCE",
+   "s": "2024-06-01",
+   "e": "2027-11-30",
+   "eu": 4479124,
+   "org": "IES RandD",
+   "cc": "IE",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101147385"
+  },
+  {
+   "id": "101129909",
+   "a": "DISCOVER",
+   "t": "Digital, autonomous, Intelligent and Synchronous system for Continuous identification, Optimization and Value Extraction of Resources from the end-of-use built environment",
+   "s": "2024-06-01",
+   "e": "2028-05-31",
+   "eu": 5997208,
+   "org": "UNIVERSITAT POLITECNICA DE CATALUNYA",
+   "cc": "ES",
+   "tp": [
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101129909"
+  },
+  {
+   "id": "101129961",
+   "a": "SUM4Re",
+   "t": "Creating materials banks from digital urban mining",
+   "s": "2024-06-01",
+   "e": "2027-11-30",
+   "eu": 5999897,
+   "org": "UNIVERSIDAD DE VIGO",
+   "cc": "ES",
+   "tp": [
+    "materials",
+    "sustain"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101129961"
+  },
+  {
+   "id": "101147509",
+   "a": "STAR-track",
+   "t": "Support and networks To Accelerate the construction and Renovation innovation track to market",
+   "s": "2024-05-01",
+   "e": "2027-04-30",
+   "eu": 1881205,
+   "org": "NOBATEK",
+   "cc": "FR",
+   "tp": [
+    "sustain"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101147509"
+  },
+  {
+   "id": "101147850",
+   "a": "EvoRoads",
+   "t": "Evolutionary Solutions for Realising a Holistic Safe System Approach for All Road Users",
+   "s": "2024-05-01",
+   "e": "2027-04-30",
+   "eu": 4992381,
+   "org": "EUROPEAN ROAD TRANSPORT TELEMATICS IMPLEMENTATION COORDINATION ORGANISATION: INTELLIGENT TRANSPORT SYSTEMS and SERVICES ",
+   "cc": "BE",
+   "tp": [
+    "shm"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101147850"
   },
   {
    "id": "101301276",
@@ -2137,19 +4572,6 @@
    "u": "https://cordis.europa.eu/project/id/101340076"
   },
   {
-   "id": "101340306",
-   "a": "XAI-LAND",
-   "t": "Strengthening Research Excellence in Explainable AI-powered Landslide Forecasting through Twinning",
-   "s": "2027-02-01",
-   "e": "2030-01-31",
-   "eu": 1461787,
-   "org": "UNIVERSITY OF NIS- FACULTY OF ELECTRONIC ENGINEERING",
-   "cc": "RS",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101340306"
-  },
-  {
    "id": "101272574",
    "a": "RhyMED",
    "t": "Multimodal Entrainment and Dyslexia: A cross-linguistic investigation of rhythm using explainable machine learning",
@@ -2317,6 +4739,1059 @@
    "tp": [],
    "ai": true,
    "u": "https://cordis.europa.eu/project/id/101268039"
+  },
+  {
+   "id": "101311637",
+   "a": "EMANAIRE",
+   "t": "Empowering Human Agency in AI-Augmented Futures of Work",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 4732308,
+   "org": "STIFTELSEN HANDELSHOYSKOLEN BI",
+   "cc": "NO",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101311637"
+  },
+  {
+   "id": "101312032",
+   "a": "VIBES",
+   "t": "Integrating virology, artificial intelligence and biophotonics for innovative antiviral strategies against emerging flaviviruses",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 4063812,
+   "org": "LEIBNIZ-INSTITUT FUER PHOTONISCHE TECHNOLOGIEN E.V.",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101312032"
+  },
+  {
+   "id": "101266053",
+   "a": "ARCADE",
+   "t": "Atomically precise materials engineering through deep learning",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 2498394,
+   "org": "AALTO KORKEAKOULUSAATIO SR",
+   "cc": "FI",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101266053"
+  },
+  {
+   "id": "101335089",
+   "a": "ATLAS",
+   "t": "AI-assisted Analysis of Single Molecule Images for High-throughput Biomolecular Characterization",
+   "s": "2027-01-01",
+   "e": "2028-06-30",
+   "eu": 150000,
+   "org": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101335089"
+  },
+  {
+   "id": "101312165",
+   "a": "AI4Power",
+   "t": "AI4Power: Artificial Intelligence for low carbon Power systems",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 4611478,
+   "org": "ETHNICON METSOVION POLYTECHNION",
+   "cc": "EL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101312165"
+  },
+  {
+   "id": "101335322",
+   "a": "DeepSonic",
+   "t": "DeepSonic: Deep sea soundscapes from machine learning",
+   "s": "2027-01-01",
+   "e": "2028-06-30",
+   "eu": 150000,
+   "org": "UNIVERSITY COLLEGE LONDON",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101335322"
+  },
+  {
+   "id": "101311065",
+   "a": "T4I",
+   "t": "Transforming Research Universities for Safety and Traceability, Fostering Impact through Modernisation, Partnerships, AI, and Collaborative Transformation",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 4998784,
+   "org": "ARISTOTELIO PANEPISTIMIO THESSALONIKIS",
+   "cc": "EL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101311065"
+  },
+  {
+   "id": "101266122",
+   "a": "GENESIS",
+   "t": "A Logic-Grounded Language Model Paradigm For Relational Data",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 2488880,
+   "org": "EURECOM GIE",
+   "cc": "FR",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101266122"
+  },
+  {
+   "id": "101276151",
+   "a": "AI-SCAN",
+   "t": "Artificial Intelligence Integrated Scattering Type Near Field Optical Microscopy for Early and Transformative Cancer Detection",
+   "s": "2027-01-01",
+   "e": "2028-12-31",
+   "eu": 196976,
+   "org": "VILNIAUS UNIVERSITETAS",
+   "cc": "LT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101276151"
+  },
+  {
+   "id": "101250347",
+   "a": "SAIL",
+   "t": "Sustainable Artificial Intelligence Laboratory",
+   "s": "2027-01-01",
+   "e": "2032-12-31",
+   "eu": 13000000,
+   "org": "INESC ID INSTITUTO DE ENGENHARIADE SISTEMAS E COMPUTADORES INVESTIGACAO E DESENVOLVIMENTO EM LISBOA",
+   "cc": "PT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101250347"
+  },
+  {
+   "id": "101266960",
+   "a": "ExtractiveSeeing",
+   "t": "Extractive Seeing: AI-Assisted Photography in the Context of Ecological Crisis",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 2481349,
+   "org": "THE UNIVERSITY OF LIVERPOOL",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101266960"
+  },
+  {
+   "id": "101268238",
+   "a": "TRACINGSCRIBES",
+   "t": "Tracing Scribes and Scrolls: Locating the Production and Writing of the Dead Sea Scrolls Using Analytical Chemistry, Artificial Intelligence, and Palaeography",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 2492476,
+   "org": "RIJKSUNIVERSITEIT GRONINGEN",
+   "cc": "NL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101268238"
+  },
+  {
+   "id": "101335415",
+   "a": "AICONIC",
+   "t": "Artificial Intelligence, CONstructed Images and immersive Critical Literacy",
+   "s": "2027-01-01",
+   "e": "2028-06-30",
+   "eu": 150000,
+   "org": "UNIVERSITA DEGLI STUDI DI MILANO",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101335415"
+  },
+  {
+   "id": "101301724",
+   "a": "UNMASK",
+   "t": "Unmasking the Higgs potential: next-generation machine learning for tracking, flavour tagging, and discovery",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 1500000,
+   "org": "STICHTING NEDERLANDSE WETENSCHAPPELIJK ONDERZOEK INSTITUTEN",
+   "cc": "NL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101301724"
+  },
+  {
+   "id": "101299841",
+   "a": "AutoBayes",
+   "t": "Unlocking Reliable Small-data AI through Bayesian Deep Learning",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 1499115,
+   "org": "TECHNISCHE UNIVERSITAT NURNBERG",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101299841"
+  },
+  {
+   "id": "101301794",
+   "a": "ILMATICS",
+   "t": "Atmospheric bioaerosols modelling and AI-powered simulation: From pollen protein sequencing to machine learning based molecular dynamics",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 1471397,
+   "org": "ILMATIETEEN LAITOS",
+   "cc": "FI",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101301794"
+  },
+  {
+   "id": "101325883",
+   "a": "LASSO",
+   "t": "Lifetime Advancement of Silicon Solar PV Operation: Catching, Understanding and Preventing Failures from Materials to AI-Enhanced Operation",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 3999946,
+   "org": "SCUOLA UNIVERSITARIA PROFESSIONALE DELLA SVIZZERA ITALIANA",
+   "cc": "CH",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101325883"
+  },
+  {
+   "id": "101264129",
+   "a": "GENERAL-AI",
+   "t": "THE AI GENERAL: ARTIFICIAL INTELLIGENCE AND MILITARY DECISIONS",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 2406337,
+   "org": "THE UNIVERSITY OF EXETER",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101264129"
+  },
+  {
+   "id": "101338810",
+   "a": "GENPOLAR",
+   "t": "Uncovering the Generative Mechanisms of Hate Speech and Opinion Polarization in Online Communities",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 346390,
+   "org": "BRUNEL UNIVERSITY LONDON",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101338810"
+  },
+  {
+   "id": "101341578",
+   "a": "LOGOS",
+   "t": "Lie theOretic and algebraic foundations for quantum computing, graph neural networks and Generative AI applicatiOnS",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 1121890,
+   "org": "ALMA MATER STUDIORUM: UNIVERSITA DI BOLOGNA",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101341578"
+  },
+  {
+   "id": "101301696",
+   "a": "ARETEOS",
+   "t": "AI-Powered and Robot-Assisted Opto-Acoustic Evaluation of Systemic Microangiopathy for Ulcer Healing Outcomes in Type 2 Diabetes",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 1499068,
+   "org": "UNIVERSITATSKLINIKUM ERLANGEN",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101301696"
+  },
+  {
+   "id": "101326137",
+   "a": "GENESIS-EU",
+   "t": "GENErative digital Spine for Integrated energy Systems in EUrope​",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 7999887,
+   "org": "IST-ID ASSOCIACAO DO INSTITUTO SUPERIOR TECNICO PARA A INVESTIGACAO E O DESENVOLVIMENTO",
+   "cc": "PT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101326137"
+  },
+  {
+   "id": "101326380",
+   "a": "GenAISIS",
+   "t": "A Pan-European Generative AI-based Digital Spine for a Software-defined Interoperable Smart Energy System",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 7999856,
+   "org": "ETHNICON METSOVION POLYTECHNION",
+   "cc": "EL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101326380"
+  },
+  {
+   "id": "101333756",
+   "a": "SFERELATO",
+   "t": "A Supportive Framework for Ethics and Reflexivity in Emerging digitaL and AI Research",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 1917287,
+   "org": "NATIONAL CENTER FOR SCIENTIFIC RESEARCH \"\"DEMOKRITOS\"\"\"\"",
+   "cc": "EL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101333756"
+  },
+  {
+   "id": "101340046",
+   "a": "AI-SPACE",
+   "t": "Artificial Intelligence for Space: Advancing Capabilities through Excellence",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 1497667,
+   "org": "CENTRUM BADAN KOSMICZNYCH PAN",
+   "cc": "PL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101340046"
+  },
+  {
+   "id": "101304250",
+   "a": "THINKMETAL",
+   "t": "The Material Production of AI's Cognition",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 1437511,
+   "org": "UNIVERSITY OF DURHAM",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101304250"
+  },
+  {
+   "id": "101341806",
+   "a": "AIStars4EU",
+   "t": "European Research Mobility Network for Sovereign, Scalable and Trustworthy AI Systems",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 1649230,
+   "org": "UNIVERSITAT ROVIRA I VIRGILI",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101341806"
+  },
+  {
+   "id": "101302721",
+   "a": "AI-AUTH",
+   "t": "Deep Authoritarianism: Anti-Democratic Politics in an Era of Artificial Intelligence",
+   "s": "2027-01-01",
+   "e": "2031-12-31",
+   "eu": 1476877,
+   "org": "UNIVERSITY OF SOUTHAMPTON",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101302721"
+  },
+  {
+   "id": "101334762",
+   "a": "Q-MIND",
+   "t": "Quantitative neuroiMaging In early Neurodegenerative Disease",
+   "s": "2027-01-01",
+   "e": "2028-06-30",
+   "eu": 150000,
+   "org": "THE UNIVERSITY OF NOTTINGHAM",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101334762"
+  },
+  {
+   "id": "101326100",
+   "a": "REPVAIR",
+   "t": "REPAIR OF PHOTOVOLTAICS MODULES VIA AI-BASED ALGORITHMS AND ROBOTICS",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 3999996,
+   "org": "ZABALA INNOVATION CONSULTING SA",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101326100"
+  },
+  {
+   "id": "101336361",
+   "a": "SYMBA",
+   "t": "SYMbiotic collaboration to build Portuguese Battery life-cycle assessment capacity with AI-assistance for enhanced results accuracy",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 1494075,
+   "org": "INEGI: INSTITUTO DE CIENCIA E INOVACAO EM ENGENHARIA MECANICA E ENGENHARIA INDUSTRIAL",
+   "cc": "PT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101336361"
+  },
+  {
+   "id": "101270257",
+   "a": "HOMEWISE",
+   "t": "Fostering Collaborative Behavioural Dynamics and AI-Driven Solutions for Household Food Waste Intelligent Sustainability and Engagement",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 3999381,
+   "org": "EXUS SOFTWARE MONOPROSOPI ETAIRIA PERIORISMENIS EVTHINIS",
+   "cc": "EL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101270257"
+  },
+  {
+   "id": "101341284",
+   "a": "SMARTWIN",
+   "t": "Smart Machine Learning for Trustworthy Energy Control in Buildings and Urban Districts through Twinning for Excellence",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 1499794,
+   "org": "TALLINNA TEHNIKAÜLIKOOL",
+   "cc": "EE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101341284"
+  },
+  {
+   "id": "101206299",
+   "a": "LASERGWO",
+   "t": "Leveraging Artificial intelligence for Astrophysical Source parameter Estimation and Rapid electromagnetic follow-up with the future space-based Gravitational Waves Observatory",
+   "s": "2026-12-01",
+   "e": "2029-11-30",
+   "eu": 416941,
+   "org": "MAX-PLANCK-GESELLSCHAFT ZUR FORDERUNG DER WISSENSCHAFTEN EV",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101206299"
+  },
+  {
+   "id": "101273975",
+   "a": "PHAST",
+   "t": "PHAST: Physics-informed High-speed AI Suite for Two-phase boiling heat transfer",
+   "s": "2026-12-01",
+   "e": "2028-11-30",
+   "eu": 260347,
+   "org": "THE UNIVERSITY OF NOTTINGHAM",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101273975"
+  },
+  {
+   "id": "101280955",
+   "a": "AUSPICE",
+   "t": "AI Usage Strategies: Policy, Institutions and Consequences in Europe",
+   "s": "2026-12-01",
+   "e": "2028-11-30",
+   "eu": 209483,
+   "org": "ALMA MATER STUDIORUM: UNIVERSITA DI BOLOGNA",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101280955"
+  },
+  {
+   "id": "101279961",
+   "a": "BLOOM",
+   "t": "Birth and Labor Outcome Optimization through Multimodal AI",
+   "s": "2026-12-01",
+   "e": "2029-05-31",
+   "eu": 321948,
+   "org": "UNIVERSITA DEGLI STUDI GABRIELE D'ANNUNZIO DI CHIETI-PESCARA",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101279961"
+  },
+  {
+   "id": "101270180",
+   "a": "DeTAI",
+   "t": "Data-efficient model training for sustainable artificial intelligence",
+   "s": "2026-12-01",
+   "e": "2028-11-30",
+   "eu": 260347,
+   "org": "UNIVERSITY OF BATH",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101270180"
+  },
+  {
+   "id": "101313526",
+   "a": "NAVIGATE",
+   "t": "Next-generation AI and Computational Biology for Translational Excellence",
+   "s": "2026-12-01",
+   "e": "2032-11-30",
+   "eu": 1206000,
+   "org": "FUNDACIO DE RECERCA CLINIC BARCELONA-INSTITUT D INVESTIGACIONS BIOMEDIQUES AUGUST PI I SUNYER",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101313526"
+  },
+  {
+   "id": "101266749",
+   "a": "CLIMB",
+   "t": "Cognitively-Inspired Language Models for Investigating Human Language Acquisition and Processing",
+   "s": "2026-12-01",
+   "e": "2031-11-30",
+   "eu": 2476572,
+   "org": "UNIVERSITA DI PISA",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101266749"
+  },
+  {
+   "id": "101334879",
+   "a": "NAIVE",
+   "t": "Neotropical AI-assisted VErtebrate identification through ZooMS",
+   "s": "2026-12-01",
+   "e": "2028-05-31",
+   "eu": 150000,
+   "org": "UNIVERSITAT AUTONOMA DE BARCELONA",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101334879"
+  },
+  {
+   "id": "101267649",
+   "a": "TRANS-DECODE",
+   "t": "Translational Control Decoded: Predictive, Interpretable and Generative Models of mRNA Regulation",
+   "s": "2026-12-01",
+   "e": "2031-11-30",
+   "eu": 2487317,
+   "org": "MAX DELBRUECK CENTRUM FUER MOLEKULARE MEDIZIN IN DER HELMHOLTZ-GEMEINSCHAFT (MDC)",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101267649"
+  },
+  {
+   "id": "101334972",
+   "a": "BATMAT",
+   "t": "Closed-loop machine learning platform for the optimisation of battery materials",
+   "s": "2026-12-01",
+   "e": "2028-05-31",
+   "eu": 150000,
+   "org": "UNIVERSITE DU LUXEMBOURG",
+   "cc": "LU",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101334972"
+  },
+  {
+   "id": "101334856",
+   "a": "AIM-HIGH",
+   "t": "AI driven data compression for high-bandwidth brain neural sensing interfaces",
+   "s": "2026-12-01",
+   "e": "2028-05-31",
+   "eu": 150000,
+   "org": "STICHTING IMEC NEDERLAND",
+   "cc": "NL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101334856"
+  },
+  {
+   "id": "101340052",
+   "a": "POLARIS",
+   "t": "Strengthening Research Excellence and Institutional Capacity in Policy-Oriented Urban Living Intelligence for Regenerative and Inclusive Cities",
+   "s": "2026-12-01",
+   "e": "2029-11-30",
+   "eu": 1498667,
+   "org": "FACULTY OF ECONOMICS NIS",
+   "cc": "RS",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101340052"
+  },
+  {
+   "id": "101338545",
+   "a": "STRIDE",
+   "t": "Structured Twinning for Responsible Institutional Decision-making in Europe for AI-driven Energy Systems",
+   "s": "2026-12-01",
+   "e": "2029-11-30",
+   "eu": 1400622,
+   "org": "TECHNICAL UNIVERSITY OF SOFIA",
+   "cc": "BG",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101338545"
+  },
+  {
+   "id": "101344889",
+   "a": "BIRDS TOUR",
+   "t": "Behavioral Insights for Regenerative Destinations and Sustainable Tourism based on Neuromarketing Assessments",
+   "s": "2026-12-01",
+   "e": "2030-11-30",
+   "eu": 506660,
+   "org": "UNIVERSITAT DE VALENCIA",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101344889"
+  },
+  {
+   "id": "101284681",
+   "a": "NPF-ML",
+   "t": "Machine Learning for Detection and Forecasting of Aerosol Events Using Long-Term Aerosol Measurements from Coastal, Rural and Urban Environments",
+   "s": "2026-11-30",
+   "e": "2028-11-29",
+   "eu": 196976,
+   "org": "VALSTYBINIS MOKSLINIU TYRIMU INSTITUTAS FIZINIU IR TECHNOLOGIJOS MOKSLU CENTRAS",
+   "cc": "LT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101284681"
+  },
+  {
+   "id": "101274715",
+   "a": "MatLearn",
+   "t": "Physics-Informed Machine Learning for Rapid Characterisation of Semiconductors",
+   "s": "2026-11-16",
+   "e": "2028-11-15",
+   "eu": 260347,
+   "org": "THE CHANCELLOR MASTERS AND SCHOLARS OF THE UNIVERSITY OF CAMBRIDGE",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101274715"
+  },
+  {
+   "id": "101276152",
+   "a": "WATSAI",
+   "t": "WATer and the Sustainability of Artificial Intelligence: political economy, infrastructure and the water-energy nexus",
+   "s": "2026-11-02",
+   "e": "2029-11-01",
+   "eu": 317923,
+   "org": "UNIVERSITA' DEGLI STUDI DI BERGAMO",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101276152"
+  },
+  {
+   "id": "101280817",
+   "a": "DELIGHT-FM",
+   "t": "Dissecting early-life immunity in gut homeostasis, tolerance, and dysregulation using foundation models",
+   "s": "2026-11-01",
+   "e": "2028-12-31",
+   "eu": 305272,
+   "org": "THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101280817"
+  },
+  {
+   "id": "101273808",
+   "a": "Micro-PINN",
+   "t": "Physics-Informed Neural Networks for Boiling Flow Reconstruction: Resolving Microlayer Dynamics",
+   "s": "2026-11-01",
+   "e": "2028-10-31",
+   "eu": 276187,
+   "org": "IMPERIAL COLLEGE OF SCIENCE TECHNOLOGY AND MEDICINE",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101273808"
+  },
+  {
+   "id": "101299940",
+   "a": "HUMAN-AI",
+   "t": "Higher Education in the Age of AI, How Can We Preserve the Human Dimension of Teaching and Learning?",
+   "s": "2026-11-01",
+   "e": "2030-10-31",
+   "eu": 816630,
+   "org": "UNIWERSYTET SLASKI W KATOWICACH",
+   "cc": "PL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101299940"
+  },
+  {
+   "id": "101270444",
+   "a": "AURORA",
+   "t": "Advanced User-centric, Trustworthy and Privacy-preserving AI-powered Search Engine",
+   "s": "2026-11-01",
+   "e": "2028-10-31",
+   "eu": 260347,
+   "org": "THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101270444"
+  },
+  {
+   "id": "101299493",
+   "a": "REALI3SE",
+   "t": "Bridging Igneous Petrology and Machine Learning through Intersectoral, Interdisciplinary, and Intercontinental Staff Exchanges",
+   "s": "2026-11-01",
+   "e": "2030-10-31",
+   "eu": 1172340,
+   "org": "UNIVERSITA DEGLI STUDI DI PERUGIA",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101299493"
+  },
+  {
+   "id": "101291378",
+   "a": "RenAI",
+   "t": "RENAI, RESPONSIBLE AI INFRASTRUCTURES FOR SCIENTIFIC EXCELLENCE",
+   "s": "2026-11-01",
+   "e": "2029-10-31",
+   "eu": 9954687,
+   "org": "ATHINA-EREVNITIKO KENTRO KAINOTOMIAS STIS TECHNOLOGIES TIS PLIROFORIAS, TON EPIKOINONION KAI TIS GNOSIS",
+   "cc": "EL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101291378"
+  },
+  {
+   "id": "101300007",
+   "a": "HyperXAI",
+   "t": "Hypercomplex Explainable AI: Mathematical Foundations for Trustworthy Models",
+   "s": "2026-11-01",
+   "e": "2030-10-31",
+   "eu": 871740,
+   "org": "POLITECHNIKA KRAKOWSKA",
+   "cc": "PL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101300007"
+  },
+  {
+   "id": "101335328",
+   "a": "MDK_MINIBINDERS",
+   "t": "Validation of artificial intelligence-based minibinders and inhibitors of Midkine in immune resistant tumours",
+   "s": "2026-11-01",
+   "e": "2028-04-30",
+   "eu": 150000,
+   "org": "FUNDACION SECTOR PUBLICO ESTATAL CENTRO NACIONAL INVESTIGACIONES ONCOLOGICAS CARLOS III",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101335328"
+  },
+  {
+   "id": "101331394",
+   "a": "SubstellarLLM",
+   "t": "A Domain-Adapted Multimodal AI Platform for Substellar Astronomy: Foundation Models, Vision- Language Spectral Analysis, Retrieval-Augmented Generation, and Automated Research Workflows",
+   "s": "2026-11-01",
+   "e": "2028-04-30",
+   "eu": 150000,
+   "org": "INSTITUTO DE ASTROFISICA DE CANARIAS",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101331394"
+  },
+  {
+   "id": "101318812",
+   "a": "ESSENTIAL",
+   "t": "ENHANCED CCAM FUNCTIONALITIES WITH OUTSTANDING SAFETY AND SECURITY THROUGH EDGE-AI AND NEW ARCHITECTURES",
+   "s": "2026-11-01",
+   "e": "2029-10-31",
+   "eu": 3999248,
+   "org": "FUNDACION CENTRO DE TECNOLOGIAS DE INTERACCION VISUAL Y COMUNICACIONES VICOMTECH",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101318812"
+  },
+  {
+   "id": "101277727",
+   "a": "AURORA",
+   "t": "AURORA, AI for User Engagement, Resilience and Reach in Cultural Organisations",
+   "s": "2026-11-01",
+   "e": "2029-04-30",
+   "eu": 226420,
+   "org": "VILNIAUS UNIVERSITETAS",
+   "cc": "LT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101277727"
+  },
+  {
+   "id": "101309525",
+   "a": "BorderAI",
+   "t": "AI-driven multisensor fusion-based border control for seamless and lawful traveller crossings",
+   "s": "2026-11-01",
+   "e": "2029-10-31",
+   "eu": 3497462,
+   "org": "LEGIND TECHNOLOGIES AS",
+   "cc": "DK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101309525"
+  },
+  {
+   "id": "101335225",
+   "a": "NEMESYS",
+   "t": "Next-generation AI-powered fraMEwork for radiative cooling SYStems design, optimisation and market uptake",
+   "s": "2026-11-01",
+   "e": "2028-04-30",
+   "eu": 150000,
+   "org": "UNIVERSITA DEGLI STUDI DI PERUGIA",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101335225"
+  },
+  {
+   "id": "101304757",
+   "a": "RIVAIRA",
+   "t": "Regional Innovation Valleys for AI-Driven Regional Acceleration",
+   "s": "2026-11-01",
+   "e": "2031-10-31",
+   "eu": 5008781,
+   "org": "NEMZETI INNOVACIOS UGYNOKSEG NONPROFIT ZRT",
+   "cc": "HU",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101304757"
+  },
+  {
+   "id": "101318911",
+   "a": "CONCENTRA",
+   "t": "CONTEXT-AWARE, ENERGY-EFFICIENT, AND TRUSTWORTHY PERCEPTION SYSTEMS FOR CCAM WITH DISTRIBUTED AI AND NEXT-GENERATION SENSORS",
+   "s": "2026-11-01",
+   "e": "2030-10-31",
+   "eu": 3999974,
+   "org": "THE QUEEN'S UNIVERSITY OF BELFAST",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101318911"
+  },
+  {
+   "id": "101344668",
+   "a": "ADAPTECH",
+   "t": "Adaptive Digital Heritage: Personalized Experiences with Generative AI, XR, and Digital Twins",
+   "s": "2026-11-01",
+   "e": "2030-10-31",
+   "eu": 1582020,
+   "org": "UNIVERSITA DEGLI STUDI DI ROMA LA SAPIENZA",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101344668"
+  },
+  {
+   "id": "101344779",
+   "a": "CRAFTSENSE",
+   "t": "Craft Fermentation Sensing and Edge‑Ai for Low‑Cost Wine and Beer Quality Control",
+   "s": "2026-11-01",
+   "e": "2030-10-31",
+   "eu": 1768140,
+   "org": "UNIVERSIDAD DE GRANADA",
+   "cc": "ES",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101344779"
+  },
+  {
+   "id": "101300078",
+   "a": "GDLNeuralArt",
+   "t": "Geometric Deep Learning for Neural Artifacts: Symmetry-Aware Learning across Trained Model Weights, Internal Representations, and Gradients",
+   "s": "2026-11-01",
+   "e": "2031-10-31",
+   "eu": 1637500,
+   "org": "TECHNION: ISRAEL INSTITUTE OF TECHNOLOGY",
+   "cc": "IL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101300078"
+  },
+  {
+   "id": "101270855",
+   "a": "SIDEBIO",
+   "t": "Valorization of SIDestreams into BIOproducts through Microbial and AI-Enhanced Processes",
+   "s": "2026-11-01",
+   "e": "2030-10-31",
+   "eu": 4999682,
+   "org": "UAB Nando",
+   "cc": "LT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101270855"
+  },
+  {
+   "id": "101270039",
+   "a": "XHALA",
+   "t": "eXplainable Human-ALigned Ai copilot for next-gen cockpits",
+   "s": "2026-11-01",
+   "e": "2030-10-31",
+   "eu": 3491924,
+   "org": "DEUTSCHES FORSCHUNGSZENTRUM FUR KUNSTLICHE INTELLIGENZ GMBH",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101270039"
+  },
+  {
+   "id": "101278754",
+   "a": "INSPiRe",
+   "t": "Graph Deep Learning for detection of INtracellular and SPatial interactions Revealing niches",
+   "s": "2026-10-19",
+   "e": "2028-10-18",
+   "eu": 202125,
+   "org": "UNIVERSITAETSKLINIKUM AACHEN",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101278754"
+  },
+  {
+   "id": "101274837",
+   "a": "Val-PLAS",
+   "t": "Intelligent Microbial Platform for Plastic Valorisation via AI-guided Synthetic Biology",
+   "s": "2026-10-05",
+   "e": "2028-10-04",
+   "eu": 165205,
+   "org": "BOGAZICI UNIVERSITESI",
+   "cc": "TR",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101274837"
+  },
+  {
+   "id": "101272623",
+   "a": "StringCosmoAI",
+   "t": "String Cosmology in the AI Era",
+   "s": "2026-10-01",
+   "e": "2029-09-30",
+   "eu": 396991,
+   "org": "ALMA MATER STUDIORUM: UNIVERSITA DI BOLOGNA",
+   "cc": "IT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101272623"
+  },
+  {
+   "id": "101272264",
+   "a": "Net-Zero",
+   "t": "Artificial Intelligence-Driven Coordination Algorithms for Adaptive Fault Protection in Hybrid AC/DC Networks: Enhancing Grid Resilience and Blackout Prevention",
+   "s": "2026-10-01",
+   "e": "2028-09-30",
+   "eu": 276187,
+   "org": "UNIVERSITY OF GLASGOW",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101272264"
+  },
+  {
+   "id": "101274504",
+   "a": "CaVita-Phos",
+   "t": "Predicting Effective Plant Phosphopeptide, Calcium Formulations Using Machine Learning for Ca/Vitamin D3 and K2 Supplement Development via Pickering Emulsion",
+   "s": "2026-10-01",
+   "e": "2028-09-30",
+   "eu": 202125,
+   "org": "CHRISTIAN-ALBRECHTS-UNIVERSITAET ZU KIEL",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101274504"
+  },
+  {
+   "id": "101274561",
+   "a": "ARCADE",
+   "t": "Accelerated Redox Catalysis through AI-driven Design of Electrodes",
+   "s": "2026-10-01",
+   "e": "2028-09-30",
+   "eu": 307958,
+   "org": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
+   "cc": "CH",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101274561"
+  },
+  {
+   "id": "101269988",
+   "a": "NesySCALE",
+   "t": "NeSySCALE: Scalable and Trustworthy Neuro-Symbolic AI through ε-Guaranteed Approximate Inference",
+   "s": "2026-10-01",
+   "e": "2028-09-30",
+   "eu": 216240,
+   "org": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+   "cc": "BE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101269988"
+  },
+  {
+   "id": "101277303",
+   "a": "Perov-AccTEST",
+   "t": "AI-Driven Discovery of Stable Wide Band Gap Perovskite Materials for Perovskite-Silicon Multi-Junction Solar Cell",
+   "s": "2026-10-01",
+   "e": "2028-09-30",
+   "eu": 217965,
+   "org": "FORSCHUNGSZENTRUM JULICH GMBH",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101277303"
+  },
+  {
+   "id": "101265099",
+   "a": "MetaLight",
+   "t": "Development of a Physics-Informed, AI-driven Inverse-Design Framework for Multifunctional, Load-Bearing Acoustic Metamaterials",
+   "s": "2026-10-01",
+   "e": "2029-03-31",
+   "eu": 345127,
+   "org": "KATHOLIEKE UNIVERSITEIT LEUVEN",
+   "cc": "BE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101265099"
+  },
+  {
+   "id": "101299691",
+   "a": "FARMAR",
+   "t": "Farmer-in-the-loop heritage-aware AI and Robotic Mechanisation for Agricultural Resilience",
+   "s": "2026-10-01",
+   "e": "2030-09-30",
+   "eu": 1788570,
+   "org": "UNIVERSITY OF DURHAM",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101299691"
+  },
+  {
+   "id": "101299356",
+   "a": "NEURO-CHILD",
+   "t": "A Holistic Neuroarchitectural Approach to Child-Centred Healthcare Design: A Multimodal Framework Using Mixed Reality and Artificial Intelligence",
+   "s": "2026-10-01",
+   "e": "2030-09-30",
+   "eu": 681360,
+   "org": "SELCUK UNIVERSITESI",
+   "cc": "TR",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101299356"
   }
  ]
 }
