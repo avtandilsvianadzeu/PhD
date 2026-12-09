@@ -1,21 +1,7 @@
 {
- "read": "2026-12-08T19:02Z",
+ "read": "2026-12-09T11:59Z",
  "source": "EU Funding and Tenders portal",
  "items": [
-  {
-   "id": "f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN",
-   "t": "PIAST AI-Optimised Supercomputer",
-   "prog": "EU tender",
-   "kind": "Tender",
-   "st": "Open",
-   "opens": "2026-10-26",
-   "dl": "2026-12-10",
-   "tags": [
-    "AI",
-    "Computing"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN"
-  },
   {
    "id": "963e0d0f-4a64-4d8c-a47e-782eb09f7e2d-CN",
    "t": "Security works and maintenace services on security installations for the EU delegations, Residences and EEAS office buildings worldwide",
@@ -55,6 +41,20 @@
     "Metrology"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/isf-2026-tf2-ag-cyber-standard"
+  },
+  {
+   "id": "f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN",
+   "t": "PIAST AI-Optimised Supercomputer",
+   "prog": "EU tender",
+   "kind": "Tender",
+   "st": "Open",
+   "opens": "2026-10-26",
+   "dl": "2026-12-18",
+   "tags": [
+    "AI",
+    "Computing"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN"
   },
   {
    "id": "d58058b4-7b5e-4d70-82b6-ada492e3ec42-CN",
@@ -200,6 +200,19 @@
     "Computing"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46236562"
+  },
+  {
+   "id": "50e10df9-c96a-467c-9fe1-fa042dd139af-CN",
+   "t": "Provision of legal services and related consultancy for design and construction, rental, acquisition, maintenance and real estate law",
+   "prog": "EU tender",
+   "kind": "Tender",
+   "st": "Open",
+   "opens": "2026-12-09",
+   "dl": "2027-01-22",
+   "tags": [
+    "Construction"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/50e10df9-c96a-467c-9fe1-fa042dd139af-CN"
   },
   {
    "id": "HORIZON-CL6-2024-GOVERNANCE-01-7",
