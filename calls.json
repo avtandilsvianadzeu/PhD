@@ -1,34 +1,7 @@
 {
- "read": "2026-12-15T14:25Z",
+ "read": "2026-12-16T08:50Z",
  "source": "EU Funding and Tenders portal",
  "items": [
-  {
-   "id": "HORIZON-CL6-2024-CLIMATE-01-5",
-   "t": "Climate-smart use of wood in the construction sector to support the New European Bauhaus",
-   "prog": "Horizon Europe",
-   "kind": "Project call",
-   "st": "Open",
-   "opens": "2026-09-15",
-   "dl": "2026-12-15",
-   "tags": [
-    "Infrastructure",
-    "Construction"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/45656490"
-  },
-  {
-   "id": "ISF-2026-TF2-AG-CYBER-STANDARD",
-   "t": "Standardisation",
-   "prog": "EU programme",
-   "kind": "EU call",
-   "st": "Open",
-   "opens": "2026-09-15",
-   "dl": "2026-12-15",
-   "tags": [
-    "Metrology"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/isf-2026-tf2-ag-cyber-standard"
-  },
   {
    "id": "f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN",
    "t": "PIAST AI-Optimised Supercomputer",
@@ -747,6 +720,19 @@
     "Construction"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-cb"
+  },
+  {
+   "id": "ERASMUS-EDU-2027-POL-EXP-T02-AI",
+   "t": "ERASMUS-EDU-2027-POL-EXP-T02-AI, Artificial Intelligence (AI) in education, Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education",
+   "prog": "Erasmus+",
+   "kind": "EU call",
+   "st": "Open",
+   "opens": "2026-12-16",
+   "dl": "2027-03-11",
+   "tags": [
+    "AI"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t02-ai"
   },
   {
    "id": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
