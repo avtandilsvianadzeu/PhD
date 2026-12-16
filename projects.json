@@ -1,7 +1,7 @@
 {
- "read": "2026-12-09T16:35Z",
+ "read": "2026-12-16T14:18Z",
  "source": "European Union, CORDIS, https://cordis.europa.eu, CC BY 4.0",
- "matched": 1291,
+ "matched": 1305,
  "items": [
   {
    "id": "101302708",
@@ -645,6 +645,36 @@
    "u": "https://cordis.europa.eu/project/id/101340255"
   },
   {
+   "id": "101339474",
+   "a": "ReBuild-3D",
+   "t": "Research Excellence and Capacity Building for Advanced 3D Printing of Carbonated Low-Clinker Precast Concrete",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 1489079,
+   "org": "OZYEGIN UNIVERSITESI",
+   "cc": "TR",
+   "tp": [
+    "materials"
+   ],
+   "ai": false,
+   "u": "https://cordis.europa.eu/project/id/101339474"
+  },
+  {
+   "id": "101344314",
+   "a": "ARCADIA",
+   "t": "Augmented Reality, operator‑centred tools, CAusal inference and Digital twins for Infrastructure Assessment",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 1861200,
+   "org": "POLITECNICO DI TORINO",
+   "cc": "IT",
+   "tp": [
+    "shm"
+   ],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101344314"
+  },
+  {
    "id": "101232311",
    "a": "FORECAST",
    "t": "Unified framework for modelling progressive to catastrophic failure in fractured media",
@@ -1045,7 +1075,7 @@
    "t": "Decision-support tools for Resilience Enhancement of Aging infrastructure under Multi-event Sequences",
    "s": "2026-09-01",
    "e": "2028-08-31",
-   "eu": 260347,
+   "eu": 276187,
    "org": "UNIVERSITY COLLEGE LONDON",
    "cc": "UK",
    "tp": [
@@ -1060,7 +1090,7 @@
    "t": "Uncertainty-aware Graph Learning Approach for Sparse-Sensing Structural Health Monitoring",
    "s": "2026-09-01",
    "e": "2028-08-31",
-   "eu": 292118,
+   "eu": 307958,
    "org": "EIDGENOESSISCHE TECHNISCHE HOCHSCHULE ZUERICH",
    "cc": "CH",
    "tp": [
@@ -4022,36 +4052,6 @@
    "u": "https://cordis.europa.eu/project/id/101129961"
   },
   {
-   "id": "101147509",
-   "a": "STAR-track",
-   "t": "Support and networks To Accelerate the construction and Renovation innovation track to market",
-   "s": "2024-05-01",
-   "e": "2027-04-30",
-   "eu": 1881205,
-   "org": "NOBATEK",
-   "cc": "FR",
-   "tp": [
-    "sustain"
-   ],
-   "ai": false,
-   "u": "https://cordis.europa.eu/project/id/101147509"
-  },
-  {
-   "id": "101147850",
-   "a": "EvoRoads",
-   "t": "Evolutionary Solutions for Realising a Holistic Safe System Approach for All Road Users",
-   "s": "2024-05-01",
-   "e": "2027-04-30",
-   "eu": 4992381,
-   "org": "EUROPEAN ROAD TRANSPORT TELEMATICS IMPLEMENTATION COORDINATION ORGANISATION: INTELLIGENT TRANSPORT SYSTEMS and SERVICES ",
-   "cc": "BE",
-   "tp": [
-    "shm"
-   ],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101147850"
-  },
-  {
    "id": "101301276",
    "a": "ALIGNING-AI",
    "t": "Governing Generative AI from the Inside and Out: The Politics and Practices of AI 'Alignment'",
@@ -4409,7 +4409,7 @@
    "s": "2027-03-01",
    "e": "2031-02-28",
    "eu": 4720181,
-   "org": "UNIVERSITE DE RENNES",
+   "org": "UNIVERSITE DE RENNES I",
    "cc": "FR",
    "tp": [],
    "ai": true,
@@ -4466,6 +4466,19 @@
    "tp": [],
    "ai": true,
    "u": "https://cordis.europa.eu/project/id/101339605"
+  },
+  {
+   "id": "101338873",
+   "a": "AI-RESIST",
+   "t": "AI-RESIST: Twinning for Trustworthy AI Against Propaganda, Polarization and Foreign Information Manipulation",
+   "s": "2027-03-01",
+   "e": "2030-02-28",
+   "eu": 1498721,
+   "org": "UNIVERSITY OF CYPRUS",
+   "cc": "CY",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101338873"
   },
   {
    "id": "101285301",
@@ -4570,6 +4583,58 @@
    "tp": [],
    "ai": true,
    "u": "https://cordis.europa.eu/project/id/101340076"
+  },
+  {
+   "id": "101340678",
+   "a": "TWIN-OPHTHALMO",
+   "t": "Twinning for Excellence in AI-Driven Ophthalmic Diagnostics and Treatment",
+   "s": "2027-02-01",
+   "e": "2030-01-31",
+   "eu": 1431065,
+   "org": "SLOVENSKA TECHNICKA UNIVERZITA V BRATISLAVE",
+   "cc": "SK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101340678"
+  },
+  {
+   "id": "101340445",
+   "a": "AI-ProBind",
+   "t": "AI-driven PROtein BINder Design: from computation to biomedicine and biomanufacturing",
+   "s": "2027-02-01",
+   "e": "2030-01-31",
+   "eu": 1499973,
+   "org": "IST-ID ASSOCIACAO DO INSTITUTO SUPERIOR TECNICO PARA A INVESTIGACAO E O DESENVOLVIMENTO",
+   "cc": "PT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101340445"
+  },
+  {
+   "id": "101340091",
+   "a": "ENERSIM-TWIN",
+   "t": "Strengthening Research Excellence in AI-Driven Molecular Simulation for Sustainable Energy Materials",
+   "s": "2027-02-01",
+   "e": "2030-01-31",
+   "eu": 1446496,
+   "org": "PANEPISTIMIO THESSALIAS",
+   "cc": "EL",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101340091"
+  },
+  {
+   "id": "101339486",
+   "a": "FERTIS",
+   "t": "Fostering Excellent Research, Training and Innovation in Science of AI and Robotics Network",
+   "s": "2027-02-01",
+   "e": "2030-01-31",
+   "eu": 1500000,
+   "org": "KAUNO TECHNOLOGIJOS UNIVERSITETAS",
+   "cc": "LT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101339486"
   },
   {
    "id": "101272574",
@@ -5170,6 +5235,45 @@
    "u": "https://cordis.europa.eu/project/id/101341284"
   },
   {
+   "id": "101338312",
+   "a": "ACQUIRE",
+   "t": "AI-Supported and Quantum-Enhanced Control Strategies for Stable, Inverter-Dominated Electricity Grids",
+   "s": "2027-01-01",
+   "e": "2029-12-31",
+   "eu": 9944114,
+   "org": "UBITECH ENERGY",
+   "cc": "BE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101338312"
+  },
+  {
+   "id": "101310634",
+   "a": "FAIM",
+   "t": "Fair AI Methods for Citizen-Centric Resource Allocation in Healthcare and Energy",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 3619254,
+   "org": "COPENHAGEN BUSINESS SCHOOL",
+   "cc": "DK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101310634"
+  },
+  {
+   "id": "101344060",
+   "a": "PIML-Particles",
+   "t": "Solver-Integrated Machine Learning: Embedding Data-Driven Models within Physics Solvers",
+   "s": "2027-01-01",
+   "e": "2030-12-31",
+   "eu": 263670,
+   "org": "THE UNIVERSITY OF BIRMINGHAM",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101344060"
+  },
+  {
    "id": "101206299",
    "a": "LASERGWO",
    "t": "Leveraging Artificial intelligence for Astrophysical Source parameter Estimation and Rapid electromagnetic follow-up with the future space-based Gravitational Waves Observatory",
@@ -5194,6 +5298,19 @@
    "tp": [],
    "ai": true,
    "u": "https://cordis.europa.eu/project/id/101273975"
+  },
+  {
+   "id": "101280817",
+   "a": "DELIGHT-FM",
+   "t": "Dissecting early-life immunity in gut homeostasis, tolerance, and dysregulation using foundation models",
+   "s": "2026-12-01",
+   "e": "2029-01-31",
+   "eu": 305272,
+   "org": "THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD",
+   "cc": "UK",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101280817"
   },
   {
    "id": "101280955",
@@ -5352,6 +5469,32 @@
    "u": "https://cordis.europa.eu/project/id/101344889"
   },
   {
+   "id": "101341072",
+   "a": "SUS-MAT-AI",
+   "t": "BUILDING EXCELLENCE IN AI‑ENABLED SUSTAINABLE MATERIALS RESEARCH",
+   "s": "2026-12-01",
+   "e": "2029-11-30",
+   "eu": 1499860,
+   "org": "ASSOCIACAO ALMASCIENCE: INVESTIGACAO E DESENVOLVIMENTO EM CELULOSE PARA APLICACOES INTELIGENTES E SUSTENTAVEIS",
+   "cc": "PT",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101341072"
+  },
+  {
+   "id": "101302782",
+   "a": "APORIA",
+   "t": "Augmenting Poiesis: Relational Inquiries in the Age of AI",
+   "s": "2026-12-01",
+   "e": "2031-11-30",
+   "eu": 1500000,
+   "org": "EBERHARD KARLS UNIVERSITAET TUEBINGEN",
+   "cc": "DE",
+   "tp": [],
+   "ai": true,
+   "u": "https://cordis.europa.eu/project/id/101302782"
+  },
+  {
    "id": "101284681",
    "a": "NPF-ML",
    "t": "Machine Learning for Detection and Forecasting of Aerosol Events Using Long-Term Aerosol Measurements from Coastal, Rural and Urban Environments",
@@ -5389,19 +5532,6 @@
    "tp": [],
    "ai": true,
    "u": "https://cordis.europa.eu/project/id/101276152"
-  },
-  {
-   "id": "101280817",
-   "a": "DELIGHT-FM",
-   "t": "Dissecting early-life immunity in gut homeostasis, tolerance, and dysregulation using foundation models",
-   "s": "2026-11-01",
-   "e": "2028-12-31",
-   "eu": 305272,
-   "org": "THE CHANCELLOR, MASTERS AND SCHOLARS OF THE UNIVERSITY OF OXFORD",
-   "cc": "UK",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101280817"
   },
   {
    "id": "101273808",
@@ -5651,147 +5781,17 @@
    "u": "https://cordis.europa.eu/project/id/101270039"
   },
   {
-   "id": "101278754",
-   "a": "INSPiRe",
-   "t": "Graph Deep Learning for detection of INtracellular and SPatial interactions Revealing niches",
-   "s": "2026-10-19",
-   "e": "2028-10-18",
-   "eu": 202125,
-   "org": "UNIVERSITAETSKLINIKUM AACHEN",
-   "cc": "DE",
+   "id": "101345821",
+   "a": "PROSPECT-MRI",
+   "t": "Prostate Cancer Diagnostics with Patient-Centred MRI and AI Imaging Governance",
+   "s": "2026-11-01",
+   "e": "2031-10-31",
+   "eu": 15920279,
+   "org": "STICHTING RADBOUD UNIVERSITAIR MEDISCH CENTRUM",
+   "cc": "NL",
    "tp": [],
    "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101278754"
-  },
-  {
-   "id": "101274837",
-   "a": "Val-PLAS",
-   "t": "Intelligent Microbial Platform for Plastic Valorisation via AI-guided Synthetic Biology",
-   "s": "2026-10-05",
-   "e": "2028-10-04",
-   "eu": 165205,
-   "org": "BOGAZICI UNIVERSITESI",
-   "cc": "TR",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101274837"
-  },
-  {
-   "id": "101272623",
-   "a": "StringCosmoAI",
-   "t": "String Cosmology in the AI Era",
-   "s": "2026-10-01",
-   "e": "2029-09-30",
-   "eu": 396991,
-   "org": "ALMA MATER STUDIORUM: UNIVERSITA DI BOLOGNA",
-   "cc": "IT",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101272623"
-  },
-  {
-   "id": "101272264",
-   "a": "Net-Zero",
-   "t": "Artificial Intelligence-Driven Coordination Algorithms for Adaptive Fault Protection in Hybrid AC/DC Networks: Enhancing Grid Resilience and Blackout Prevention",
-   "s": "2026-10-01",
-   "e": "2028-09-30",
-   "eu": 276187,
-   "org": "UNIVERSITY OF GLASGOW",
-   "cc": "UK",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101272264"
-  },
-  {
-   "id": "101274504",
-   "a": "CaVita-Phos",
-   "t": "Predicting Effective Plant Phosphopeptide, Calcium Formulations Using Machine Learning for Ca/Vitamin D3 and K2 Supplement Development via Pickering Emulsion",
-   "s": "2026-10-01",
-   "e": "2028-09-30",
-   "eu": 202125,
-   "org": "CHRISTIAN-ALBRECHTS-UNIVERSITAET ZU KIEL",
-   "cc": "DE",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101274504"
-  },
-  {
-   "id": "101274561",
-   "a": "ARCADE",
-   "t": "Accelerated Redox Catalysis through AI-driven Design of Electrodes",
-   "s": "2026-10-01",
-   "e": "2028-09-30",
-   "eu": 307958,
-   "org": "ECOLE POLYTECHNIQUE FEDERALE DE LAUSANNE",
-   "cc": "CH",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101274561"
-  },
-  {
-   "id": "101269988",
-   "a": "NesySCALE",
-   "t": "NeSySCALE: Scalable and Trustworthy Neuro-Symbolic AI through ε-Guaranteed Approximate Inference",
-   "s": "2026-10-01",
-   "e": "2028-09-30",
-   "eu": 216240,
-   "org": "KATHOLIEKE UNIVERSITEIT LEUVEN",
-   "cc": "BE",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101269988"
-  },
-  {
-   "id": "101277303",
-   "a": "Perov-AccTEST",
-   "t": "AI-Driven Discovery of Stable Wide Band Gap Perovskite Materials for Perovskite-Silicon Multi-Junction Solar Cell",
-   "s": "2026-10-01",
-   "e": "2028-09-30",
-   "eu": 217965,
-   "org": "FORSCHUNGSZENTRUM JULICH GMBH",
-   "cc": "DE",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101277303"
-  },
-  {
-   "id": "101265099",
-   "a": "MetaLight",
-   "t": "Development of a Physics-Informed, AI-driven Inverse-Design Framework for Multifunctional, Load-Bearing Acoustic Metamaterials",
-   "s": "2026-10-01",
-   "e": "2029-03-31",
-   "eu": 345127,
-   "org": "KATHOLIEKE UNIVERSITEIT LEUVEN",
-   "cc": "BE",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101265099"
-  },
-  {
-   "id": "101299691",
-   "a": "FARMAR",
-   "t": "Farmer-in-the-loop heritage-aware AI and Robotic Mechanisation for Agricultural Resilience",
-   "s": "2026-10-01",
-   "e": "2030-09-30",
-   "eu": 1788570,
-   "org": "UNIVERSITY OF DURHAM",
-   "cc": "UK",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101299691"
-  },
-  {
-   "id": "101299356",
-   "a": "NEURO-CHILD",
-   "t": "A Holistic Neuroarchitectural Approach to Child-Centred Healthcare Design: A Multimodal Framework Using Mixed Reality and Artificial Intelligence",
-   "s": "2026-10-01",
-   "e": "2030-09-30",
-   "eu": 681360,
-   "org": "SELCUK UNIVERSITESI",
-   "cc": "TR",
-   "tp": [],
-   "ai": true,
-   "u": "https://cordis.europa.eu/project/id/101299356"
+   "u": "https://cordis.europa.eu/project/id/101345821"
   }
  ]
 }
