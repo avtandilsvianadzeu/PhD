@@ -1,21 +1,7 @@
 {
- "read": "2026-12-17T06:35Z",
+ "read": "2026-12-17T13:44Z",
  "source": "EU Funding and Tenders portal",
  "items": [
-  {
-   "id": "f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN",
-   "t": "PIAST AI-Optimised Supercomputer",
-   "prog": "EU tender",
-   "kind": "Tender",
-   "st": "Open",
-   "opens": "2026-10-26",
-   "dl": "2026-12-18",
-   "tags": [
-    "AI",
-    "Computing"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN"
-  },
   {
    "id": "d58058b4-7b5e-4d70-82b6-ada492e3ec42-CN",
    "t": "Preparation of audits, detailed design, tender documents, supervision of civil works for the implementation of energy efficiency measures in local public buildings across all four municipalities",
@@ -147,6 +133,20 @@
     "AI"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-ai4sme"
+  },
+  {
+   "id": "f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN",
+   "t": "PIAST AI-Optimised Supercomputer",
+   "prog": "EU tender",
+   "kind": "Tender",
+   "st": "Open",
+   "opens": "2026-10-26",
+   "dl": "2027-01-20",
+   "tags": [
+    "AI",
+    "Computing"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/f82d4ebd-88db-474d-b82c-97b2a130c6a9-CN"
   },
   {
    "id": "DIGITAL-EUROHPC-JU-2023-SME-01-01",
