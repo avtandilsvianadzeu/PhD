@@ -1,20 +1,7 @@
 {
- "read": "2026-12-22T23:31Z",
+ "read": "2026-12-23T06:32Z",
  "source": "EU Funding and Tenders portal",
  "items": [
-  {
-   "id": "d58058b4-7b5e-4d70-82b6-ada492e3ec42-CN",
-   "t": "Preparation of audits, detailed design, tender documents, supervision of civil works for the implementation of energy efficiency measures in local public buildings across all four municipalities",
-   "prog": "EU tender",
-   "kind": "Tender",
-   "st": "Open",
-   "opens": "2026-11-05",
-   "dl": "2026-12-22",
-   "tags": [
-    "Construction"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d58058b4-7b5e-4d70-82b6-ada492e3ec42-CN"
-  },
   {
    "id": "bc712395-692d-41ab-aa25-8e254ae86eb2-CN",
    "t": "Call for Tenders for the selection of Artificial Intelligence Gigafactory Consortia and the establishment of AI Gigafactories",
@@ -300,6 +287,20 @@
     "Construction"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401785"
+  },
+  {
+   "id": "cc5e5623-15f0-4147-be06-5139af79ec4e-CN",
+   "t": "Data Centre Monitoring Study",
+   "prog": "EU tender",
+   "kind": "Tender",
+   "st": "Open",
+   "opens": "2026-12-23",
+   "dl": "2027-02-05",
+   "tags": [
+    "Computing",
+    "Data"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/cc5e5623-15f0-4147-be06-5139af79ec4e-CN"
   },
   {
    "id": "EuropeAid/188166/DD/ACT/UG",
