@@ -1,7 +1,75 @@
 {
  "updated": "31 Dec 2026",
- "read": "2026-12-31T17:01Z",
+ "read": "2026-12-31T17:31Z",
  "items": [
+  {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Kysely: Tekoäly tulee nyt suomalaisten remontteihin",
+   "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOTjNEMmpMM0N1Qks4QVdXVUdyaUJuZ0RtalVDaUpTcUpFNmpIU001LXZ0c2hWOGk3WXhubk10d2ZFbk9wX19jREFZUWw?oc=5",
+   "src": "aamuset.fi",
+   "te": "Survey: Artificial intelligence is now being used in renovations in Finland"
+  },
+  {
+   "c": "BG",
+   "d": "31 Dec 2026",
+   "t": "2/3 от българите използват изкуствен интелект, за да получат медицински съвети",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUF9lSEVCMzNLMWVCZDFrQi1UWnlieVpleHY4TWdzdEdfcUtCeVlBOTJZcXF4U3pKc25NRmNQTmw1YVBGWHA0c3hwQjBOVkczZkJWc3FSdlJZVHBmSmlrMVFRU1dKajBwM1pfZnFwenY4alQ2NDEyaXpPQUkzV2VqYU5IUlVISG1EcmdSYXdYaXIwV0pWRVZxdnAxekJYa0p6VXVwd3ZSZ1pybG1LRDB1WDJPak5hZw?oc=5",
+   "src": "bTV Новините",
+   "te": "2/3 of Bulgarians use artificial intelligence to get medical advice"
+  },
+  {
+   "c": "IT",
+   "d": "31 Dec 2026",
+   "t": "Il commento di Antonio Derinaldis: Intelligenza artificiale guidata dalla ragione le sfide della leadershift",
+   "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUTB5LVUzdURXS1JmRHdDVGVhb1J4Z2hUal9kSmpCZi1Beld0NDlrNkNDUTlQakNWMDBlQlo4c2lDeWVjaWJaZTRRMFlRSUl2TzlkUTBpRXoyYS14U09vOFZ1dUxtdUFNUzYta2N4ZmZxUW42aklmTTNJZnIwRzk2Z0ZTQk9IbWdEQk1OQ1p1U3gwV3RkZ3c4SHhrWUluZFJyNVdQZGxJOWIwdG1qUXNQMnJqUnpiRGpZYkRjb2FEWG5QME16cHVZLWlHcXpWYVF6NEwtdkx5cS1ma3d5Z2RlWUpGc3NFQUs2ZXF3Nkc2X2dJQllZZWVJc191YWdlYnF2SzF1bkVNUdIBhgJBVV95cUxOSUpiYjE1WEYxQjYtRGxnanFmbUFydjBlTDlSS3N0RDhadjcxTlBwUnhQOTZicGlFZDQ5b2hTc1MzNUU5SXRaZl8xRkJsUVl3UE12SUMzbkt4bGRSTXpWUWlCQmF4dGRzUmphRHNzODdSN1ROMUF6ZVNDZU1scVJSbEFsRXlQM1AxUUItRG9jTHMxQjJMTjh4MklIVEtNR0hoS2RtQlh4WVhyOWM0QzAxbkRxb3JSdXd5dzFYOFpDSk41cFRTd1Z3ekJuX1lGRVZ0QWZBd1hZQ0NaX3JpN2J3RTVzUUhRTVJjZU1nUVhxcmdvSmtzX3NsZmpSb2NQay0wZ0ljbnV3?oc=5",
+   "src": "La Gazzetta del Mezzogiorno",
+   "te": "Comment by Antonio Derinaldis: Artificial intelligence guided by reason: the challenges of leadershift"
+  },
+  {
+   "c": "IT",
+   "d": "31 Dec 2026",
+   "t": "L'intelligenza artificiale ha già iniziato a svelare i segreti crittografici di Internet",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaU4zREx0Z1JoTEF3TmZ4djNmOU8xVVNkdFRhYkozYzZhdTBjTUhNaGxCZUE1UWthSjItNk9MUWxIT21jbGRhQXB3TGtBU1kxQllmeHdqTmNLUURpNTM2RkYxTEdyLWVZeTdKVl9uOHJBb3RDRmtZUG1yQWRkOUptOEZja2FDOGhSMzlJSGFmUndhYWNnVWJTN1FGVUo2NGFzblBRa3QxNUwtcm5zcG56SDlKME9HZ0FfekV1UV9qRU5xUEdObERKQXlR?oc=5",
+   "src": "Le Grand Continent",
+   "te": "Artificial intelligence has already begun to unravel the cryptographic secrets of the Internet"
+  },
+  {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Microsoft-johtaja varoittaa: Tekoäly voi tuoda yrityksille kalliin laskun: Taustalla kasvava uhka",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaC1RaW16VDZ3dzR2alBRYlFscU5jQUU2a2YtS05na2NZcDJVbExaN3pHeXpLNE5XSGV3c1ZwaW9GZ2Y3QWFyVjBQMW9nVFNUS2g1bWQ1N0s4Rk5DY09NMTM0VEZ2VFhoUFRLTHVVamVKQnVfTzZZeW1PY29tLVE4SEctbw?oc=5",
+   "src": "Tekniikka&Talous",
+   "te": "Microsoft executive warns: AI can bring companies a hefty bill: A growing threat in the background"
+  },
+  {
+   "c": "ME",
+   "d": "31 Dec 2026",
+   "t": "AI data center in Montenegro may consume more than half of the country's electricity: Anadolu Agency",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbTZxT1RsMXFMbEdEZ25vYnFhbnFOMDBxLVU2bkdFbzZKOHpmMVVRTmZSdUMzRVM0MDZaQlJEYkxJWVVVTG1LdE9IdWZPYVlOWmN5alhUQUdZNVhBMTFySmxvQzhNcFJUN1V0clFNLU5sVTEzd3N3RVFDdkhZbGlFaUdCMXZ4VXI3ZDc2TWRxSDhhc2p6d3Fzb09HbGpfclYyb0xjRllLYkZ0MUJoUi1sZDVQcjV1cnc2ZGNPbE5zcWpZWWFFLTNB?oc=5",
+   "src": "UA.NEWS"
+  },
+  {
+   "c": "AM",
+   "d": "31 Dec 2026",
+   "t": "Lionel Messi indirectly invested in company behind Armenia's AI data centre",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFFmektreEpqVFg3SHpIZFBIcXEzb2pKM0cySERHOTRiTnpadlhYUzR3T3p6WklZTkxfSTNoMGduU1NlOGxvZG44UnpPQVplekdYeUFQQjVDVzY0UENETHU3eEVWNWZYZFpBNWlSLVMwemVBX3gwejZGUzZZLS1NaWV0M2NWM1N1dVdfSE1CSk5SeFJPaGVzaFBFdVdNeWpwS2dYeF9n?oc=5",
+   "src": "Horizon Weekly",
+   "also": [
+    [
+     "NEWS.am TECH",
+     "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDNGU0NklzbUkwRUozYUtUdm9lb1lacVdxeDR2dWhYeENuNlg0bTZJZnJXMC04bHJUeE95ZHpNZDRhRUo2TnE1YQ?oc=5"
+    ]
+   ]
+  },
+  {
+   "c": "DE",
+   "d": "31 Dec 2026",
+   "t": "NSA präzisiert, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbUQySzd2ekFKLVFtLUR1ZDV0VEdlWV91Z1BjTjFuR0J1YXlTN0F0a1ktd2lFcXFuRGh6X1B5azZMa2pJdzM0eFpyUmh4VzE4eTduYkNmSGFRd1JRWHFiQ01TSzl4VTdRdmxqcEJVTkVwdm9ybE5iTzJKRGxpMU1Va3Z5aWE0NUY1ZFJiM2RDVFhhVWQ1VWJOcnVUU0dSeXB1LUpWMXYwYjF1SEZHLUJHT2pPYVdUcjdMVTA0RTVMb3FSbzZRNUdZNmNzUVo1WFVya09zdVpNTk1UeXhETXZ3dDg5TzdnSy1Ec1o3UmlOcmxXVHFTN01jZjhqbkxyWTQwRDByQ0ZB?oc=5",
+   "src": "Spiegel",
+   "te": "Internet security: The NSA clarifies which encryption techniques are at risk in the AI era"
+  },
   {
    "c": "ME",
    "d": "31 Dec 2026",
@@ -10,12 +78,28 @@
    "src": "Anadolu Ajansı"
   },
   {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Etelä-Korea aikoo vauhdittaa fyysisen tekoälyn kehitystä ja kehittää eturintaman tekoälyä",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUERSSmZvUm5HUC1UX193WTMyU19FdnJQdGRUcWdqc25yMnUwZExaWmtCaUFKVS0xQTNHTTh0MzR2dXZrSTd5dWlzNENORURqZlNlQmhWUnFxbFVhbUZBSUFTTTRWQTNZTEZLNUlLal9GZHZzdmRDRnMyeko1X1dNa0x2bFNEQzRWZnJ2Q29Td3A?oc=5",
+   "src": "Unite.AI",
+   "te": "South Korea plans to accelerate the development of embodied AI and develop cutting-edge AI"
+  },
+  {
    "c": "CZ",
    "d": "31 Dec 2026",
    "t": "Lékařům v Jeseníku nově pomáhá s diagnostikou umělá inteligence",
    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNVdPeGtpUHZaNFNoZlN6WUdqdTdReGFGaHczd2QzLVZRVXRQazYwcWU0YnZ6OFJOMGp1b0d0Y2NDYlYtaS1UbFM3dkRyYklYNWtvMHR4YXYtQjlkbG1ZS3Z2bkhOZ0tIeXZDMXp4Q3NvZjljX0xfb2ltRGdCaEticVNfMlc5ekhiWUJoNXNDSUVyZFNlX2ZvbzRWS2NkdndTbTA3UVgwSzA?oc=5",
    "src": "Seznam",
    "te": "Artificial intelligence is now helping doctors in Jeseník with diagnostics"
+  },
+  {
+   "c": "SK",
+   "d": "31 Dec 2026",
+   "t": "Umelá inteligencia vracia do hry hotovosť, papier aj kamenné pobočky",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0dJLTNTekRicURnVVNIZFU3VGpZWC1TOWhzdHhyd21ZdVNhYmNMcGVhc0txdzhaY0ZBaW44REhXdFBuSnJwTTR0Z0FUTzIwQzQ1WEhtSWhRV2pFaHBvZzNLamNmckpjVWlpYjY2MU5jRHU3M09EMk12dndMT1F3ZEZuVW1KTDlGYnkwNW5qWHZ2SVZiVlpqSnlR?oc=5",
+   "src": "SME.sk",
+   "te": "Artificial intelligence is bringing cash, paper and brick-and-mortar branches back into the game"
   },
   {
    "c": "DE",
@@ -98,20 +182,19 @@
    "src": "The Next Web"
   },
   {
+   "c": "EU",
+   "d": "31 Dec 2026",
+   "t": "EU attracts 5 bids to set up AI gigafactories",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjlYQTVUeE5kZFZEaXZwSkRybVZMYmhqX1BMY2xaS1FxLVI0a1ZVa1dtbTFBXzktWnRETjY5ODNJcGtrSHBvMTJUTHVzTmpoNzlSTHJscWVQX010OU51UENPMzhqWTVjUVJyeDVFYlQ1dEVWaWtEREdyWXZoak1LaDd3c05raTVuNDFCTEVRenZhdw?oc=5",
+   "src": "Telecompaper"
+  },
+  {
    "c": "LV",
    "d": "31 Dec 2026",
    "t": "Hakeri pēc Google jaunāko mākslīgā intelekta modeļu koda nozagšanas mēģinājuši uzlauzt arī Anthropic sistēmas",
    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUVdtTENFamo0Skg4SDhsYnEtMlQ1ZHlWS0pxTWRnZUl1cnY4cGJYTVVHVVVqWFBwazJaVVpHdEwtNU5MckhkUkJZcjVEaHphMGFHZUlGSGxmUDQtUkMzUlRTM3pRVWk3NXBid19mTTNVQXA0UlloanZrSUk5OG5qOGpCVjg1LXllMnU3UzlLQmFGTnRxQjVNSE15Sl9uLWM1TlBISHNVUUxNYWxNNHZpMXZfYVpTZlFhenhLYVlCbG1lT0RtNGtRVDk5cGlxT0YxaVFWNA?oc=5",
    "src": "TVNET",
    "te": "After stealing the code for Google's latest artificial intelligence models, hackers have also tried to break into Anthropic's systems"
-  },
-  {
-   "c": "EL",
-   "d": "31 Dec 2026",
-   "t": "Google: Το στοίχημα του 1 δισ. δολαρίων με την τεχνητή νοημοσύνη και τα...",
-   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYzJFT1F0WVpVWGE5QlpPem83WFNNTkNjUmlSQ2Z0V0Z1SWVINVRack11Z01hSXd5clpCdjgyaFQ1RGc5MjQ2OWRxY3ZsQjdWLUZKRXJEZ2FfOXdMaVdpcXVuWGFjc2pzdlFUMEQ0QWpBWUhhZVRRU3ZJQm5hMl9xZmRQN0VaSFFlOWxjanMzTmUtbE5fVnJzekpVM0t4eE1Jc2p1TXpCTEZsbV9IWWpUOWJMZE1qRU1kdWhWV2l2b3VnU3ZzbFBXTmlKX3VOcWpfWGdqU1h2c3dUb19VZllSRFpsdEQzdENCd3JfQW5IdVZWY0VhWUNMajF3?oc=5",
-   "src": "Capital.gr",
-   "te": "Google: Its $1 billion bet on artificial intelligence and..."
   },
   {
    "c": "IT",
@@ -191,6 +274,14 @@
    "te": "Artificial intelligence: The \"face\" of the year"
   },
   {
+   "c": "PL",
+   "d": "31 Dec 2026",
+   "t": "Ukradł samochód, bo tak kazała mu... sztuczna inteligencja",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDlaRXhTSUtiYmNPWFNlaVUtSVo2WDM4ZXVqUEs0cDVxUXpGcEJFSnB3VHpKSUpyZXJJWl9wMWVqX0I1U2tZdjJJSmVDN2hoUkM1bGg3TTZyM3JXZmJncU9QTU9TUmJNQTl6ZXp3MnBRVUpoU0w2VkVCbExiaEJOWV8yU29ZTERvcTR2Q1YwaGZDcDljQUlWaTBlZkk?oc=5",
+   "src": "wPolityce.pl",
+   "te": "He stole a car because... the artificial intelligence told him to"
+  },
+  {
    "c": "HU",
    "d": "31 Dec 2026",
    "t": "Csattant az AI-vád egy többszörösen díjazott írón, aki szerint egy alkalmazás a baj okozója",
@@ -230,14 +321,6 @@
    "src": "ERR News"
   },
   {
-   "c": "SK",
-   "d": "31 Dec 2026",
-   "t": "Umelá inteligencia vracia do hry hotovosť, papier aj kamenné pobočky",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0dJLTNTekRicURnVVNIZFU3VGpZWC1TOWhzdHhyd21ZdVNhYmNMcGVhc0txdzhaY0ZBaW44REhXdFBuSnJwTTR0Z0FUTzIwQzQ1WEhtSWhRV2pFaHBvZzNLamNmckpjVWlpYjY2MU5jRHU3M09EMk12dndMT1F3ZEZuVW1KTDlGYnkwNW5qWHZ2SVZiVlpqSnlR?oc=5",
-   "src": "SME.sk",
-   "te": "Artificial intelligence is bringing cash, paper and brick-and-mortar branches back into the game"
-  },
-  {
    "c": "PL",
    "d": "31 Dec 2026",
    "t": "AI w pracy. Jak wiele zadań przejmuje sztuczna inteligencja?",
@@ -259,14 +342,6 @@
    "t": "The company older than Germany that makes R228.3 billion selling critical equipment for iPhones, eyeglasses, and AI",
    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZTNDZS1rd000aHBpZWlYSUxZeFMzemR5MGxrWHVmWkRzc3JGRUt6Y0hadi0wU0V2bFlKeENDZnZJcTlsZmZtRkxEc3NXd3JNX1M0WmxZUHAyWUFRUENqZ29qMFNuZ1phdlRtMzhwdFVobWp6VFRNSDFieUdCdF82emFVVVByQl9hSnpBYlRkT3VEZDlJXzI4YS1tMmFkRFRaSXlGenlfWTN5UU5oV3FKNjBOMlExS2lBUFNhRnFyZHgtaUNNSmd4WURLX0x3a3JEQ3RvUXd1NUQ3d3dGRW54dE45ang5REdfU29xQg?oc=5",
    "src": "Daily Investor"
-  },
-  {
-   "c": "PL",
-   "d": "31 Dec 2026",
-   "t": "Ukradł samochód, bo tak kazała mu... sztuczna inteligencja",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDlaRXhTSUtiYmNPWFNlaVUtSVo2WDM4ZXVqUEs0cDVxUXpGcEJFSnB3VHpKSUpyZXJJWl9wMWVqX0I1U2tZdjJJSmVDN2hoUkM1bGg3TTZyM3JXZmJncU9QTU9TUmJNQTl6ZXp3MnBRVUpoU0w2VkVCbExiaEJOWV8yU29ZTERvcTR2Q1YwaGZDcDljQUlWaTBlZkk?oc=5",
-   "src": "wPolityce.pl",
-   "te": "He stole a car because... the artificial intelligence told him to"
   },
   {
    "c": "DE",
@@ -301,6 +376,14 @@
    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOFZJUEZvb1FYUHNXNmRubUJWaUlJTE9Lb2FnZWVwbXpXMGRNS2syVGNkU2N4U0d6QTVRb3R0WU9sMDJqVF83cjNPbGJKS3BKakgyNmVoZlUtRmRIeEdxNzJPNDF2YnVzemg1ZFZrYWJhdFcwMi16YW9WbkhsTldvenR3UmljU0hlQUpib1pibkY2dkd2RjVIYldmNE82aGpkRWV3VjV2MGN3LUE1YTBRNnBzaXFkTVdnRGV1MzZYRkphY0Y1cWxwN3NZdTFWdGY1eU9rcldUYWdYMDBxRVNkU3lyUmtYQWFrQlN4enR3ZllqUS1TM3c?oc=5",
    "src": "Tribuna de Salamanca.",
    "te": "Naturgy launches an application with artificial intelligence to resolve breakdowns and control energy consumption"
+  },
+  {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Metan tekoälypomo haukkui ihmisiä \"vajakeiksi\": selittelee nyt puheitaan: Ilta-Sanomat",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYdDI0bGlGTnpZcWpvOTE3OXZRY3plZFdTMW1nLU1GRzQ4QlVyY0VrbmtYZnVKR2xsODZqWnZLS3dWb1llV0lzVGhQNVRXeHpWVndsSTVKazFHN0dmcHdF?oc=5",
+   "src": "Google News FI local",
+   "te": "Meta's artificial intelligence boss called people \"deficient\": now explains his words: Ilta-Sanomat"
   },
   {
    "c": "ES",
@@ -421,6 +504,13 @@
    "te": "Monarchies in the face of artificial intelligence: between hope and concern"
   },
   {
+   "c": "NO",
+   "d": "31 Dec 2026",
+   "t": "Orpo proposes national data centre wealth fund modelled on Norway's oil fund",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVXZtc2E3WkRiZmNOT2drVDdVWnhaMnlGQzJFeS11cjIxVXFjd3VTZjdNRXFyMGVxeGxtcHZobEJDRVVLR2k2YVdIQi1uNGdxSkhHTWlMa2ZrUDktdmF1VURaa0NHdUhjbEdrQjVlcjFEeFhvdURaQ0R5ZFNxTW9Tam56VnBfLXNaSUdpWlNzVXBYZkNKOXI1c1hSeUJkRXllaURibDdrM1BONElzQmZmbFdtY3pRd1RFZVlnV0FRNC1WSEM3Snh6UzhoQWJqeXFybS0tUTZ6VVhyRm5JWUQxZw?oc=5",
+   "src": "Helsinki Times"
+  },
+  {
    "c": "ES",
    "d": "31 Dec 2026",
    "t": "Software para gobernar la inteligencia artificial: cómo controlar los modelos, los agentes y los costes de: BI-Spain.com",
@@ -513,7 +603,8 @@
      "Olive Press News Spain",
      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNblVJYXdQZW9ZS0lQUGRZZVBoRnZPOE1qZkUzQmw5aGlxdUtZNzZILWdiYlpQNXl1dk9NeGZIMDZHQS1ISzkwLU9CQ0JOajBSelB3UWlpUmNyTVJoSXVJa3lVaGs2d1RyNW5NanktZVNPMWtOUVE5TXJ4czRZclVCbmJuRGxMemxIcXBlYnBjampvZlJEbFVBNmdKQkJJekRIcFNEN1RWVnBuWExTN1hlUlc2Zm1Edw?oc=5"
     ]
-   ]
+   ],
+   "te": "AI-powered cyberattack hits Spain's RFEF license platform | Daily Sabah"
   },
   {
    "c": "ES",
@@ -537,14 +628,6 @@
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaXJYS19JV00xMzc3Ty1ZazA5LXdrTXJoZzV5cndaRHJrSjNlR3FCM1BKS1JWbDBYVnNTYXdFbTNNRjlDdFJ0cmxyMmx0UlE5dkpHZ2g5ME1ramRZS2Jnd192d3hZa2JBYlk5NHZLZXFXMWlobXh6Y2cxbUlaSU1SaXFXU3FIcmdxNFBfWGFfUFliOVJBWnM4SS1zOHNzWmlCelBfbnd2bllXSGw3ZkdycnVjSC1XS3ZEek52ZEN0S0dyUm40M0YyNmg4aUpvUWdaNi12OUo4ejZTcC1hQnFlYjNlemM5T2F0c0pDNGZB0gH4AUFVX3lxTE5nUzUyY3F3ZkNpQU5FcWJnR2ZzUWF6a3RCSk40c3R4T2pFUVVpa1RmT0NHWU1jRU1nMjQwem9pOElPSzY4YXlYQVlOUjl1RGtNT1A2WXJ1MjJPVS1UX21ObF9adGhyVWJvVnNWT0p5enBtZGdKbjJtRlBfZzF3ZnJLNkdpU3h6RVZQZnpyX0xNNWc1QTY4d3ZuNmEwczd2bVk1SWQ2TnFuR2RFZXAzWV84cnVwWGRIT2wyNnc0OV8zT0JqNnRjc3ZYUTlDVHY3MmZuMjFmTjRVdHItNjZEX2JnQVpKNm50RHRfQjdMS2hxZW1qLVhaeUcx?oc=5",
    "src": "Digi24",
    "te": "The head of Microsoft's AI division warns of \"the biggest challenge he has ever faced..."
-  },
-  {
-   "c": "BG",
-   "d": "31 Dec 2026",
-   "t": "Измамите с изкуствен интелект все по-често създават проблеми на застрахователите в Нидерландия",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkhBTXdOTkd0TW5nVWxLRmR6WFRuMjZCNmo5SHViZC02RGFNWGFYSVJxRGl5ckZYd3VVcWpzR3NJb2NZeDJ6ZDRBeHFKWlgyYzRBekpSamp2NllEU1pUWmdfa2Rfeng3b3l4Y0lxRUt5aFFOaDRaNWpHNzVVSHZNMm5hS1RIOG91MFVkbjFpbGtobXRnQV9vVHpxLXUzMDBDRUpkQWFtYmhsVXdfdkk1S3o0SVg2SnJJUTkzeFZZUHM2eEhmdEtZ?oc=5",
-   "src": "БТА",
-   "te": "AI scams are increasingly causing problems for insurers in the Netherlands"
   },
   {
    "c": "BG",
@@ -632,7 +715,8 @@
      "News18",
      "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRm1aaUJxZzBGTEJuWFdUdExrdEhROF9SaEhVcWFFOTJXZVZ5aEp0Q3FVTTFHX3BVOVJZVFZLVF9ZNndvbWI3NUt0Z0RydkhWRlZzTnZ4RDZnZEp1NnVhSEEtdGNGc3R0X0ZZdm1qcVJ3V3dkWHo4eml6VmRuODBLOGdIc0N0c3Y2NE1WWkdYczQyY3NXWlZ1OERuNXZ6c1Rwb1ZkdUo4eXpFaGxGNmpuVGw1Q2NFWVBKdmdLV3puQ2k3Y1RPa0tDYWVWRdIB0AFBVV95cUxOQnVmLVFhSXhxcEswaU9hcmdIRGVRS05XYndYYVJlZE1MbTMzRFF5eGJzTDZKbmZMZEUzd2t6S1hOVzY4ZXg4Nld5cE10QWRjdEZyclZQMTYzYlNjNFVPZlZnRTR6cThiZjBtOGFrS1dvR1lGQkpuY1ZqYXpFOEpDdkVFeDdtd0xCZ0t0NmFvMGotcjJRT1pWSS1pTjFGYklIdkRyZVh3SnlJTERSaDJyWU9obnkxTjRfUnRmWnRHbWNGRWNrNTZHRGJoOVg2cWxj?oc=5"
     ]
-   ]
+   ],
+   "te": "French Prime Minister warns that AI enables cyberattacks on an industrial scale after the parliament's website is hit"
   },
   {
    "c": "BG",
@@ -764,14 +848,6 @@
    "te": "\"The consequences can be fatal\": Why experts warn against AI therapists in crisis situations"
   },
   {
-   "c": "DE",
-   "d": "31 Dec 2026",
-   "t": "Internetsicherheit: NSA präzisiert, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind",
-   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbUQySzd2ekFKLVFtLUR1ZDV0VEdlWV91Z1BjTjFuR0J1YXlTN0F0a1ktd2lFcXFuRGh6X1B5azZMa2pJdzM0eFpyUmh4VzE4eTduYkNmSGFRd1JRWHFiQ01TSzl4VTdRdmxqcEJVTkVwdm9ybE5iTzJKRGxpMU1Va3Z5aWE0NUY1ZFJiM2RDVFhhVWQ1VWJOcnVUU0dSeXB1LUpWMXYwYjF1SEZHLUJHT2pPYVdUcjdMVTA0RTVMb3FSbzZRNUdZNmNzUVo1WFVya09zdVpNTk1UeXhETXZ3dDg5TzdnSy1Ec1o3UmlOcmxXVHFTN01jZjhqbkxyWTQwRDByQ0ZB?oc=5",
-   "src": "Spiegel",
-   "te": "Internet security: The NSA clarifies which encryption techniques are at risk in the AI era"
-  },
-  {
    "c": "LV",
    "d": "31 Dec 2026",
    "t": "Kas notiktu, ja cilvēce pēkšņi izzustu? Pētījumā atklāts, kā šādā situācijā rīkotos mākslīgais intelekts",
@@ -824,12 +900,6 @@
    "t": "Kezdi bedarálni a munkahelyeket a mesterséges intelligencia",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnM4YjRMMUUxeEtJd1BzRWs5a0x2cFQzTzBZTU5CQlJybndUN1JDZ0JpZHo0MUk3amtJazhILUtvQWluRTFsNldWSkJnZnZJeUd5Vzl1QXpqYnBmd3VMa1NmTW9Ra2JBbnN4cWNiTXd4UFhqc1JQMWNnbUYtWjBOSnZDdlozUm1Wc1lsaFUxZExsQk13YlE?oc=5",
    "src": "Szabad Magyar Szó",
-   "also": [
-    [
-     "Hírstart",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2RJM2pmUlRxWlliRmViUm1qNzl4bEJ3Zm1LYnBWc2dUVVlkZkVoZ05yZkZmU3loVmx3VkNiZE1WOHhQUWJ1NmdNNjJKQ3RBZ01JY3diMF9yUkJiNy0wRGJ6OWtvN1ZZSGxmTF94N0o0Y0h5TEV0SUt1RkwtdllsZkdRVUliUVBnWnFuSV9CNnVqZllnenpTTkdIRQ?oc=5"
-    ]
-   ],
    "te": "Artificial intelligence is starting to fill jobs"
   },
   {
@@ -863,6 +933,14 @@
    "u": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
    "src": "heise online",
    "te": "Day 4 of 40C3: AI Surveillance, AI Data Centers and Security Nightmares"
+  },
+  {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Kirja-arvio: AIKKA-puu ja tekoäly",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjdBOWVIRVVQVDlicHVvaktRS3RrZW1OVld4UUkxd2VVdG1mc2FReVBFSF9xS2V0T3FYeW5Oc0VnUk9rX3RiME9FUS1hd3k3VUYzeVhaTXVCNnpIbEFYU2J5b1k1czJhYUlIc3B3aEhTZ2d6WTVZQ2JtOVJ3MHRJNHhZemN0X3dk?oc=5",
+   "src": "Puheenvuoro",
+   "te": "Book review: AIKKA tree and artificial intelligence"
   },
   {
    "c": "LT",
@@ -1018,11 +1096,12 @@
    ]
   },
   {
-   "c": "EU",
+   "c": "FI",
    "d": "31 Dec 2026",
-   "t": "EU attracts 5 bids to set up AI gigafactories",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjlYQTVUeE5kZFZEaXZwSkRybVZMYmhqX1BMY2xaS1FxLVI0a1ZVa1dtbTFBXzktWnRETjY5ODNJcGtrSHBvMTJUTHVzTmpoNzlSTHJscWVQX010OU51UENPMzhqWTVjUVJyeDVFYlQ1dEVWaWtEREdyWXZoak1LaDd3c05raTVuNDFCTEVRenZhdw?oc=5",
-   "src": "Telecompaper"
+   "t": "NAVER yhdistää Bird-tekoälyagentin SmartPlace-myymälätyökaluihin",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDQ2SXlMZWxkbHRwUGhIT2FPeE0zNFRkWDExTEZTNUlZdEplOGd4UjRtaE1xb2dBYW45cjhxSTdpejlDal9HSXM1TkpRMVFQTW5kN1I5NUNMQjNaazNnT2xBellDNzNUX3lCdWxOZzAwSFRnUkdsOFl6SWhSYXNidzgwWklhdUw4S1Uw?oc=5",
+   "src": "Unite.AI",
+   "te": "NAVER integrates Bird AI agent with SmartPlace store tools"
   },
   {
    "c": "IT",
@@ -1031,6 +1110,14 @@
    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc3dlTWQzdTJYM2Vtam1xZ2QtTnU2ZzZCSVpUMU9KSmFkNkxUbDAxZHBiM0F3TmJsMzhJXzdQX1VkSjhUWmxKV1ZreFdXREQtTTc4VWkxX3hMT0wwZHloalA4QXNGdi1XYkh0QksxdzdMclRWUTJkUW45VlMyTmwxUjVsVjg4THV2eXY2clN0WFJsU1NIU0JPQjNLZlI4S2w5?oc=5",
    "src": "La Prealpina",
    "te": "Artificial intelligence has changed our lives"
+  },
+  {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "\"Suurin haaste, jonka lajimme on kohdannut\": Microsoftin tekoälyjohtaja teki 15 ennustetta vuodelle 2027",
+   "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5YTEZndDRIc2tYWVFuem1yN2VsSFhNamhraTlMVkNZTDUwTjE1dTk5X3N0VEkzTncxcm8zZ1BEV3dfdw?oc=5",
+   "src": "Yle",
+   "te": "'The biggest challenge our species has faced': Microsoft's AI chief makes 15 predictions for 2027"
   },
   {
    "c": "IT",
@@ -1096,6 +1183,14 @@
    "te": "Artificial intelligence is returning the world to pencil and paper. Sweden's central bank calls for cash payments, Wall Street begins to bet on the comeback of the \"stone\" economy, Xerox and Kodak shares rise | Kurzy.cz"
   },
   {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "NSA varoittaa: Tekoäly uhkaa murtaa internetin salauksen",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWU9VX18wSnhYVkdKLU90Vk5jQTd3blp1MDdkVll0c3Z6VkFIVENjNGI2VWkyYVA3d0pBWHdJN2NScUx6RjJDeGhpNFZkclZHcUg1b1AtQlpTcTJmclMwckFuZlRTeUN0SHZva2FXTG1fLTJUb0dZU3BoN3ZURTZhWURjUVJOSW1aYW9hV21jSDQ?oc=5",
+   "src": "Verkkouutiset",
+   "te": "NSA warns: Artificial intelligence threatens to break the encryption of the Internet"
+  },
+  {
    "c": "FR",
    "d": "31 Dec 2026",
    "t": "Livres et intelligence artificielle : les écrivains réclament leur part de décision",
@@ -1118,6 +1213,10 @@
    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYWtmNFVILUxWaTlJckV1anNKVTU5c0M2VkM3SllxT2FiaHJUaGZPNGE4akJpQlBuQm9GeFZCVjY2dHhhWkNIRGJMMlNUVFVOU0tIUVJZZUJBeF9lTnptVVNFQVdNcXEyOGZMWlRtVE9zRWl0dmVnNTVBbGoydGd4MA?oc=5",
    "src": "Google News IT local",
    "also": [
+    [
+     "Tracxn",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVZibjRWbEEwc1QxOFhoY1RiYzBhZklEQUtqUlF4TzlTdDNNMTlBR3l2d3otSTk5QjI0RmF2V21ld1ZFWEw3QzY2VVFsclBvX0FVM2tENUZWTW44dnZJTElncUptM2pzLWpDcXRTTFEtYVZteHo1QkdLamhmYmJxVXZtV3RhLUFUQ1VVZy15VGdYRUNDRmxpVEhncTRVY0ZjX0hMU2dBQThzLTBmZzc0Qjdwd3B4V3lmOUthTEZra2xoWms?oc=5"
+    ],
     [
      "Mena FN",
      "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDNTdnI4RUc5em1YMW10MnMwV1N0QXVXbThXU0F3dEZ3S0NWLW1LVndTMmJqODBRM192SmdIUDU3Vzd5Y3AxNHNmeXF3cEhkMDNOV2hmQUZYRG5FSF9qUzJrQmNTQ0RkQ1RhaFdrbEJWSk1rZkNleENUcFRxV09uNE1KT212TnhYYldZdWkzVkljZm1JVDZHM3hlQno?oc=5"
@@ -1163,6 +1262,14 @@
    "t": "Türkiye marks historic firsts in defense, space, artificial intelligence in 2026 | Business News",
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVU52WG5LNzZVcVFaM25qYkZZSzdYYlJPTHQ5dzQzQkxxeDFKakNWMXlMb1F6bFhUZ092UUNpeEV4ZE1NTXpSeHJ3VjFNdmFaUlhUaDFCWHQ1dG5Zd2NWMWFOc1lXbW10OGxWZXBtNVNMX2RUQVpUZkFyZHIzd2xFdmZVQjdMdWJZWW4waUhIUUR4UVNRa296X2MtZXZlcUtvNkpTcmFZSk1KU2c1cXhMN2ZDTC1FVmpzTjh3?oc=5",
    "src": "Yeni Safak English"
+  },
+  {
+   "c": "LU",
+   "d": "31 Dec 2026",
+   "t": "Le monde tourne la page de 2026, année marquée par la guerre, les ravages climatiques et les craintes liées à l'IA",
+   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb0N6SUVUUkg5YjJxa3lpek1aUHpNS3lGT3RTUFJuUWxQVHFhSEFNWm1UT2J1V1ZtaTJTcjAxUkVRN0VSMHBuYzFLNG9JZVhUemhGZmdsYUVoVGh4bTNQM2pOYlpxTnZGU01Rb3JNeDNmS1J3ZlZuNEp5Mk1vWXY1cVBzb3c3bkFDSEpNNUxoRWpLLW8tMXRpNmtSRk50d2lHZDFiUjNyYXVLNFdoVm5Tdmd2bk1TQ0RSZGswdDFlYUdST2JPWEVUdnlJcjlKSURub1ItREF6ZEJnTFB0a3dwa3k2RUl6Zms?oc=5",
+   "src": "Lequotidien",
+   "te": "The world is turning the page on 2026, a year marked by war, climate devastation and fears linked to AI"
   },
   {
    "c": "AT",
@@ -1265,14 +1372,6 @@
    "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQY2I3QXdoN0RIZE9temxQT1BYbEV3b01ucVhnanIxaWlPclhTQkNWbXJBbzBRLU8wdVVPbE9MMjFpSWNGbldlemY2akU3VzNaenVQbWMxQ19qLWFvMlVvTFBtOXhwb1UyUHNNYlJBTWxOdUphWXJoM1JtdXE0bWFhMkJuUUZDN3pla19yLTAzNG9SeDBvMlZqckpCdnBDSFhqZnp3UG50LXk1MmhIR3M2QktKVks4TzR6alE1bEdBWTF6TkthUG5fYWkxWVBHMnBUWW5uTzFZeThMUmdKVWZYZWxNTk9YdFFGSlBUUkgwejM3QlpTMFFLRUNwY3ZTSTdIdEFr?oc=5",
    "src": "η ναυτεμπορικη",
    "te": "'Humans are retarded and will soon be replaced by AI' says Meta's AI chief"
-  },
-  {
-   "c": "RO",
-   "d": "31 Dec 2026",
-   "t": "Şeful departamentului de IA al Microsoft prezice pentru 2027 progrese medicale, dar şi un incident major legat de inteligenţa artificială scăpată de sub control",
-   "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRmZMSjM5UVBFTkJhWUstNXVnZ01EZnprTkZKOEYwT0ViSDFDQU5Bay1halFsS1E4WF9ZSkJQeDlma0hQVEpaeXhjZjNGdFEwbk1lcnVYamJTTmRubWxlME1tV3JVd2l1VmZCRVROdlVBNVZ0OGl0RTY5bUd6RFNId0FtWlpSR191cmY1SkY1N1AzM1BIcW9Ra0FUOWsxeUZJa0kzSDhlYU5QWG0zNzJOY1ZSdW9OMVhfMVhDbVpHOGhoUXdCOXlNZU43M0p3blpEajdkMTVhbF9mNXk4YVVubWFMZmc4cExwNW1VZkJYcUJfY2xtR1ZnRVpSWWFmVkRVQzBld3ZnQ2xPRGVx?oc=5",
-   "src": "newmoney.ro",
-   "te": "The head of Microsoft's AI department predicts for 2027 medical advances, but also a major incident related to artificial intelligence out of control"
   },
   {
    "c": "HU",
@@ -1561,20 +1660,20 @@
    "te": "Artificial Intelligence: the 10 milestones of 2026"
   },
   {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Lääketiede | Tekoäly törmäsi ihmiseen",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CSm1GNGNERmhiZWxwR2pwQUtsRFNKSzVfU2JkRnpmOWNxZHBMZXdNYWFnZWRCM0NwbUNkbjZqMUhQTC1mYTB4MkVtWmNLV3gwaGZLOWVTazBadw?oc=5",
+   "src": "HS.fi",
+   "te": "Medicine | Will artificial intelligence eventually cure all diseases? Two top professionals answer"
+  },
+  {
    "c": "IT",
    "d": "31 Dec 2026",
    "t": "L'intelligenza artificiale e il rischio di disimparare a essere umani",
    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWJWc2Nac0szRE05d2k1SnhwM2x5RXdyZlRucS1jTjY3ZnNHSDNNWjM4anVyYllJZXRKTUpKZHVKUlF2anZYc3lXUkhrcTNNMFl0ODVfTDA1MFNEOHRBblZvbGUzbVVGUVZyWTN4WFhXME53Ymw1dnVxaHpmOGcwQzZYcTA4SHBHUEVtRnhOWVFPdm42SzV0QVlveTNsMVNGTjVTak1BX3R3ejZ1Z3ZMcW9jZw?oc=5",
    "src": "Avvenire",
    "te": "Artificial intelligence and the risk of unlearning to be human"
-  },
-  {
-   "c": "IT",
-   "d": "31 Dec 2026",
-   "t": "Per Candriam l'intelligenza artificiale sconta una delusione eccessiva",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbDl4Y0g2MWdBTjdHbjZmNHN0Y3lHaW5idERmSldyN1R6YjVuQTI2WFdpajhwSW5SS2J5Z2dQb1dyQjIybmdMTWpsdTFsdy1rc2VTTFhRbGNJaUZxUGlHWkdnVGtSaUEwdDJpaXhTb1hzcFNqMnNZaFQ4dW9rcnJmZVpYekFZYUI4Qk9iTTl4ZmJGbFFMN09JVlg4bzZ1Y3N3eUV2M1pEa0hCZGF1cVA3MEJPbWdOUXNl?oc=5",
-   "src": "Financialounge.com",
-   "te": "For Candriam, artificial intelligence suffers from excessive disappointment"
   },
   {
    "c": "BG",
@@ -1681,14 +1780,6 @@
    "te": "Artificial Intelligence: A Field of Class Struggle: Tribute to the recently published issue of Prin"
   },
   {
-   "c": "IT",
-   "d": "31 Dec 2026",
-   "t": "Tassi, bond e intelligenza artificiale, cosa aspettarsi nel 2027",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkZVeTJrejdkUGdtZlZnclJISVNGTEdGQWNLSU4tUVBVMDQ1YllodnJVRzZqT0xrcjg3M2ppcV9odVVyekdHQkE0YkpRM0lDbV9FMjdnNFNJZW5fbVl1aGFjUEg4LVBYY2Ytckx6OWpMNHVuX3hXNHFTY3d4cE9FVjk1ZzFfVjVraXNYelZHYkFjVC0yMTJaVkVvejE?oc=5",
-   "src": "Startmag",
-   "te": "Interest rates, bonds and artificial intelligence: what to expect in 2027"
-  },
-  {
    "c": "AT",
    "d": "31 Dec 2026",
    "t": "Balearen setzen beim Waldbrandschutz auf künstliche Intelligenz",
@@ -1703,6 +1794,14 @@
    "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQczF1S3NYVVBKNG5TVFBNWEhIVEthZE9ld1ZvZzQ2WGJiTmwtdWY2MjY4QVkwNzh1ejZWTkh2ZnZRc2o4OWtwYTBnaHZDemFVd3lreGoxNjJMdEktY29BalUtRkcxTUl2S0ZTTC0yQlU4Q1YxMVJWc2oybzN0UVVudXpqMUEtRjVYQ2tQeTk3ZFF5V3Z5RjlITGZkbmhqY0NQZ3BDS1BScTNRbnRJbTNmMmR1cFp2MDlNWk1xY0ZzOTBzYTltYlVKN3pvbE15UGgzdlRaSkpycTROQlZtRy1YSUN2YWZrX0t3WFZfd191VUIwRUU?oc=5",
    "src": "infa.lt",
    "te": "The future of artificial intelligence will be decided by mid-2027: five parallel universes where even the most powerful cannot keep up with technology"
+  },
+  {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Näin tekoälyn voi valjastaa raha-asioihin",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWWZnR2MxeEg4eWx1aHdMUDRDeklfemlmcWpla2lHUUFHbnJuSlp6d2pDbEFwRXJrV2xmWHNfTWlQTlhWMldlcEVjYmU0NWRLRWtTVjNteWpoUFgweExYd3lYanJmQS1ORDAwdVgwcXRwQnh5dXdZQXpWMnpfWnc3WnAwa2FPV00?oc=5",
+   "src": "OP Media",
+   "te": "This is how AI can be harnessed for financial matters"
   },
   {
    "c": "PL",
@@ -1871,6 +1970,14 @@
    "src": "Hispanatolia"
   },
   {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Mies pyysi poliisilta apua sitkeään erektioon, koska tekoäly neuvoi niin",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORkFuLTBTY0Mtck9FUzdwcHRUMDgxS2JsT3BoTU9OZEJWa0k4RTgzNGROemJCeFcwZDBpR3FneXR4LW93a096VDV5YVJEenhKRjZ0S0x5SzJmTjhNWlBpOUpGR0VqWTZPSWpadzBPTkF1QmtsX3BGZXBhQkVuc3RFRHZPMUY0NFN3VnZYNjRpLTIxQXBZUjRvb2tWc1ZSSkJlVU45WGhHSEdNU1FZZGR1X1Z3?oc=5",
+   "src": "Findance.com",
+   "te": "A man asked the police for help with a persistent erection because AI advised him to do so."
+  },
+  {
    "c": "BG",
    "d": "31 Dec 2026",
    "t": "Банки по целия свят засилват защитата срещу кибератаки с изкуствен интелект",
@@ -1885,6 +1992,14 @@
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2dXZGVxT0xOOWJob09xRkNLMmR4UzlBYm83SXE4NjgycnZhSEstVFlEN2IyU1VScGlabUd5QUM3MW5rS3UtcFAxTFZ0WXQ2NV8wZ3M4ckFmMnhGOFVGeXBOTmYwaEVZOS0tY3htWWJxSVg1QVhFY28yN1plOW5ianZ5VEExVmpfZWt0eV9pVHA1OWpZdHZZaTRJRlY4QlFKdVU0Q2tOVkNxRzJJM29tUnJ2eG05NDdQVEdsX3Utcw?oc=5",
    "src": "ΠΟΛΙΤΗΣ",
    "te": "Artificial intelligence and new energy horizons for Cyprus"
+  },
+  {
+   "c": "FI",
+   "d": "31 Dec 2026",
+   "t": "Rahapelimainonta lisääntyy, tekoäly tulee julkisiin palveluihin: nämä asiat muuttuvat Suomessa vuonna 2027",
+   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBqX3RGTDh4VXMwNk5DRzNJTnpJamJkOWI3eHdWR1ZrTEFSTGJBVk85SGxFbFdkUkZKMFJTWXdMZUM?oc=5",
+   "src": "ts.fi",
+   "te": "Gambling advertising is on the rise, and artificial intelligence is entering public services: these are the changes coming to Finland in 2027."
   },
   {
    "c": "BG",
@@ -1925,14 +2040,6 @@
    "src": "Silicon Canals"
   },
   {
-   "c": "SK",
-   "d": "31 Dec 2026",
-   "t": "Umelá inteligencia výrazne zrýchľuje výrobu personalizovaných internetových podvodov: fotogaléria 1",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUwzd2FXRUVCRG52RE1INzkzNXlNWUZPSmJiNzFiUjBKSThLajJNZF83RHhySzVoYzB3SXpyWUJxb3QyRVlLSHdLaVpuLTZqQndEZWFlV3pMMXN0VDRIMXVBNXZDM0x5dXdsY1ZPSkpMSDQwbUZkYUZKcHBXaUFUUWR1aHNXU2JTdmZBZm5mdHJmY1hJWkFLUk9vSWg1NzZQT3pmZlByLVd5RTJkd1lrR1VFd1BmRkhtdmFOeEEzWU8zR0pPTnJzMkFaZVA?oc=5",
-   "src": "Aktuality",
-   "te": "Artificial intelligence significantly speeds up the production of personalized Internet fraud: photo gallery 1"
-  },
-  {
    "c": "RO",
    "d": "31 Dec 2026",
    "t": "Șeful diviziei AI a Meta își cere scuze după ce a numit oamenii „proști\" într-o înregistrare scursă în presă",
@@ -1953,6 +2060,30 @@
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONm5yU092ZFNtMU5VNl84eHhTR2ZPZDNVa2pUWDVGVnJ6ZzRsQzZBVXh6b0g0aVNoN2MyLUN3bl8tTFVtb2ktWEhVaVU1alNNT1NwNUo0eGZDY3dnNElPV21wWFY2dTNaMWxyLTMtTjE5a1BJMmpTU0FCa1plQVFfRk5OVC1HZk93bWRRcUZPNW03eF9VamFMOENjcHI4ZkNOaFZZ?oc=5",
    "src": "Sykepleien",
    "te": "Patients must not lose out when AI is to make the healthcare system more efficient"
+  },
+  {
+   "c": "EL",
+   "d": "31 Dec 2026",
+   "t": "Google: Το στοίχημα του 1 δισ. δολαρίων με την τεχνητή νοημοσύνη και τα...",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYzJFT1F0WVpVWGE5QlpPem83WFNNTkNjUmlSQ2Z0V0Z1SWVINVRack11Z01hSXd5clpCdjgyaFQ1RGc5MjQ2OWRxY3ZsQjdWLUZKRXJEZ2FfOXdMaVdpcXVuWGFjc2pzdlFUMEQ0QWpBWUhhZVRRU3ZJQm5hMl9xZmRQN0VaSFFlOWxjanMzTmUtbE5fVnJzekpVM0t4eE1Jc2p1TXpCTEZsbV9IWWpUOWJMZE1qRU1kdWhWV2l2b3VnU3ZzbFBXTmlKX3VOcWpfWGdqU1h2c3dUb19VZllSRFpsdEQzdENCd3JfQW5IdVZWY0VhWUNMajF3?oc=5",
+   "src": "Capital.gr",
+   "te": "Google: Its $1 billion bet on artificial intelligence and..."
+  },
+  {
+   "c": "RO",
+   "d": "31 Dec 2026",
+   "t": "Şeful departamentului de IA al Microsoft prezice pentru 2027 progrese medicale, dar şi un incident major legat de inteligenţa artificială scăpată de sub control",
+   "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRmZMSjM5UVBFTkJhWUstNXVnZ01EZnprTkZKOEYwT0ViSDFDQU5Bay1halFsS1E4WF9ZSkJQeDlma0hQVEpaeXhjZjNGdFEwbk1lcnVYamJTTmRubWxlME1tV3JVd2l1VmZCRVROdlVBNVZ0OGl0RTY5bUd6RFNId0FtWlpSR191cmY1SkY1N1AzM1BIcW9Ra0FUOWsxeUZJa0kzSDhlYU5QWG0zNzJOY1ZSdW9OMVhfMVhDbVpHOGhoUXdCOXlNZU43M0p3blpEajdkMTVhbF9mNXk4YVVubWFMZmc4cExwNW1VZkJYcUJfY2xtR1ZnRVpSWWFmVkRVQzBld3ZnQ2xPRGVx?oc=5",
+   "src": "newmoney.ro",
+   "te": "The head of Microsoft's AI department predicts for 2027 medical advances, but also a major incident related to artificial intelligence out of control"
+  },
+  {
+   "c": "SK",
+   "d": "31 Dec 2026",
+   "t": "Umelá inteligencia výrazne zrýchľuje výrobu personalizovaných internetových podvodov: fotogaléria 1",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUwzd2FXRUVCRG52RE1INzkzNXlNWUZPSmJiNzFiUjBKSThLajJNZF83RHhySzVoYzB3SXpyWUJxb3QyRVlLSHdLaVpuLTZqQndEZWFlV3pMMXN0VDRIMXVBNXZDM0x5dXdsY1ZPSkpMSDQwbUZkYUZKcHBXaUFUUWR1aHNXU2JTdmZBZm5mdHJmY1hJWkFLUk9vSWg1NzZQT3pmZlByLVd5RTJkd1lrR1VFd1BmRkhtdmFOeEEzWU8zR0pPTnJzMkFaZVA?oc=5",
+   "src": "Aktuality",
+   "te": "Artificial intelligence significantly speeds up the production of personalized Internet fraud: photo gallery 1"
   },
   {
    "c": "PT",
@@ -1978,14 +2109,6 @@
    "src": "Instagram",
    "k": "Event",
    "te": "Artificial intelligence is beginning to change the way consumers choose and buy products, creating new challenges for retail. In addition to assisting in research, AI tools now participate in different stages of the purchasing journey."
-  },
-  {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "Metan tekoälypomo haukkui ihmisiä \"vajakeiksi\": selittelee nyt puheitaan: Ilta-Sanomat",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYdDI0bGlGTnpZcWpvOTE3OXZRY3plZFdTMW1nLU1GRzQ4QlVyY0VrbmtYZnVKR2xsODZqWnZLS3dWb1llV0lzVGhQNVRXeHpWVndsSTVKazFHN0dmcHdF?oc=5",
-   "src": "Google News FI local",
-   "te": "Meta's artificial intelligence boss called people \"deficient\": now explains his words: Ilta-Sanomat"
   },
   {
    "c": "PT",
@@ -2052,36 +2175,12 @@
    "te": "Artificial Intelligence already helps manage purchases and contracts. The next step is to make decisions and execute them"
   },
   {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "Kirja-arvio: AIKKA-puu ja tekoäly",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjdBOWVIRVVQVDlicHVvaktRS3RrZW1OVld4UUkxd2VVdG1mc2FReVBFSF9xS2V0T3FYeW5Oc0VnUk9rX3RiME9FUS1hd3k3VUYzeVhaTXVCNnpIbEFYU2J5b1k1czJhYUlIc3B3aEhTZ2d6WTVZQ2JtOVJ3MHRJNHhZemN0X3dk?oc=5",
-   "src": "Puheenvuoro",
-   "te": "Book review: AIKKA tree and artificial intelligence"
-  },
-  {
    "c": "PT",
    "d": "31 Dec 2026",
    "t": "Inteligência artificial chega ao SNS 24: como funciona a triagem de sintomas pelo telemóvel",
    "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jaGRic0NRMlVSSzlCRk9oRWo5c1Y4UGZKeVN3aENFbWNFS1Z6RmIzbTRMS0ZCdzhuTjdzWGU0RjhFajFxazZrY0hlQ29xNFlLQTNCOThOaGt1R3lEcHh0RHRGWnhuZEtuWGc?oc=5",
    "src": "Ekonomista",
    "te": "Artificial intelligence arrives at SUS 24: how symptom screening via cell phone works"
-  },
-  {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "NAVER yhdistää Bird-tekoälyagentin SmartPlace-myymälätyökaluihin",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDQ2SXlMZWxkbHRwUGhIT2FPeE0zNFRkWDExTEZTNUlZdEplOGd4UjRtaE1xb2dBYW45cjhxSTdpejlDal9HSXM1TkpRMVFQTW5kN1I5NUNMQjNaazNnT2xBellDNzNUX3lCdWxOZzAwSFRnUkdsOFl6SWhSYXNidzgwWklhdUw4S1Uw?oc=5",
-   "src": "Unite.AI",
-   "te": "NAVER integrates Bird AI agent with SmartPlace store tools"
-  },
-  {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "\"Suurin haaste, jonka lajimme on kohdannut\": Microsoftin tekoälyjohtaja teki 15 ennustetta vuodelle 2027",
-   "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5YTEZndDRIc2tYWVFuem1yN2VsSFhNamhraTlMVkNZTDUwTjE1dTk5X3N0VEkzTncxcm8zZ1BEV3dfdw?oc=5",
-   "src": "Yle",
-   "te": "'The biggest challenge our species has faced': Microsoft's AI chief makes 15 predictions for 2027"
   },
   {
    "c": "PT",
@@ -2100,60 +2199,12 @@
    "te": "Japanese artificial intelligence arrives in Minas to speed up tuberculosis diagnosis"
   },
   {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "NSA varoittaa: Tekoäly uhkaa murtaa internetin salauksen",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWU9VX18wSnhYVkdKLU90Vk5jQTd3blp1MDdkVll0c3Z6VkFIVENjNGI2VWkyYVA3d0pBWHdJN2NScUx6RjJDeGhpNFZkclZHcUg1b1AtQlpTcTJmclMwckFuZlRTeUN0SHZva2FXTG1fLTJUb0dZU3BoN3ZURTZhWURjUVJOSW1aYW9hV21jSDQ?oc=5",
-   "src": "Verkkouutiset",
-   "te": "NSA warns: Artificial intelligence threatens to break the encryption of the Internet"
-  },
-  {
-   "c": "LU",
-   "d": "31 Dec 2026",
-   "t": "Le monde tourne la page de 2026, année marquée par la guerre, les ravages climatiques et les craintes liées à l'IA",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb0N6SUVUUkg5YjJxa3lpek1aUHpNS3lGT3RTUFJuUWxQVHFhSEFNWm1UT2J1V1ZtaTJTcjAxUkVRN0VSMHBuYzFLNG9JZVhUemhGZmdsYUVoVGh4bTNQM2pOYlpxTnZGU01Rb3JNeDNmS1J3ZlZuNEp5Mk1vWXY1cVBzb3c3bkFDSEpNNUxoRWpLLW8tMXRpNmtSRk50d2lHZDFiUjNyYXVLNFdoVm5Tdmd2bk1TQ0RSZGswdDFlYUdST2JPWEVUdnlJcjlKSURub1ItREF6ZEJnTFB0a3dwa3k2RUl6Zms?oc=5",
-   "src": "Lequotidien",
-   "te": "The world is turning the page on 2026, a year marked by war, climate devastation and fears linked to AI"
-  },
-  {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "Lääketiede | Tekoäly törmäsi ihmiseen",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CSm1GNGNERmhiZWxwR2pwQUtsRFNKSzVfU2JkRnpmOWNxZHBMZXdNYWFnZWRCM0NwbUNkbjZqMUhQTC1mYTB4MkVtWmNLV3gwaGZLOWVTazBadw?oc=5",
-   "src": "HS.fi",
-   "te": "Medicine | Will artificial intelligence eventually cure all diseases? Two top professionals answer"
-  },
-  {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "Näin tekoälyn voi valjastaa raha-asioihin",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWWZnR2MxeEg4eWx1aHdMUDRDeklfemlmcWpla2lHUUFHbnJuSlp6d2pDbEFwRXJrV2xmWHNfTWlQTlhWMldlcEVjYmU0NWRLRWtTVjNteWpoUFgweExYd3lYanJmQS1ORDAwdVgwcXRwQnh5dXdZQXpWMnpfWnc3WnAwa2FPV00?oc=5",
-   "src": "OP Media",
-   "te": "This is how AI can be harnessed for financial matters"
-  },
-  {
    "c": "BG",
    "d": "31 Dec 2026",
    "t": "Експерти с важни предупреждения към родителите: Защо играчките с AI са опасни за децата",
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2FfSUxUSEprU2ZKU2k1SUNlcld0WE9pVlE0UTZoVUlhbFZmaUZkQXpZZkJmektZTjJNeHJ2YmQ0TDlZalJlOXE4SDZOaWxzREJ1emM5X1lMTXpNMVV4eFdhLW85SzMxa3pjQ2dIN2M4enRWTGlyTVJzNnpOYTQzXzJHc1hyLS1PSkx4akxjZTBFREE1NExyNEppQXlWcFB2d2Vwc2hUYlltYldMVk1hYzFpZjNEdC1zUTY0bjM1amVnaTJqX1JUdjVXYnZROGJsTFlyQmxR?oc=5",
    "src": "DarikNews.bg",
    "te": "Experts issue important warnings to parents: Why AI toys are dangerous for children"
-  },
-  {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "Mies pyysi poliisilta apua sitkeään erektioon, koska tekoäly neuvoi niin",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORkFuLTBTY0Mtck9FUzdwcHRUMDgxS2JsT3BoTU9OZEJWa0k4RTgzNGROemJCeFcwZDBpR3FneXR4LW93a096VDV5YVJEenhKRjZ0S0x5SzJmTjhNWlBpOUpGR0VqWTZPSWpadzBPTkF1QmtsX3BGZXBhQkVuc3RFRHZPMUY0NFN3VnZYNjRpLTIxQXBZUjRvb2tWc1ZSSkJlVU45WGhHSEdNU1FZZGR1X1Z3?oc=5",
-   "src": "Findance.com",
-   "te": "A man asked the police for help with a persistent erection because AI advised him to do so."
-  },
-  {
-   "c": "FI",
-   "d": "31 Dec 2026",
-   "t": "Rahapelimainonta lisääntyy, tekoäly tulee julkisiin palveluihin: nämä asiat muuttuvat Suomessa vuonna 2027",
-   "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBqX3RGTDh4VXMwNk5DRzNJTnpJamJkOWI3eHdWR1ZrTEFSTGJBVk85SGxFbFdkUkZKMFJTWXdMZUM?oc=5",
-   "src": "ts.fi",
-   "te": "Gambling advertising is on the rise, and artificial intelligence is entering public services: these are the changes coming to Finland in 2027."
   },
   {
    "c": "PT",
@@ -2365,14 +2416,6 @@
    "src": "Guvernul Republicii Moldova"
   },
   {
-   "c": "LV",
-   "d": "30 Dec 2026",
-   "t": "Mākslīgā intelekta krusttēvs prognozē: 2027. gadā nozarē varētu notikt Černobiļas mēroga negadījums",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXFYeWJwTWxxQkpPclNKZ2xYSnQ5ZThlVkRTcW9rXzFmVGpNTTdPZ0VCRnNWUTNZZTZmMlZ1MldPSkZvZVcwZTMya0duS1NlUHh1NURtOXZCRzFzS1hHaXJVOFpRc0diSE5CR0tTOFQ1NE1BUzQ3d09MdjVhdlFNQzVYWWo4SkpSSjRtaWIzMWtlYnp1R0U3eGdTbGV5cXFE?oc=5",
-   "src": "NRA",
-   "te": "The godfather of artificial intelligence predicts: In 2027, an accident on the scale of Chernobyl could occur in the industry."
-  },
-  {
    "c": "BG",
    "d": "30 Dec 2026",
    "t": "Изкуственият интелект: 2026 г., в която страховете станаха реалност",
@@ -2435,6 +2478,14 @@
    "te": "Award-winning author accused of generating everything with AI"
   },
   {
+   "c": "FI",
+   "d": "30 Dec 2026",
+   "t": "58 % suorittavaa työtä tekevistä nuorista aikoo irtisanoutua, koska tekoäly huononsi työtä",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYlJFY3FJREN3QmJraE9zT2F2b2NEMmNDSEF3R0hpRHZJMWw1WjdfQlpWT0NpSlBLdm81dkI5YS1aRUd5SERPNG5JQ1ozWEtHS0h6REE0T0lwVjZVQXk1T3k0S3RiZ3FFYXNwOWY5TzhpaUNMSjk2V1JjLVBTRC1PM0tDbV8zOHZ4TGxnZzI0ZENwbkdBY0hHdERvTDlrQTI2MEdWQ09tNGVXSVU5RmQ1M1dTTDgyMjFzT3ZCWV9kZUVQYXR0TTc4VElWY3lKTEpMbVk2UFJn?oc=5",
+   "src": "Findance.com",
+   "te": "58% of young people in manual work plan to quit because artificial intelligence made their work worse"
+  },
+  {
    "c": "LT",
    "d": "30 Dec 2026",
    "t": "Silicio slėnyje auga nerimas: ar dirbtinis intelektas pakeis net jo kūrėjus?",
@@ -2462,15 +2513,15 @@
    "c": "PL",
    "d": "30 Dec 2026",
    "t": "Topmodelka za 4 zł. Sztuczna inteligencja przeorała biznes piękna",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzNDUWdCc1VuM3dPZTlvYWtNdTg5TmQ2b3RyUTJnN2cxZTExNnA2LUxqTEYzNzN0V3JuQWhtTFREUzBQSzNBc1pUMFpBbG1od2M5aEx5X0tWTW5wdENvWWVZckVLLS1rdWg0UmhUVXM0LXRaV3hoUEJQUjBIUVBWdjhHQm11dGIyZlRFeDlOMmo0Z1M2UWpyRkZIUjRySmQzc0VHQ2FNN3dnZzZPNkRlUFdzb2sxOE05cGZhZ3BPUlR4Zw?oc=5",
-   "src": "Onet",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEtEa3pzenlKSG1lRmdaWkgxS0tJY00tOTR6ZlplWG80X0VMMl9lWjJFWGxpRFY1dFBTZnNER3JONnpKOFdsT2VpMUtDUV9pT0hVa3NSZHFhcTViSXlDWk1LNURCVm5DandKVDVrUkRCdzFJY05PaWRaZEFLRFBmS0JVNFpNVElGWnBVeFhMeENuRk0zQkVlakRNdlY?oc=5",
+   "src": "Kobieta Onet",
    "also": [
     [
-     "Kobieta Onet",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEtEa3pzenlKSG1lRmdaWkgxS0tJY00tOTR6ZlplWG80X0VMMl9lWjJFWGxpRFY1dFBTZnNER3JONnpKOFdsT2VpMUtDUV9pT0hVa3NSZHFhcTViSXlDWk1LNURCVm5DandKVDVrUkRCdzFJY05PaWRaZEFLRFBmS0JVNFpNVElGWnBVeFhMeENuRk0zQkVlakRNdlY?oc=5"
+     "Onet",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzNDUWdCc1VuM3dPZTlvYWtNdTg5TmQ2b3RyUTJnN2cxZTExNnA2LUxqTEYzNzN0V3JuQWhtTFREUzBQSzNBc1pUMFpBbG1od2M5aEx5X0tWTW5wdENvWWVZckVLLS1rdWg0UmhUVXM0LXRaV3hoUEJQUjBIUVBWdjhHQm11dGIyZlRFeDlOMmo0Z1M2UWpyRkZIUjRySmQzc0VHQ2FNN3dnZzZPNkRlUFdzb2sxOE05cGZhZ3BPUlR4Zw?oc=5"
     ]
    ],
-   "te": "Topmodel for PLN 4. Artificial intelligence has plowed through the beauty business"
+   "te": "A top model for PLN 4. Artificial intelligence has revolutionized the beauty business"
   },
   {
    "c": "NL",
@@ -2601,13 +2652,6 @@
    "k": "Event"
   },
   {
-   "c": "SE",
-   "d": "30 Dec 2026",
-   "t": "India and Sweden sign pact to deepen AI and digital cooperation",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmh6OWhvT0lPZFA4b2doWXdybmF2bVlkRTUtR25Cby1kNHhXa1pfa2R4YUtKbUJsV0JqMXhMYjUwb2lWUXZTdTNzUUo2Tmx1UjVjZEk4XzlzQkt5ckJKaEFxOF9KWjRHV09vby1pd0Rna3MyRGR5c3QzdWZaV0NMNG03ZmphXzRBUjI1X3BpU0RFMFFOVnBKdEJ4ZXFWeEJz?oc=5",
-   "src": "IntelliNews"
-  },
-  {
    "c": "UA",
    "d": "30 Dec 2026",
    "t": "Investment in Ukrainian tech rises in 2025, led by AI and defence startups",
@@ -2677,6 +2721,14 @@
    "src": "WSJ"
   },
   {
+   "c": "FI",
+   "d": "30 Dec 2026",
+   "t": "Guardia Civil pidätti epäillyn DGT:hen kohdistuneesta hyökkäyksestä, jossa käytettiin tiettävästi tekoälyä",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTlNUEhyb3dwTUlVQ040Z3REUmZVQllNRUFqMjg3LU5jOTViUUx0OFg5UGdfMER5X2pOZExvQzFCS0hNcXFFZVRMdUNucmRsTk5FbDFkTnZoMlZGcUJxcHo1cEhfSzlwZ2ZRaTJPZ0puNFRCaENPZ1ZfaGlJREZwb0xLbm5Xb3NzaXlLWXMzY2xwUQ?oc=5",
+   "src": "Unite.AI",
+   "te": "The Guardia Civil arrested a suspect in an attack on the DGT that reportedly involved the use of artificial intelligence."
+  },
+  {
    "c": "RO",
    "d": "30 Dec 2026",
    "t": "CNP, parole, carduri: datele care cer atenție în aplicațiile AI",
@@ -2728,6 +2780,14 @@
    "t": "Britain builds secure AI data system to work with Ukraine",
    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkhWdFFCVm90ZFU1S1pISGNIZTZpRm4ydlVJdldXZF9WZ2lTSHB1dmlhUkItTXlFM2d2OFNvZEszX0tYeV9IaHpNQ1lzRVNNTkZsZVp6M1ZvVFh5NjVkd29FQ1hmbF9wZFpzMmxhZ25fUGdYM3NCREdNQ3dPdmFJRDVoUm11b2pPTVNBcC1YVnhlVEpn?oc=5",
    "src": "UK Defence Journal"
+  },
+  {
+   "c": "FI",
+   "d": "30 Dec 2026",
+   "t": "Tekoäly muuttaa nettipokeria: mitä vuosi 2027 tuo tullessaan?",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS01ldmp4MGtBMnhTVmlPZ1VvbnRKOHpxMDgyV0phci1tMk9rR1g2S1FJNHpRdlRJMmpVSmpuOHhwY0ZScUJicXFxN2txQ1dDanRIRU15OUl2allnY2czUFZ2QjdFbjF5b0hjdXlGSmo0RWdtZ0xpWEFtUnRZT2dEX2hEbkV5anA2Q2k0WjhPSkpGUkp1QlhzZ1h0OXA?oc=5",
+   "src": "nettipokeri.com",
+   "te": "Artificial intelligence will change online poker: what will 2027 bring?"
   },
   {
    "c": "SI",
@@ -2814,6 +2874,14 @@
    "u": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
    "src": "heise online",
    "te": "Controversial partner for AI security: Zitis docks with AISI Germany"
+  },
+  {
+   "c": "FI",
+   "d": "30 Dec 2026",
+   "t": "Metan tekoälyjohtaja pyytää anteeksi puheitaan: \"Se oli täysin typerää ja väärin\"",
+   "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBoY29DcXItQ09DcHBwaGpiZzZyVVk4SDlHQ3BSTXFBWGtaLTFlZ3pXaW9lUTFCbEpNYmxqTzRZNXFnZw?oc=5",
+   "src": "Yle",
+   "te": "Meta's AI director apologizes for his remarks: \"It was completely stupid and wrong.\""
   },
   {
    "c": "DK",
@@ -2908,6 +2976,14 @@
    "te": "VIDEO: What Cypriots searched for through artificial intelligence in 2026"
   },
   {
+   "c": "FI",
+   "d": "30 Dec 2026",
+   "t": "Playstation-tietojasi käytetään tekoälyn koulutukseen: Näin voit estää sen",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXNLLTBYUG8wYTFOMm10Nk54NnBpbjdHMUxsU0VWenVvaGRiNTFEbUxJT3EtWmhFbnZncUp0YkxKd3ZkRHA2SE1wQVhRTGcwcl95WjRRTnROMVFrSGZJbThHRXpWUmhTczhlSjJWaGVHSFpYaVE4Z2NVM0ZHTDB1TGQtUQ?oc=5",
+   "src": "Tekniikka&Talous",
+   "te": "Your Playstation data is used for AI training: Here's how to prevent it"
+  },
+  {
    "c": "HU",
    "d": "30 Dec 2026",
    "t": "A Berlinale nem zárkózik el a mesterséges intelligencia használatától",
@@ -2940,6 +3016,14 @@
    "te": "Google: A hacker has gained access to the source code of two artificial intelligence models"
   },
   {
+   "c": "FI",
+   "d": "30 Dec 2026",
+   "t": "Google tekoäly: 4 työkalua, Live yli 70 kielellä",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZjN3NmZyR3ZCZmVBUW5ZMXpqMFVNOFp2LXVNNFU5dVYtMVBDUXZqczg2LXdmdG44aHY4U2JacV9rci1lRWs2YjlHUFIycVhBUXBuc1hMUUprQUg2Nk5VekZfUEFQWENIVDNVNklDNnppS0lOWmd5bzNCWVNDSUdUOW5xclFQZ1U0NWc?oc=5",
+   "src": "shattered.io",
+   "te": "Google AI: 4 tools, Live in more than 70 languages"
+  },
+  {
    "c": "RO",
    "d": "30 Dec 2026",
    "t": "Cum vrea ministrul Justiției să folosească AI în penitenciare: „Persoanele care vor putea fi...",
@@ -2954,19 +3038,6 @@
    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb1ZIM3ZDTkpvNE9oOUtIUGYwc1dLclRibUdoX1NsYnRxSjRMSWtCR2d3NEZ5b0dCbUdVV04wOTlYQTE5QWJ5TURvRmpQZ3h6SzZfemZEd0NpN3B4RHhIZlhpUmZQWGdhZ3RxcndscWVGWk9WR1lDN1pOZHVRd04zek9vUEJMUlhFZTRHQ243Um1VY1Z3NXhBdnEwcTdfcFRVY0xNcVhnbC1TcU5hbGNyTTdHNno4ZkJFQVBoeTlfR2lhTWFlWTdjR0JLY19wRTBzLWFLVlhaVFNKSDBOM1lJ?oc=5",
    "src": "Philenews",
    "te": "University of Cyprus: From humanities to Artificial Intelligence"
-  },
-  {
-   "c": "AM",
-   "d": "30 Dec 2026",
-   "t": "Lionel Messi becomes an indirect investor in Armenian AI company Firebird through his investment fund",
-   "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDNGU0NklzbUkwRUozYUtUdm9lb1lacVdxeDR2dWhYeENuNlg0bTZJZnJXMC04bHJUeE95ZHpNZDRhRUo2TnE1YQ?oc=5",
-   "src": "NEWS.am TECH",
-   "also": [
-    [
-     "Google News AM",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFhhMFhkR0tvVWEwbFItT3ViVDZVRUVpYzdBa1J1SENLNDlXQklvMDJvTlUtSTFPZk5BQUZqNXU0TW9DZUt4dlp4dldvVHBhV2l3UjY3cDlscHJpODB6eGNqNTRZalN1bDFoZEZyV0dWR2dkams5ei11NHF2Y2pxX1k2cFhZcFQ3ekMySGg0dk50RTNxRE91VVFOTVFWNjFDelJjUzRxdS03OEF4U0gwNUowaW1fQ19uZktfX3FWMmd6dEZuWXVrVTdYbExpck14Wm44Mk5BQQ?oc=5"
-    ]
-   ]
   },
   {
    "c": "BE",
@@ -2998,14 +3069,6 @@
    "t": "German judges blame AI as emergency cases at social courts pass 2009 record in nine months",
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nd21GYXZuQVBsbW16NExWeGNzYS1hZW5kdjEtNVdQX2k5TmcxVGd2SGJtY21ERXpvQ215Rm1yLUx3QnpCYjRXRDVJRldRbTV4X2d3bjNJYmlXcGFvbE1BajdzampUejBuMU1ZNTdxakZVOUVOTGc?oc=5",
    "src": "CASRAI"
-  },
-  {
-   "c": "LT",
-   "d": "30 Dec 2026",
-   "t": "\"OpenAI\" atskleidė detales apie virtualias vestuves, kurias surengė dirbtinio intelekto agentai",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYTB6Z2lTY1ZULUluak9pMVU4ZGRvNWROY3pfQ0VjcVFyTDZna09iT1Z5ejh6WWhvQWVkTTJjYmdZQlc4bzRaZHU3b0llX1VQQk1jUW40c1d5YjdHbG1tN2I3cEFWR1U1WjJORmRYc3pGM09CWW1RaGhYNlBpZDlsVXU2eFhQLVVPbndaUG11eXB0RmNPODJYc01MS2E2bG9xZ0ZBWUhGNjdFaTJuVnhQVmdMZ0FFdmdmOURTWEVzdjhRVWpR?oc=5",
-   "src": "Mokslo Lietuva",
-   "te": "OpenAI has revealed details of a virtual wedding hosted by artificial intelligence agents"
   },
   {
    "c": "EU",
@@ -3176,6 +3239,14 @@
    "te": "Free AI courses by profession, the complete guide"
   },
   {
+   "c": "NL",
+   "d": "30 Dec 2026",
+   "t": "SK Hynixin kaksivuotinen ASML:n DUV-skannerihankinta tekoälymuistien kysynnän kasvaessa",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUVVc2JMQ0hGZ1M1SzM1UDNRbGROY3RTU3ROazJqa1RlQTlsdzFVOFBFREI5OTlYbjV2aWdWdkI4ZC1VSUJRNmlMdjVsQUNpWTlDVTcwZ2k4eEY0TFdWRGlob0VOX0dnU3g3enBsTVR4MGZyeXNodWFZakNob3BCWWwyQ2F2bkxXY1VNRW10TGdQOWM3eU5j?oc=5",
+   "src": "Unite.AI",
+   "te": "SK Hynix's two-year purchase of ASML DUV scanners as demand for AI memory grows"
+  },
+  {
    "c": "SE",
    "d": "30 Dec 2026",
    "t": "Ny studie: AI-förfalskningar \"chockerande\" vanligt i forskning",
@@ -3332,7 +3403,8 @@
    "d": "30 Dec 2026",
    "t": "German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic: EU-Startups",
    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMXVUT0FoSGhJQ0RSUE1ETC1jNHBxMTdSdVprSFNqWmpaY3Zfd3BLeG4yUkEtV08xWmloU1lEdk1KQldPNGVmVzlsX2lvdnpKQTFUUXplU25wMG5zUzRLbXE3TnZUeU1GVFoyWW5tV3J0ZzUtSkEzamhlUnF4X05nRDlSYkJyQmd3WkJOd0NTbllneFJYMEVhVzFsTFFEUE1iRkY1LXpoUWlGN2tOUm1vRnFuZklqSlA3RVVJRUVSbC1jZ2xBMklFcDlXLVY3VkFfRW80LXBJT1ZwUjN3N2x5aW9qa3RxX2Z5S3p5Vg?oc=5",
-   "src": "Google News DE"
+   "src": "Google News DE",
+   "te": "German pump manufacturer KSB takes full ownership of Hamburg-based AI startup ai-omatic: EU-Startups"
   },
   {
    "c": "CZ",
@@ -3471,13 +3543,6 @@
    "te": "AI survey in Italy: 39 percent are pessimistic"
   },
   {
-   "c": "AM",
-   "d": "30 Dec 2026",
-   "t": "Team Telecom Armenia will provide the communication and internet infrastructure for Firebird's AI megaproject",
-   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HQ0hCdnc5ZnkySUkyRVZGNFZNSkNKWVRtY0hmYXYzdERfMkFkOGJmOGtHb19PX3lzaE11NWpINm14SDJqMG5GUG9BMC1BUmsxdHBzMXJB?oc=5",
-   "src": "Radar Armenia"
-  },
-  {
    "c": "NL",
    "d": "30 Dec 2026",
    "t": "Banned in the Netherlands, Sold Out in Korea: Are AI Glasses Safe?",
@@ -3560,20 +3625,25 @@
    "te": "VMI will tighten VAT supervision, risky companies are selected by artificial intelligence"
   },
   {
+   "c": "EU",
+   "d": "30 Dec 2026",
+   "t": "Europe lags significantly behind the US and China in AI. Macron",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ybzF5ZWFfR2dYWHN6MVo3TmEySUdjLTEwRjZOMUc1RlZWN28yajR6cTFhNGRkOFY1SnNLcVRDTHctdUpWZzJDVElfenp4Smc2LUx1TQ?oc=5",
+   "src": "Radar Armenia",
+   "also": [
+    [
+     "DW.com",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1p3bnh6WER5Q0FFWld6Ny1tXzYzVmhTck5QX0xRSFBEbGcySG0yUEc0ZkF2azRwTlhRSzZLYk8tbWRDN1kzVDRUVlgzNVVJTXFvbmdQUUkzbkdpZnJKanlHNUJ3V2NfMGlBV3BNelFORjNHYlByMk1QdE5ZLUszZXk0Mzl5eW8wMnotRUE2ODZ6MU0?oc=5"
+    ]
+   ]
+  },
+  {
    "c": "SI",
    "d": "30 Dec 2026",
    "t": "\"Scvrti možgani\" in izguba smisla: kako umetna inteligenca spreminja počutje na delu",
    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0FNeEc4N09mbTJvUTBVX3R0aUNENEE3LWdaaGNKcU10UUJIOEZEblVfRHN3dVlGanI2MlhGR2M3ckFoSXlXczdMLWpEVkRuX2lZRGlZaGoxcTB0a0lKS25kSXNjZkd2QkVFTVA5V0NTYnE1eUstYy1ESDNfY2dYd2hpa0JZQVhQdUZrVl9JN1RYa0YtWnBj0gGcAUFVX3lxTE40dnU0RldBMThjdmZ0dm9ERzRHdlZxdjRYLVNDVmZ3R0JVNUJKVEhjTFpESFdzRWt2OHdUaXFTV0UzODJuSko2VTNCdnZHV3kxVk9rakxfNjFZTUFzUlF2Y0FyM0V3cVNseDdxczJHLVFyaVpmSnJ0Z2RSUTc4eVk2UEdEb2RmMHJ0cmhYcXN6OEE2dmY3ajBVcmJpYw?oc=5",
    "src": "Žurnal24",
    "te": "\"Fried brains\" and the loss of meaning: how artificial intelligence is changing well-being at work"
-  },
-  {
-   "c": "NL",
-   "d": "30 Dec 2026",
-   "t": "Boy George verdedigt het gebruik van kunstmatige intelligentie in zijn nieuwe pro-Israëlische nummer.",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0Qya1E1cF9iWm5rTWRGNVo5Sl9WXzc5UE4zcGtpaE1pLW81bnZkaWFyMDJST1FTQll2RllGSVVtOG5NQmZ5NFkyQW1GWGNMZ1ByNXhOZzVCUmk4bmM2OVQ5LWhNLTBDZThqU1dFc1RJVl9FQnlqemNuRWxPYXdjRWZpdHAyWXRZajVsczRhWUJNTGpHX0EwVU9wNC1qVEZ5UGp1VF8wSEZydUY0M1M4WWdkN0lzZTZDX0Jsc1o4QQ?oc=5",
-   "src": "Aurora Israel",
-   "te": "Boy George defends the use of artificial intelligence in his new pro-Israel song."
   },
   {
    "c": "CZ",
@@ -3600,13 +3670,6 @@
    "te": "Artificial intelligence is changing the labor market: what to do for young people starting a career?"
   },
   {
-   "c": "FI",
-   "d": "30 Dec 2026",
-   "t": "Finnish president warns of 'AI catastrophe' at G20",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52M2pEQ1Mtd0ZzLV9fRHJZN3dHSnppNTJGakQ1MUhHMnRzUDhMWm95U3FRa3VxYThMTi04U1dUT1p4bXRjRzhsVThxRXFBSkJhRjdTWVJ0aDNTai1paUdtWHlvS0RHTVNJ0gFcQVVfeXFMTjZsMko3YmZHSi1sU1BRd3BHZFM1TVl3V19iaURydi05OXJXQ0p1djNsdHdUS2xMUk1vTzRPSFhMZFlGX3dVWDJZS3RvUUpfUDlycWt5d0JOYkdsdGM?oc=5",
-   "src": "Modern Ghana"
-  },
-  {
    "c": "EE",
    "d": "30 Dec 2026",
    "t": "COVID-19 AI: Kantesti tasuta kontroll vereanalüüsidega: Kantesti",
@@ -3622,81 +3685,19 @@
    "src": "The Japan Times"
   },
   {
-   "c": "FI",
+   "c": "SE",
    "d": "30 Dec 2026",
-   "t": "58 % suorittavaa työtä tekevistä nuorista aikoo irtisanoutua, koska tekoäly huononsi työtä",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYlJFY3FJREN3QmJraE9zT2F2b2NEMmNDSEF3R0hpRHZJMWw1WjdfQlpWT0NpSlBLdm81dkI5YS1aRUd5SERPNG5JQ1ozWEtHS0h6REE0T0lwVjZVQXk1T3k0S3RiZ3FFYXNwOWY5TzhpaUNMSjk2V1JjLVBTRC1PM0tDbV8zOHZ4TGxnZzI0ZENwbkdBY0hHdERvTDlrQTI2MEdWQ09tNGVXSVU5RmQ1M1dTTDgyMjFzT3ZCWV9kZUVQYXR0TTc4VElWY3lKTEpMbVk2UFJn?oc=5",
-   "src": "Findance.com",
-   "te": "58% of young people in manual work plan to quit because artificial intelligence made their work worse"
+   "t": "India and Sweden sign pact to deepen AI and digital cooperation",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmh6OWhvT0lPZFA4b2doWXdybmF2bVlkRTUtR25Cby1kNHhXa1pfa2R4YUtKbUJsV0JqMXhMYjUwb2lWUXZTdTNzUUo2Tmx1UjVjZEk4XzlzQkt5ckJKaEFxOF9KWjRHV09vby1pd0Rna3MyRGR5c3QzdWZaV0NMNG03ZmphXzRBUjI1X3BpU0RFMFFOVnBKdEJ4ZXFWeEJz?oc=5",
+   "src": "IntelliNews"
   },
   {
-   "c": "FI",
+   "c": "LT",
    "d": "30 Dec 2026",
-   "t": "Guardia Civil pidätti epäillyn DGT:hen kohdistuneesta hyökkäyksestä, jossa käytettiin tiettävästi tekoälyä",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTlNUEhyb3dwTUlVQ040Z3REUmZVQllNRUFqMjg3LU5jOTViUUx0OFg5UGdfMER5X2pOZExvQzFCS0hNcXFFZVRMdUNucmRsTk5FbDFkTnZoMlZGcUJxcHo1cEhfSzlwZ2ZRaTJPZ0puNFRCaENPZ1ZfaGlJREZwb0xLbm5Xb3NzaXlLWXMzY2xwUQ?oc=5",
-   "src": "Unite.AI",
-   "te": "The Guardia Civil arrested a suspect in an attack on the DGT that reportedly involved the use of artificial intelligence."
-  },
-  {
-   "c": "FI",
-   "d": "30 Dec 2026",
-   "t": "Tekoäly muuttaa nettipokeria: mitä vuosi 2027 tuo tullessaan?",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS01ldmp4MGtBMnhTVmlPZ1VvbnRKOHpxMDgyV0phci1tMk9rR1g2S1FJNHpRdlRJMmpVSmpuOHhwY0ZScUJicXFxN2txQ1dDanRIRU15OUl2allnY2czUFZ2QjdFbjF5b0hjdXlGSmo0RWdtZ0xpWEFtUnRZT2dEX2hEbkV5anA2Q2k0WjhPSkpGUkp1QlhzZ1h0OXA?oc=5",
-   "src": "nettipokeri.com",
-   "te": "Artificial intelligence will change online poker: what will 2027 bring?"
-  },
-  {
-   "c": "FI",
-   "d": "30 Dec 2026",
-   "t": "Metan tekoälyjohtaja pyytää anteeksi puheitaan: \"Se oli täysin typerää ja väärin\"",
-   "u": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBoY29DcXItQ09DcHBwaGpiZzZyVVk4SDlHQ3BSTXFBWGtaLTFlZ3pXaW9lUTFCbEpNYmxqTzRZNXFnZw?oc=5",
-   "src": "Yle",
-   "te": "Meta's AI director apologizes for his remarks: \"It was completely stupid and wrong.\""
-  },
-  {
-   "c": "FI",
-   "d": "30 Dec 2026",
-   "t": "Playstation-tietojasi käytetään tekoälyn koulutukseen: Näin voit estää sen",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXNLLTBYUG8wYTFOMm10Nk54NnBpbjdHMUxsU0VWenVvaGRiNTFEbUxJT3EtWmhFbnZncUp0YkxKd3ZkRHA2SE1wQVhRTGcwcl95WjRRTnROMVFrSGZJbThHRXpWUmhTczhlSjJWaGVHSFpYaVE4Z2NVM0ZHTDB1TGQtUQ?oc=5",
-   "src": "Tekniikka&Talous",
-   "te": "Your Playstation data is used for AI training: Here's how to prevent it"
-  },
-  {
-   "c": "FI",
-   "d": "30 Dec 2026",
-   "t": "Google tekoäly: 4 työkalua, Live yli 70 kielellä",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZjN3NmZyR3ZCZmVBUW5ZMXpqMFVNOFp2LXVNNFU5dVYtMVBDUXZqczg2LXdmdG44aHY4U2JacV9rci1lRWs2YjlHUFIycVhBUXBuc1hMUUprQUg2Nk5VekZfUEFQWENIVDNVNklDNnppS0lOWmd5bzNCWVNDSUdUOW5xclFQZ1U0NWc?oc=5",
-   "src": "shattered.io",
-   "te": "Google AI: 4 tools, Live in more than 70 languages"
-  },
-  {
-   "c": "FI",
-   "d": "30 Dec 2026",
-   "t": "Vaihtoehtoislaskelma: Tekoälyn nopeamman käyttöönoton suhdannevaikutukset Suomen talouteen",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdW0zWEhiamVPVmx4a0ZWQVRsNnloOGZQb25ZRFhTekdBUVFhRTBGM0ZpaDZnT210Uy15TkZOOXFKQmhDYzdDWXpTZi1Jazh2R0R1bW9GWGRWenU0eHpVZUJDR3JQSFljRUxsMVdJTGM2QS1wODA1a1ZBUzQ5dnM1U250WVRwaVVTMlYwRmtaRXUxeXU0UkIyMDZRaUFDeHhBMEpNaFVvTzBXYjc1Wl90UVN1bjVRY3BxVDZEdkNwcFJ1T3gySzItV1FsbWxHRFYzajVjdjZ5Sl8?oc=5",
-   "src": "Euro ja talous",
-   "te": "Alternative calculation: The cyclical effects of faster adoption of artificial intelligence on the Finnish economy"
-  },
-  {
-   "c": "FI",
-   "d": "30 Dec 2026",
-   "t": "iQIYI tuo ensi-iltaan ensimmäisen täyspitkän, tekoälyä hyödyntävän monikautisen draamasarjansa",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2FzUUpwclhLWV9SQ1JBUGwtV1VvZEhveGdteHJHUkFwRDc2Y2tQc3gyWFJQZEZValhENlBSdW5pYkpNNl9pVWRkNm5WRHZuVGxDSzVSNzJtd2tUQ2dlVzlxdV9iV1RiQWVXNjczelZjRVRWNnluLWpRVWNrbTdHdkhxc2Z6WW9PNHRjRG9xQ050Q3NoOGc?oc=5",
-   "src": "Unite.AI",
-   "te": "iQIYI premieres its first full-length multi-season drama series using artificial intelligence"
-  },
-  {
-   "c": "EU",
-   "d": "30 Dec 2026",
-   "t": "Europe lags significantly behind the US and China in AI. Macron",
-   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ybzF5ZWFfR2dYWHN6MVo3TmEySUdjLTEwRjZOMUc1RlZWN28yajR6cTFhNGRkOFY1SnNLcVRDTHctdUpWZzJDVElfenp4Smc2LUx1TQ?oc=5",
-   "src": "Radar Armenia",
-   "also": [
-    [
-     "DW.com",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX1p3bnh6WER5Q0FFWld6Ny1tXzYzVmhTck5QX0xRSFBEbGcySG0yUEc0ZkF2azRwTlhRSzZLYk8tbWRDN1kzVDRUVlgzNVVJTXFvbmdQUUkzbkdpZnJKanlHNUJ3V2NfMGlBV3BNelFORjNHYlByMk1QdE5ZLUszZXk0Mzl5eW8wMnotRUE2ODZ6MU0?oc=5"
-    ]
-   ]
+   "t": "\"OpenAI\" atskleidė detales apie virtualias vestuves, kurias surengė dirbtinio intelekto agentai",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYTB6Z2lTY1ZULUluak9pMVU4ZGRvNWROY3pfQ0VjcVFyTDZna09iT1Z5ejh6WWhvQWVkTTJjYmdZQlc4bzRaZHU3b0llX1VQQk1jUW40c1d5YjdHbG1tN2I3cEFWR1U1WjJORmRYc3pGM09CWW1RaGhYNlBpZDlsVXU2eFhQLVVPbndaUG11eXB0RmNPODJYc01MS2E2bG9xZ0ZBWUhGNjdFaTJuVnhQVmdMZ0FFdmdmOURTWEVzdjhRVWpR?oc=5",
+   "src": "Mokslo Lietuva",
+   "te": "OpenAI has revealed details of a virtual wedding hosted by artificial intelligence agents"
   },
   {
    "c": "TR",
@@ -3909,6 +3910,14 @@
    "te": "AI giants are being scrutinized again as leading CEOs are called to Congress"
   },
   {
+   "c": "UK",
+   "d": "29 Dec 2026",
+   "t": "UK, Nigeria Deepen Digital Partnership, Push Responsible AI, Investment at UN Global Forum",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLXp2WnZKejR6cURlRHNsT0x0TGdWZFdaMVNlM1N0YnpzY2Z5Wm9tcXdzUEx5WWNSYWJPRWlrMEVXNmxPU0stTGlEZTVJVENrMDhOVHdvZjVPOF83Qk1meFk1UU5iYUtta0ZnY1JGaFJheXJucEloM3ZMVGllZFdnTE11a2lKOFFMRjI2M1FGV3ExNnlZYjlaZ0ctVW93WDhGQ0FSMHlfYmhPcldJWnZPbm1NcEFOeXY4QTZVVzFmcGFtaVBoOWc?oc=5",
+   "src": "THISDAYLIVE",
+   "k": "Event"
+  },
+  {
    "c": "CY",
    "d": "29 Dec 2026",
    "t": "Πώς οι εικόνες που παράγει η τεχνητή νοημοσύνη δυσκολεύουν τη δουλειά των ζαχαροπλαστών",
@@ -3983,6 +3992,14 @@
    "src": "Travel And Tour World"
   },
   {
+   "c": "SI",
+   "d": "29 Dec 2026",
+   "t": "Umetna inteligenca",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EblUtTVE4Y2xnM3A1WTBTMkhLUGE0clpnQmhhZkt3ZF9WNDhsUkxfY3FVT0NFOHRQR2ZkLWlsQnFURFZkQUc1NG4tQ1lPSkhvVWFZWnhHWFZBY3JOVTVoNEJNenlYLUYzWFdTcDBKZUtTYXJT?oc=5",
+   "src": "Računalniške novice",
+   "te": "Artificial intelligence"
+  },
+  {
    "c": "SE",
    "d": "29 Dec 2026",
    "t": "Kan Google utmana Nvidia i AI-chipkampen 2027? Beth Kindig tror det",
@@ -4034,14 +4051,6 @@
    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVTVxbkNIY2dWb3c5WmV5b3Fha19UcnNHdjY1WDJrVzJDdE94SU0wZDdGVlVmeFlBYnNMcFZVSURQc0FYay0xV3VoR0psQTd4d2FWQm1EMUllY2xGamFNY1dCTllEaWluX0t6WkdCYk1tTVlyTDUxT1k5WGFlNHdrTi0za3pJdjJVZ1BKSjdWVlhlTDkxV0ZRVzBENlgzZUlGcjBIdWNOVlpmUkhtSHRHLTdn?oc=5",
    "src": "digi.no",
    "te": "(+) Study: This is why you shouldn't use AI services for medical advice"
-  },
-  {
-   "c": "LV",
-   "d": "29 Dec 2026",
-   "t": "Mākslīgā intelekta tumšā puse. Dokumentāla filma (oriģinālvalodas izvēle)",
-   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNFFWc1NPWTdBWXBfWVdMUFN3Yng0Xy1zRy1RdjRfOFJGLWR1TElJekFhek1FNkd0c1EzMTFNRE1Gdkp5UUg1dG1wSnRWaFNOTkhYSmZuR2lGaUNndjVHb0I3bjZROC16TzhsbUp6b1lrc3FFMU9wUm13RFdzTkx5TTg1c1o0aVZVTVN5dllMYmVrcllVQnpDWEoweUluUUg1WmZmVDBtMHZGS3NMLW9wZk1FUVI1b0tQNUpTSHJnY3h5a0FTMDdWLWxhWlBIQQ?oc=5",
-   "src": "LSM",
-   "te": "The Dark Side of Artificial Intelligence. Documentary (choice of original language)"
   },
   {
    "c": "CH",
@@ -4132,20 +4141,20 @@
    "src": "OECD AI Policy Observatory"
   },
   {
+   "c": "LV",
+   "d": "29 Dec 2026",
+   "t": "Mākslīgā intelekta tumšā puse. Dokumentāla filma (oriģinālvalodas izvēle)",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzBrcURVdGxSNjV0X3VGMnVFR1FLUHJyMzJBUlozVllpU2gtbmNKeXVjTzNha3daOXI2Nkw1V0FLRWkwLWhyek01dHQzVHNDUlVfS3JGX3F3QXdTd1BJcUZRQmtDS2c4QWVJeGFTYi1aMmpjN0xza29NdmVCeGFnLV8wR1A3QnhsZUx5Yzc5MGxFcTR1N1BjT0xFbGNpMzZwdk1BTWRhZGw0ZEFGMVdJaGRGMnJ6b01VY1BubW43ZlN1X1RDcW5Vc2IxV2RYZw?oc=5",
+   "src": "LSM",
+   "te": "The dark side of artificial intelligence. Documentary film (choice of original language)"
+  },
+  {
    "c": "SI",
    "d": "29 Dec 2026",
    "t": "Ali je umetna inteligenca rešitev za preobremenjena sodišča?",
    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUnRzZ3BUb0xBc1NzSkxFTlFDUzZwbmw3NG9VYlMweEtoM3hKcEZTb1haYWMzbDdDdUpJT21lclJvd2o4NkxTVFNKVWdTcVdDNEJoU2xsLVRGR3NsWC1leHpxT2ZRMnZaNjNScE81V29sQ1J3cXhrNEtzRjNyOXdsZDl1bzdhbk1ZYnZ2dTB5VHZKWm9nT0E?oc=5",
    "src": "Delo.si",
    "te": "Is artificial intelligence the solution to overburdened courts?"
-  },
-  {
-   "c": "UK",
-   "d": "29 Dec 2026",
-   "t": "UK, Nigeria Deepen Digital Partnership, Push Responsible AI, Investment at UN Global Forum",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLXp2WnZKejR6cURlRHNsT0x0TGdWZFdaMVNlM1N0YnpzY2Z5Wm9tcXdzUEx5WWNSYWJPRWlrMEVXNmxPU0stTGlEZTVJVENrMDhOVHdvZjVPOF83Qk1meFk1UU5iYUtta0ZnY1JGaFJheXJucEloM3ZMVGllZFdnTE11a2lKOFFMRjI2M1FGV3ExNnlZYjlaZ0ctVW93WDhGQ0FSMHlfYmhPcldJWnZPbm1NcEFOeXY4QTZVVzFmcGFtaVBoOWc?oc=5",
-   "src": "THISDAYLIVE",
-   "k": "Event"
   },
   {
    "c": "UK",
@@ -4228,6 +4237,14 @@
    "te": "Artificial intelligence helped Charlotte with her New Year's resolutions"
   },
   {
+   "c": "LV",
+   "d": "29 Dec 2026",
+   "t": "Mākslīgā intelekta krusttēvs prognozē: 2027. gadā nozarē varētu notikt Černobiļas mēroga negadījums",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXFYeWJwTWxxQkpPclNKZ2xYSnQ5ZThlVkRTcW9rXzFmVGpNTTdPZ0VCRnNWUTNZZTZmMlZ1MldPSkZvZVcwZTMya0duS1NlUHh1NURtOXZCRzFzS1hHaXJVOFpRc0diSE5CR0tTOFQ1NE1BUzQ3d09MdjVhdlFNQzVYWWo4SkpSSjRtaWIzMWtlYnp1R0U3eGdTbGV5cXFE?oc=5",
+   "src": "NRA",
+   "te": "The godfather of artificial intelligence predicts: In 2027, an accident on the scale of Chernobyl could occur in the industry."
+  },
+  {
    "c": "UK",
    "d": "29 Dec 2026",
    "t": "FCA tells UK consumers to keep bank passwords away from AI agents",
@@ -4278,14 +4295,6 @@
    "t": "UAE-based AI company RADX closes 2026 with milestones in the Emirates and a new UK company",
    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbVNSdGMweHBBVGpSOEZWXzZlWjRtZThIY1lNenRTbGRDc3pfY1ZvaF9IOFpRdEQtYTZyMVZfUll3aHhxTlQtMWJqaHk3ZXNFWDhVWlBzSHhRMU91dUZiRjc3ZkdlSTJ3ZlpCdVJYZ2dLYkNzSEI3NXVfaHppb2JhUE5QMGFsc21hZmtvX0c1ZkdON2RFMmdUcXVzbERWM0syQ25nYjAwdzg3NUoxZ1hPZjkyLWtjeTRueEE?oc=5",
    "src": "ResponseSource"
-  },
-  {
-   "c": "SI",
-   "d": "29 Dec 2026",
-   "t": "Umetna inteligenca",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EblUtTVE4Y2xnM3A1WTBTMkhLUGE0clpnQmhhZkt3ZF9WNDhsUkxfY3FVT0NFOHRQR2ZkLWlsQnFURFZkQUc1NG4tQ1lPSkhvVWFZWnhHWFZBY3JOVTVoNEJNenlYLUYzWFdTcDBKZUtTYXJT?oc=5",
-   "src": "Računalniške novice",
-   "te": "Artificial intelligence"
   },
   {
    "c": "LV",
@@ -4453,6 +4462,19 @@
    "t": "Businesses in Kosovo face falling profits, but plan investments in artificial intelligence",
    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVNMWm5vTWNPX2ZqSzFRMWk2TGhIdFVjcFo2QUVZMjdmZmQ2d1JMZkNhRWpUcUZacVNQdXJUWjRQRGtTX2l5Wkl0cUxQbVE4cjhCdFlBM0pHZXdnODJyRGdzMTNtZDBwTlpENmU3MDV0ODRMZEluQkRkbWVibE9JbU9tNFhtYXBMdnlUZ2x5R3VuRFhhb2xXeGRYdDAwZjlyRDZMNHdSeHkxc2ZjaTYyNDluUlRaS3A0RElUNWY3LV9tSDI4RTFVb3AwQ3pmTC1GQ3hUcG05TzR0OW44anV4WkpZYUVpcVh4TzZqaA?oc=5",
    "src": "Bota Sot"
+  },
+  {
+   "c": "AM",
+   "d": "28 Dec 2026",
+   "t": "Team Telecom Armenia will provide the communication and internet infrastructure for Firebird's AI megaproject",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HQ0hCdnc5ZnkySUkyRVZGNFZNSkNKWVRtY0hmYXYzdERfMkFkOGJmOGtHb19PX3lzaE11NWpINm14SDJqMG5GUG9BMC1BUmsxdHBzMXJB?oc=5",
+   "src": "Radar Armenia",
+   "also": [
+    [
+     "Google News AM",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOFhhMFhkR0tvVWEwbFItT3ViVDZVRUVpYzdBa1J1SENLNDlXQklvMDJvTlUtSTFPZk5BQUZqNXU0TW9DZUt4dlp4dldvVHBhV2l3UjY3cDlscHJpODB6eGNqNTRZalN1bDFoZEZyV0dWR2dkams5ei11NHF2Y2pxX1k2cFhZcFQ3ekMySGg0dk50RTNxRE91VVFOTVFWNjFDelJjUzRxdS03OEF4U0gwNUowaW1fQ19uZktfX3FWMmd6dEZuWXVrVTdYbExpck14Wm44Mk5BQQ?oc=5"
+    ]
+   ]
   },
   {
    "c": "SI",
@@ -4783,6 +4805,13 @@
    "src": "Business Post"
   },
   {
+   "c": "MD",
+   "d": "26 Dec 2026",
+   "t": "Ion Dodon Urges Moldova to Develop AI-Powered Systems: logos-pres",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM3F3Z0ZhaDdRUHMzZkFpdFdGT2ZXQWluU0tDX3QxTDVvN2t2RFhPUHNacFFWd2IyMHp5NHp0QXQ2dVR6NEkwWjVlTm1WYlJ6SnlNbGdaaDZESU9WOThQd1U3cVBfNGlfdzV1NjlYeDdvX2VqUHRTMnFGV3k2alRBSzJPaW5pRTVQY2Etckh3Ujd1MU81LUhDVnBTNlBfcm9nZ3pHUzBBR0VpQVp6VnIwWHVRRjlUbVNVSHFUbWNNemVxdjByMUx3OQ?oc=5",
+   "src": "Google News MD"
+  },
+  {
    "c": "BE",
    "d": "26 Dec 2026",
    "t": "L'IA va-t-elle vraiment nous prendre notre travail ?",
@@ -4875,13 +4904,6 @@
    "src": "KATC"
   },
   {
-   "c": "ME",
-   "d": "26 Dec 2026",
-   "t": "Both an artist and an officer on a mission for billions: Details of the Montenegrin delegation's visit to Israel for the data center",
-   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN3I5Y0l4X2tDRHZ3b0V0U2phNk1wTmhGNUVGd242VXY1aFU2amV3UkJ0dl9tV1MyMGlrRERCMzM0Wng3ZWhTblpnRGtINVFROEFabm5VZmpfUGtoQW8zZ0tSTWZVS0U5N21iOC1UaFdIdmFkZ0FGRnlfa2s5QkhCandBUkttRUlfV1RmNVNSbF96R2x5Z0NLYTdsdnZCdmF4WHd5N04yWjY1WVBMVUtjMy1EbS10V3NZQ1FNQ0E3UlJGZmFZZnFPYS0zMExhV3ZYVGRfOUZZQTVqYW5ieTFNdW5yT0JZMUZYMU9STnF3SDI4VmZvX0dHVy0zb2hfUVZZanctSEh1cEY1NXlTdWNJ0gH-AUFVX3lxTE45LTlZazV3T2hiUWZDeHBYM01wNFNlUGtfc1BRbGtHWm1DcmZQdEtXdGNROGRRbmNnSkl3S3BKZDVwc1VBRGNLYnhKY29QTlFhSWQxdWRvYWFwbHN6LU5NUC0zRWVrRWs2UEc1dXc4MkFidVBsdFZjVzVyMzVVdHJwTzRpOEg4bkctZDZvdW5kMjhRaUZCc2FjTlVWaDhKeTFndXB2a3F3dDAxX0gzeUw0T2VUWlQ5allfM1JxSml5bDUzRzNQcjRRMDM4ZGI0SkFLVFpURmQ4NzBEeWcyOVM0SXNsLTgyV0RHeUd4bGtKenYtd0p5czNxVTczalR3?oc=5",
-   "src": "vijesti.me"
-  },
-  {
    "c": "EU",
    "d": "26 Dec 2026",
    "t": "Europe lost the AI race: can quantum be its second chance?",
@@ -4924,11 +4946,11 @@
    "src": "Bota Sot"
   },
   {
-   "c": "MD",
+   "c": "ME",
    "d": "26 Dec 2026",
-   "t": "Ion Dodon Urges Moldova to Develop AI-Powered Systems: logos-pres",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM3F3Z0ZhaDdRUHMzZkFpdFdGT2ZXQWluU0tDX3QxTDVvN2t2RFhPUHNacFFWd2IyMHp5NHp0QXQ2dVR6NEkwWjVlTm1WYlJ6SnlNbGdaaDZESU9WOThQd1U3cVBfNGlfdzV1NjlYeDdvX2VqUHRTMnFGV3k2alRBSzJPaW5pRTVQY2Etckh3Ujd1MU81LUhDVnBTNlBfcm9nZ3pHUzBBR0VpQVp6VnIwWHVRRjlUbVNVSHFUbWNNemVxdjByMUx3OQ?oc=5",
-   "src": "Google News MD"
+   "t": "Both an artist and an officer on a mission for billions: Details of the Montenegrin delegation's visit to Israel for the data center",
+   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN3I5Y0l4X2tDRHZ3b0V0U2phNk1wTmhGNUVGd242VXY1aFU2amV3UkJ0dl9tV1MyMGlrRERCMzM0Wng3ZWhTblpnRGtINVFROEFabm5VZmpfUGtoQW8zZ0tSTWZVS0U5N21iOC1UaFdIdmFkZ0FGRnlfa2s5QkhCandBUkttRUlfV1RmNVNSbF96R2x5Z0NLYTdsdnZCdmF4WHd5N04yWjY1WVBMVUtjMy1EbS10V3NZQ1FNQ0E3UlJGZmFZZnFPYS0zMExhV3ZYVGRfOUZZQTVqYW5ieTFNdW5yT0JZMUZYMU9STnF3SDI4VmZvX0dHVy0zb2hfUVZZanctSEh1cEY1NXlTdWNJ0gH-AUFVX3lxTE45LTlZazV3T2hiUWZDeHBYM01wNFNlUGtfc1BRbGtHWm1DcmZQdEtXdGNROGRRbmNnSkl3S3BKZDVwc1VBRGNLYnhKY29QTlFhSWQxdWRvYWFwbHN6LU5NUC0zRWVrRWs2UEc1dXc4MkFidVBsdFZjVzVyMzVVdHJwTzRpOEg4bkctZDZvdW5kMjhRaUZCc2FjTlVWaDhKeTFndXB2a3F3dDAxX0gzeUw0T2VUWlQ5allfM1JxSml5bDUzRzNQcjRRMDM4ZGI0SkFLVFpURmQ4NzBEeWcyOVM0SXNsLTgyV0RHeUd4bGtKenYtd0p5czNxVTczalR3?oc=5",
+   "src": "vijesti.me"
   },
   {
    "c": "CH",
@@ -5133,6 +5155,13 @@
    "src": "UkrMedia News"
   },
   {
+   "c": "EU",
+   "d": "24 Dec 2026",
+   "t": "Open AI boss Altman asks Washington for a regulator: Europe already has one",
+   "u": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
+   "src": "Euronews Business"
+  },
+  {
    "c": "CH",
    "d": "24 Dec 2026",
    "t": "Switzerland's Zurich considers measures to curb AI-generated legal submissions",
@@ -5145,13 +5174,6 @@
    "t": "Montenegro plans €2.4b AI data centre at former aluminium smelter site with 240 MW capacity",
    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOemRTR1RQWjFrbVZuTVYyWHBTblFFeWhmVi04MEFzUENlazRjYkZUZTRMMTVOV2gtR2hWaGpBLVFYd0d3SzljZnIzd1ZmZmVMUXBpd1QtWGswVGtaRUs3UndqZktiRHBHeU8wem1FY1UwcUw3dmxTTlk1S0k4WTdYVmVUUnFXM2tDeFZibllnWHhVbmZuQy1qTHh6VXRTd2Y3WlFvcDdyN1dMbHhJTzNkWk9iNlh3OUZjVzdGTmdwOFk3Zy1mbnc?oc=5",
    "src": "AL Circle"
-  },
-  {
-   "c": "EU",
-   "d": "24 Dec 2026",
-   "t": "Open AI boss Altman asks Washington for a regulator: Europe already has one",
-   "u": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
-   "src": "Euronews Business"
   },
   {
    "c": "LU",
@@ -6746,14 +6768,6 @@
    "u": "https://www.digi.no/debatt/ki-norge-trenger-mer-enn-gode-ambisjoner/7183924",
    "src": "digi.no",
    "te": "KI-Norway needs more than good ambitions"
-  },
-  {
-   "c": "NO",
-   "d": "21 Nov 2026",
-   "t": "Meta om norsk KI-brilleforbud:: Ikke spesielt begeistret",
-   "u": "https://www.digi.no/kunstig-intelligens/meta-om-norsk-ki-brille-forbud-ikke-spesielt-begeistret/7186349",
-   "src": "digi.no",
-   "te": "Meta about the Norwegian AI glasses ban:: Not particularly excited"
   }
  ]
 }
