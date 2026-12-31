@@ -1,21 +1,7 @@
 {
- "read": "2026-12-30T19:54Z",
+ "read": "2026-12-31T07:17Z",
  "source": "EU Funding and Tenders portal",
  "items": [
-  {
-   "id": "bc712395-692d-41ab-aa25-8e254ae86eb2-CN",
-   "t": "Call for Tenders for the selection of Artificial Intelligence Gigafactory Consortia and the establishment of AI Gigafactories",
-   "prog": "EU tender",
-   "kind": "Tender",
-   "st": "Open",
-   "opens": "2026-07-30",
-   "dl": "2026-12-30",
-   "tags": [
-    "AI",
-    "Computing"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/bc712395-692d-41ab-aa25-8e254ae86eb2-CN"
-  },
   {
    "id": "HORIZON-CL4-2025-03-DATA-11",
    "t": "Open Internet Stack: development of technological commons/open-source 3C building blocks (RIA)",
@@ -287,6 +273,20 @@
     "Construction"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48401785"
+  },
+  {
+   "id": "bc712395-692d-41ab-aa25-8e254ae86eb2-CN",
+   "t": "Call for Tenders for the selection of Artificial Intelligence Gigafactory Consortia and the establishment of AI Gigafactories",
+   "prog": "EU tender",
+   "kind": "Tender",
+   "st": "Open",
+   "opens": "2026-07-30",
+   "dl": "2027-02-04",
+   "tags": [
+    "AI",
+    "Computing"
+   ],
+   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/bc712395-692d-41ab-aa25-8e254ae86eb2-CN"
   },
   {
    "id": "cc5e5623-15f0-4147-be06-5139af79ec4e-CN",
@@ -1016,19 +1016,6 @@
     "AI"
    ],
    "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-08"
-  },
-  {
-   "id": "HORIZON-JU-SNS-2027-STREAM-B-06",
-   "t": "Optical Connectivity for Massive AI",
-   "prog": "Horizon Europe",
-   "kind": "EU call",
-   "st": "Forthcoming",
-   "opens": "2027-01-14",
-   "dl": "2027-04-15",
-   "tags": [
-    "AI"
-   ],
-   "u": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2027-stream-b-06"
   },
   {
    "id": "HORIZON-JU-SNS-2027-STREAM-D-04",
